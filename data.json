@@ -1,6 +1,582 @@
 {
  "articles": [
   {
+   "title": "충주시 용두1 중계펌프장 노후시설 교체…하수처리 효율 높여",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1EVjFNTnBFR2wzWlpHSUlVNHY4TDRXN2gxRVVFXzlrNUVSb1JRdi0tamthVk5ETXFURGk0QjY0WXcxTHYwUldDcndnLWNOSUFaQ2tSTnFIeHMzUHowcjM3OHVBYzE4THU0S1laX3RB?oc=5",
+   "source": "국제뉴스",
+   "date": "2026-12-07",
+   "region": "충북",
+   "city": "",
+   "focus": false,
+   "kind": "기사",
+   "tags": [],
+   "summary": "",
+   "figures": [],
+   "group": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1EVjFNTnBFR2wzWlpHSUlVNHY4TDRXN2gxRVVFXzlrNUVSb1JRdi0tamthVk5ETXFURGk0QjY0WXcxTHYwUldDcndnLWNOSUFaQ2tSTnFIeHMzUHowcjM3OHVBYzE4THU0S1laX3RB?oc=5"
+  },
+  {
+   "title": "EU, 화장품·의약품 업체 하수 처리비 면제 기준 마련 착수",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBqX3VCZXlXbUxvUGstS0ZGZVVKR0d6Zl9yemJiUlBreHJ1UWd5TG1xVWhoSUZsZ0hfY2JnaHhFcVRyNkExdXRTRDhEVXhnTDFVN05ZY3BoalpsamNHX0VLNHo5V3pDUQ?oc=5",
+   "source": "비건뉴스",
+   "date": "2026-12-07",
+   "region": "전국",
+   "city": "",
+   "focus": false,
+   "kind": "기사",
+   "tags": [],
+   "summary": "",
+   "figures": [],
+   "group": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBqX3VCZXlXbUxvUGstS0ZGZVVKR0d6Zl9yemJiUlBreHJ1UWd5TG1xVWhoSUZsZ0hfY2JnaHhFcVRyNkExdXRTRDhEVXhnTDFVN05ZY3BoalpsamNHX0VLNHo5V3pDUQ?oc=5"
+  },
+  {
+   "title": "구리시, 기후부 공공 하수도 운영·관리 평가서 소규모 하수도 ‘우수상’",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBTQ0NYN1otQUtWTzlqWEhjQUNJUm1hU3pscWo0WGExS0lRQ3dLWEJHaWlMZkRhb1dRZUI5ZHlTNkRGMDQxcC1TZWRsN25OaDdxT2NmZVNuNFhGZVpabnJLekUzOTFsMWU0T0ZseTZFaw?oc=5",
+   "source": "기호일보",
+   "date": "2026-12-07",
+   "region": "경기",
+   "city": "",
+   "focus": false,
+   "kind": "기사",
+   "tags": [],
+   "summary": "",
+   "figures": [],
+   "group": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBTQ0NYN1otQUtWTzlqWEhjQUNJUm1hU3pscWo0WGExS0lRQ3dLWEJHaWlMZkRhb1dRZUI5ZHlTNkRGMDQxcC1TZWRsN25OaDdxT2NmZVNuNFhGZVpabnJLekUzOTFsMWU0T0ZseTZFaw?oc=5"
+  },
+  {
+   "title": "구리시, 공공하수도 운영·관리 평가 ‘소규모 하수도 분야’ 우수상",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBjVXd2YXV6Qzlid0VfTHRIMVp2Sjg0UHQ5bjIwYm1zTFdNam1rZnFCWDZscnBxeVdUTGxuaEJlY01qaDVvcG5MRkgtOVQybzNqZS0xZ1Q5N1d2WEt4VDFNRnkycm80YkVDN2VIMEVn?oc=5",
+   "source": "포커스경제",
+   "date": "2026-12-07",
+   "region": "경기",
+   "city": "",
+   "focus": false,
+   "kind": "기사",
+   "tags": [],
+   "summary": "",
+   "figures": [],
+   "group": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0tbXcxZjNNaUVObVpYNlQxOVhjb1Z6N3NfdW1RTFdTd01lS1Q4endEZ2dBWFNuNkhRQi1UMmdzMEROX3ZuSEstNkZueFVXa3hMNVdqLVdhcmlMTnZNSXBMOVVR?oc=5"
+  },
+  {
+   "title": "구리시, 기후에너지환경부 공공하수도 운영·관리 실태 평가 '소규모 하수도 분야' 우수상 수상",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBlazlWbUtjeGZVSm9ZTE9mZHhGLThiRGZZRm5fVlZ3bmVXUVFmVUsyeVQzeDJhVmdUQmR2Z1VwV0F5RDZuQm94REkyRHk1U19zajFZMkZYd0Z3S2syNTlKdmhVZk1nVGR6akhlQW53VXBwUGo5?oc=5",
+   "source": "경기종합뉴스",
+   "date": "2026-12-07",
+   "region": "경기",
+   "city": "",
+   "focus": false,
+   "kind": "기사",
+   "tags": [],
+   "summary": "",
+   "figures": [],
+   "group": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0tbXcxZjNNaUVObVpYNlQxOVhjb1Z6N3NfdW1RTFdTd01lS1Q4endEZ2dBWFNuNkhRQi1UMmdzMEROX3ZuSEstNkZueFVXa3hMNVdqLVdhcmlMTnZNSXBMOVVR?oc=5"
+  },
+  {
+   "title": "구리시, 공공하수도 실태 평가서 우수상…500㎥ 미만 소규모 시설 안정성 인정",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1ka252STFSUzlMWUpLYU1VTTByLWZWNnJkMjNGaHRuWDdDRkpDaGIySjl5Z056U3hiN2NGWUxGTmtOVXloUzdVN3FHSGhGc2JRVUFkVzUtcGhPaDVnNEpLcWVJODBCUTdtV0JJ?oc=5",
+   "source": "한국사회복지저널",
+   "date": "2026-12-07",
+   "region": "경기",
+   "city": "",
+   "focus": false,
+   "kind": "기사",
+   "tags": [],
+   "summary": "",
+   "figures": [],
+   "group": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1ka252STFSUzlMWUpLYU1VTTByLWZWNnJkMjNGaHRuWDdDRkpDaGIySjl5Z056U3hiN2NGWUxGTmtOVXloUzdVN3FHSGhGc2JRVUFkVzUtcGhPaDVnNEpLcWVJODBCUTdtV0JJ?oc=5"
+  },
+  {
+   "title": "신동화 구리시장, 공공하수도 운영·관리 성과 인정…소규모 하수도 분야 우수상 수상",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1ZYWlfcmw5VUNDLWZJSS1uWHZ3bVFtcjFuekk0ZVhmRGhKTFctNU1GcEp5WE1DMjQ0QWVBcmt2d3Z6T3ZrcFp3UU9vOFh5M0N5THF1YWZzbU1MNXBBNEtwTVV5RzJwUQ?oc=5",
+   "source": "열린뉴스통신",
+   "date": "2026-12-07",
+   "region": "경기",
+   "city": "",
+   "focus": false,
+   "kind": "기사",
+   "tags": [],
+   "summary": "",
+   "figures": [],
+   "group": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0tbXcxZjNNaUVObVpYNlQxOVhjb1Z6N3NfdW1RTFdTd01lS1Q4endEZ2dBWFNuNkhRQi1UMmdzMEROX3ZuSEstNkZueFVXa3hMNVdqLVdhcmlMTnZNSXBMOVVR?oc=5"
+  },
+  {
+   "title": "울산 동구, 쇠평마을 하수관로 부설공사 준공",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9MVmU3cXR5OUNUYmJCSUR3T0ZJd2J1dUk0LUpIZVRMTFBNWkk3SmszOVJIVnFSSWRqMXZ6djJ2c2F5NnJoZm1lbE1VNGZhY0h0QnY4QkhBZUZiWEJGWXZybGIwT3dWVWxfR0pkXzd3?oc=5",
+   "source": "울산종합일보",
+   "date": "2026-12-07",
+   "region": "울산",
+   "city": "",
+   "focus": false,
+   "kind": "기사",
+   "tags": [
+    "하수관로"
+   ],
+   "summary": "",
+   "figures": [],
+   "group": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE91TXBEeHNXbHdqTmV2clZPX2dDRzJMNnpPVU9JVG9fWFBCSUpVQzNURWZxb0xJeHJ1czN4U3NjdWdQWFFyLUlfT3RpU1htRi1XQVE?oc=5"
+  },
+  {
+   "title": "진주시, 노후 하수관로 정비사업 2차 곧 착공",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBaRGxMZzlHa3c5UEc4ekx5bmkyMzR6WkZpNXlaR1JDNkJvT3BhOUQyb241MFdFcWI1WGFadWRzUkZpNVBXZU90ZmE0TklmNmtCcGl6NDV0c0dRbE1lSFhyZkVaYWFxQ2tsVVZFSWxR?oc=5",
+   "source": "https://www.newfilenews.com/",
+   "date": "2026-12-07",
+   "region": "경남",
+   "city": "",
+   "focus": false,
+   "kind": "기사",
+   "tags": [
+    "하수관로"
+   ],
+   "summary": "",
+   "figures": [],
+   "group": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB6MWdPTE53LWpxQ3ZXQlF4bnllUUFseGVkVGFTOEFEaWRQYjF4TmxCMHY0WU9YVVJ4clNxMzZ5NUpNZVJuMFFRTFhDTHBrRG9tTHRlTTFHYWlxaWRGWm1YcNIBYEFVX3lxTFB6MWdPTE53LWpxQ3ZXQlF4bnllUUFseGVkVGFTOEFEaWRQYjF4TmxCMHY0WU9YVVJ4clNxMzZ5NUpNZVJuMFFRTFhDTHBrRG9tTHRlTTFHYWlxaWRGWm1YcA?oc=5"
+  },
+  {
+   "title": "안동시, 공공하수도 운영․관리 실태점검 우수기관 선정",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBxcW02ZXVMQTJOUEZDaW56d2E1QUtTcko5S19IdnBRZlhnenRnaEVfa2g4cWRPYXBMeHpDQmtMY0ppWmItTnpoakx4TnByU3FPNEpoVUV6dHFVZTNodG40cnZnd3phUQ?oc=5",
+   "source": "데일리대구경북뉴스",
+   "date": "2026-12-07",
+   "region": "경북",
+   "city": "",
+   "focus": false,
+   "kind": "기사",
+   "tags": [
+    "점검"
+   ],
+   "summary": "",
+   "figures": [],
+   "group": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBxcW02ZXVMQTJOUEZDaW56d2E1QUtTcko5S19IdnBRZlhnenRnaEVfa2g4cWRPYXBMeHpDQmtMY0ppWmItTnpoakx4TnByU3FPNEpoVUV6dHFVZTNodG40cnZnd3phUQ?oc=5"
+  },
+  {
+   "title": "구리시, 공공하수도 운영·관리 평가서 소규모 하수도 분야 우수상",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE56TzgyeVgtSUtHVnlfR3JNYzlCNzhnTnV0SXVYdnNzaFdYaG96UmpyZmcyS2ZTU2thblFRakkwZklwY2MzeUJwNE9NcEdYRHF6NkZYTDNIOTVzYUMtenhFXw?oc=5",
+   "source": "아시아경제",
+   "date": "2026-12-07",
+   "region": "경기",
+   "city": "",
+   "focus": false,
+   "kind": "기사",
+   "tags": [],
+   "summary": "",
+   "figures": [],
+   "group": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0tbXcxZjNNaUVObVpYNlQxOVhjb1Z6N3NfdW1RTFdTd01lS1Q4endEZ2dBWFNuNkhRQi1UMmdzMEROX3ZuSEstNkZueFVXa3hMNVdqLVdhcmlMTnZNSXBMOVVR?oc=5"
+  },
+  {
+   "title": "충주시,‘2026년 공공하수도 운영·관리 실태점검’2년 연속 우수기관 선정 : 네이버 블로그",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQeFc0NjZmdTQ0eFNrR3JEaDZ1YS1Idzg1bDRIX2pKRE14cTMtaHFubWx4dktibjFxNVlwMkw2QjVocG5EWkpRNG4xQzJlNFhJUWU1bjZqR1g2bnFVTlpNbldfOEVaZHNnWG9JRlU1c0tPYkhsdlpialVMV0dFQzQxdXJOZXE2WHdEUzB5aw?oc=5",
+   "source": "Naver Blog",
+   "date": "2026-12-07",
+   "region": "충북",
+   "city": "",
+   "focus": false,
+   "kind": "기사",
+   "tags": [
+    "점검"
+   ],
+   "summary": "",
+   "figures": [],
+   "group": "https://news.google.com/rss/articles/CBMickFVX3lxTE1WUjZwRVA1T2dUQmRuWG1Yb2plcHh2Q2FqVnVIWVN2cTVjR29kYVp0QXRRN0ZsRExRZFBUaVpyWUlGSjk3bkZTWmJKMDNMbTltalBUSXVCTUxiWHNaV0xXMjFKVXZnRW9RQ241Y3RzOV8tZ9IBckFVX3lxTE1WUjZwRVA1T2dUQmRuWG1Yb2plcHh2Q2FqVnVIWVN2cTVjR29kYVp0QXRRN0ZsRExRZFBUaVpyWUlGSjk3bkZTWmJKMDNMbTltalBUSXVCTUxiWHNaV0xXMjFKVXZnRW9RQ241Y3RzOV8tZw?oc=5"
+  },
+  {
+   "title": "전북개발공사 A등급 ‘유일ʼ…제주 상·하수도 ‘꼴찌ʼ [기획 - 비용혁신 지방공기업 ①]",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE94R2ZNVlNCZTFxNjZDMURuYVpKeUFtbEY5M3l1OUxTRU0xejJaSHZpQXQ3RU1qV0RnNjhKVTlCVFlyalA5RGxDdXg5V2dJVUgzUEgwTjVQQzItZmE0TVIzYmRsMk0wclZadlctUk1fdWhWWU0waE55Vms2ajE?oc=5",
+   "source": "한국금융신문",
+   "date": "2026-12-07",
+   "region": "전북",
+   "city": "",
+   "focus": false,
+   "kind": "기사",
+   "tags": [],
+   "summary": "",
+   "figures": [],
+   "group": "https://news.google.com/rss/articles/CBMifEFVX3lxTE94R2ZNVlNCZTFxNjZDMURuYVpKeUFtbEY5M3l1OUxTRU0xejJaSHZpQXQ3RU1qV0RnNjhKVTlCVFlyalA5RGxDdXg5V2dJVUgzUEgwTjVQQzItZmE0TVIzYmRsMk0wclZadlctUk1fdWhWWU0waE55Vms2ajE?oc=5"
+  },
+  {
+   "title": "구리시, 공공하수도 운영·관리 실태 평가 소규모 분야 우수상",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5Hc0daVGNoeXRDYks4LUpSdndDcmgtcUtuYmtPQ28tWld1QjFnT3EtNXMtUzVodHRxLUZiRlM1VkxhMzF3ZnYzVEpTR1FwRjN4MWlDVW9fOEFWelh4RTlhWWpoRHpERDdWSEVDZlNKZnRKUQ?oc=5",
+   "source": "웹이코노미",
+   "date": "2026-12-07",
+   "region": "경기",
+   "city": "",
+   "focus": false,
+   "kind": "기사",
+   "tags": [],
+   "summary": "",
+   "figures": [],
+   "group": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0tbXcxZjNNaUVObVpYNlQxOVhjb1Z6N3NfdW1RTFdTd01lS1Q4endEZ2dBWFNuNkhRQi1UMmdzMEROX3ZuSEstNkZueFVXa3hMNVdqLVdhcmlMTnZNSXBMOVVR?oc=5"
+  },
+  {
+   "title": "K-water 장항물재생센터, 하수도 시설운영 지원 1명 채용",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ET01Mb1R3YWZyY19MY1kwNWRTZGVfS2J6VmxmaXJDMmRqdktFZlJIY2xKQkY3WVFlMkpaME5ISWZER3pjNk9vMnFRdDVKbUZqTTNIX0FRRkhCWEtkQkY0OGwyZS0xS0ZvcnYzaTdB0gFyQVVfeXFMTWRlOXp5SWxEd1Y1LUdmdUlrT2FPVnR4NTBmX0R1NHFxZ0RrNmN5REpFZnM4bDVlVjlLc0xHVy1jSzVZTzFnSmFmUTNZVE5uQ2VRRGxRX0ZNSUtRV3BQZlp3UnB5eUNrT0t1Q2FJWHc3bXdn?oc=5",
+   "source": "잡포스트",
+   "date": "2026-12-07",
+   "region": "전국",
+   "city": "",
+   "focus": false,
+   "kind": "기사",
+   "tags": [
+    "지원사업"
+   ],
+   "summary": "",
+   "figures": [],
+   "group": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ET01Mb1R3YWZyY19MY1kwNWRTZGVfS2J6VmxmaXJDMmRqdktFZlJIY2xKQkY3WVFlMkpaME5ISWZER3pjNk9vMnFRdDVKbUZqTTNIX0FRRkhCWEtkQkY0OGwyZS0xS0ZvcnYzaTdB0gFyQVVfeXFMTWRlOXp5SWxEd1Y1LUdmdUlrT2FPVnR4NTBmX0R1NHFxZ0RrNmN5REpFZnM4bDVlVjlLc0xHVy1jSzVZTzFnSmFmUTNZVE5uQ2VRRGxRX0ZNSUtRV3BQZlp3UnB5eUNrT0t1Q2FJWHc3bXdn?oc=5"
+  },
+  {
+   "title": "대구상수도사업본부, 동절기 급수대책 추진",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1KMUZ4d2lNcmFhUGpyTnVpbm45QXlOYmhSa1Fwa055M29WNnlzOWgxS3JRdnl3LXFKQ0JUWEtKZ0JpeUhOTnB6cEwxTTViU19DWldscUYwSTdyekpoUzVKUTVHZV9fQ0NwM3fSAWxBVV95cUxNMzRIaFNOZmVId0RQMnVhOHB6YW5nZVlGQUt1b3QxaTExWm9fNjc1QnEwQ3hoMlo0VzhodWt6UGlUMVpZN3RjTWQ1OGV3Z20zZ3VOMmhtOXpoM3k1emZVUEVQNFVQa3BpSTlpc2s?oc=5",
+   "source": "시사경제신문",
+   "date": "2026-12-07",
+   "region": "대구",
+   "city": "",
+   "focus": false,
+   "kind": "기사",
+   "tags": [
+    "상수도"
+   ],
+   "summary": "",
+   "figures": [],
+   "group": "https://news.google.com/rss/articles/CBMibkFVX3lxTE83NEVTVU5WX1lxNmJKejAzeGhqUFN3WFdWVnI5RURZMEtqcnZFc2hTNjF2elNHc1RFYnY4X010TENKOWt0c1FSZVd0akM3OWw3LUNRN29QT1hWZ1ZaMkxLenY2dGNqSjhKV3VBbld3?oc=5"
+  },
+  {
+   "title": "양주시, 상수도 운영·관리 전국 최우수…2024년 이어 두 번째",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5NMDJXUWJLdXRmS3pyT3RPTEg1MndhWkNyWFpBREJJNExCTnkyeXYxOXFEREFZUHJxRHFvNXdBY01Bd1g2a2FSS2ljV2lzS2hUMFNYQ05EeFRGSGFpbm95Ng?oc=5",
+   "source": "아시아경제",
+   "date": "2026-12-07",
+   "region": "경기",
+   "city": "",
+   "focus": false,
+   "kind": "기사",
+   "tags": [
+    "상수도"
+   ],
+   "summary": "",
+   "figures": [],
+   "group": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0tbXcxZjNNaUVObVpYNlQxOVhjb1Z6N3NfdW1RTFdTd01lS1Q4endEZ2dBWFNuNkhRQi1UMmdzMEROX3ZuSEstNkZueFVXa3hMNVdqLVdhcmlMTnZNSXBMOVVR?oc=5"
+  },
+  {
+   "title": "[울산시] 울산시, 남구 삼산동 지역 2천624세대 수돗물 단수",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9zNEZxRjJ1d1prYVk5WnZ2SmtfUmN5Z1cySmZsTnp3VnBNWUF1TXh4akNzd21uTk9IMTJyV2ZsbGxYX204WUJXVGhkYjhuZ3phOHFvckVXb0x1S3gxOFd6UWtlNmZrTFdFT3RrUVVhQzIwaHRSQ3fSAXZBVV95cUxPczRGcUYydXdaa2FZOVp2dkprX1JjeWdXMkpmbE56d1ZwTVlBdU14eGpDc3dtbk5PSDEycldmbGxsWF9tOFlCV1RoZGI4bmd6YThxb3JFV29MdUt4MThXelFrZTZma0xXRU90a1FVYUMyMGh0UkN3?oc=5",
+   "source": "워터저널",
+   "date": "2026-12-07",
+   "region": "울산",
+   "city": "",
+   "focus": false,
+   "kind": "기사",
+   "tags": [
+    "상수도"
+   ],
+   "summary": "",
+   "figures": [],
+   "group": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5tMjZHSkFuLTY0d3pCQml1Y1B5UWRSWGYyT3k0a29hV2hpYzdSMTZtYTFsR1lFaEQ5SnNUMWw5Z3JBcjBMSzVLRElmanhTeE5VT2w2alR2YzdFMkhvX01HcDE5VExrV2ZGWUpoLWdn?oc=5"
+  },
+  {
+   "title": "한파 속 상수도관 동파.누수 선제 차단…대구상수도사업본부, 동절기 급수대책 가동",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5BMG84N0FtWk93TjB0SlJyWlNmM0NPa1J6N0l2SGl5aHlPbjdjejF1OEVnR0YxRDlpZHFBZWpueGxiZnpxaXUwRk55eW1SVmR6UjBJS0FlVUQ3Z9IBWEFVX3lxTE0wSVNuV244aTdxejFZd0tycFZGR2pUUzdTS3N1bkFUeTYzeFIwY242ZE1GMnhEVmxWZWgxdE1mWGJaTEJNVU85c3JVVFFoY2h6bnh0ZE1QRXc?oc=5",
+   "source": "아주경제",
+   "date": "2026-12-07",
+   "region": "대구",
+   "city": "",
+   "focus": false,
+   "kind": "기사",
+   "tags": [
+    "상수도"
+   ],
+   "summary": "",
+   "figures": [],
+   "group": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5BMG84N0FtWk93TjB0SlJyWlNmM0NPa1J6N0l2SGl5aHlPbjdjejF1OEVnR0YxRDlpZHFBZWpueGxiZnpxaXUwRk55eW1SVmR6UjBJS0FlVUQ3Z9IBWEFVX3lxTE0wSVNuV244aTdxejFZd0tycFZGR2pUUzdTS3N1bkFUeTYzeFIwY242ZE1GMnhEVmxWZWgxdE1mWGJaTEJNVU85c3JVVFFoY2h6bnh0ZE1QRXc?oc=5"
+  },
+  {
+   "title": "노후상수관망 정비사업 사후관리 평가 '우수' 지자체 홍천군 선정",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5xS2ZvYjEzUUpBTHlCMDJSNXRseHR5YV9ZWk5TSUp5dnVVRjJPVDBHcDV1ZE85Mm1WOWJ0cWxzVjBQNE5hM3lGWk8xamNXSDVwbjNIYWRya21MZi1nYjNUdTczRXpXRURkR2c?oc=5",
+   "source": "한국시사경제",
+   "date": "2026-12-07",
+   "region": "강원",
+   "city": "",
+   "focus": false,
+   "kind": "기사",
+   "tags": [
+    "상수도"
+   ],
+   "summary": "",
+   "figures": [],
+   "group": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBSVGtZVVE0eDhYaEZHNmhrbHZKVzIyaEdFMzd3aTdiVXBFYWV6NVE3aU8wbFNZa2pMejRPZTV1RDg3cGFnTEJxWFJHNkFWeTZCZmlyYktkNFBfbGpRZEZVenRfUnhKaUk?oc=5"
+  },
+  {
+   "title": "[초점] 섬 지역 물 부족, 지하수저류댐으로 해결…기후위기 대응 대체수자원 확보 속도",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE92dWFRbExaSHd4ZE5sX1ZaaGo5REJXVjJKZllkNjh5eGtSaFpIQ0kweUI2UVp1elNqQ2tLMDI0dkRfUV9DR3B4OUFMLW5PWU1yYldYSlNWSUR3T1l5UzVlQjVpZlBPNGVnSThqX09TOTVCQQ?oc=5",
+   "source": "에너지데일리",
+   "date": "2026-12-07",
+   "region": "전국",
+   "city": "",
+   "focus": false,
+   "kind": "기사",
+   "tags": [
+    "지하수"
+   ],
+   "summary": "",
+   "figures": [],
+   "group": "https://news.google.com/rss/articles/CBMickFVX3lxTE92dWFRbExaSHd4ZE5sX1ZaaGo5REJXVjJKZllkNjh5eGtSaFpIQ0kweUI2UVp1elNqQ2tLMDI0dkRfUV9DR3B4OUFMLW5PWU1yYldYSlNWSUR3T1l5UzVlQjVpZlBPNGVnSThqX09TOTVCQQ?oc=5"
+  },
+  {
+   "title": "물 새는 곳 줄였더니 성과로 돌아왔다…홍천군, 상수관망 관리 우수 지자체 선정",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE4zRVkxVFhDM0Q2SUNUNTQ0ajJNTXFpYXp2MHJWb0EzbnRSeWw4bWpkN0szcU9QaEJyMWd0Njd2UDZ6T2JJVWVqQ3ZqU0pEVUd0eVFsRVRJaTIxcDROdTlBaVEtT05tZDNwX1ZsbFFvbUllUQ?oc=5",
+   "source": "http://www.reporternside.com/",
+   "date": "2026-12-07",
+   "region": "강원",
+   "city": "",
+   "focus": false,
+   "kind": "기사",
+   "tags": [
+    "상수도"
+   ],
+   "summary": "",
+   "figures": [],
+   "group": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBsRFN0MG56Q3FRU09XOHZGWUlUb3JXNTh1eDl4dTZuc3hxT2dBZ0Nzdlp2eFFvZUgzN0VXczIwNXB1anYzaXNYNFJZSmxwN09QR2xKWWM4cXlETmRYLS1kWtIBeEFVX3lxTE5ybDZyemowZjFHN2JZbmhrZFV0cE1PU3dfTV9ucWNxc0xFeDBjZXdqeWc3N3BKRnRyZW16dFd4NW5RMk8tVWtadUlZQ0pjc0lQRlZvWEVvdjhpaEh3ekJoOVhxaVktaWdhWERtLVczWnpaUnFDY2hwcQ?oc=5"
+  },
+  {
+   "title": "노후 상수관망 정비사업 사후관리 평가 우수 지자체에 홍천군 선정",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA2U081UTJuNG03cW1qX0N3MjZLeElLbmRQODQ2SERONVJ2SHF6QUcteWszem03Nm1uZTR4OEtkNjRMcXVTZlVLOGx0bURNd1F5VWc1VkpHSWNua1U4ZkZLWnVmdUlLdjhkRWpBMmE3cTJVdw?oc=5",
+   "source": "웹이코노미",
+   "date": "2026-12-07",
+   "region": "강원",
+   "city": "",
+   "focus": false,
+   "kind": "기사",
+   "tags": [
+    "상수도"
+   ],
+   "summary": "",
+   "figures": [],
+   "group": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBSVGtZVVE0eDhYaEZHNmhrbHZKVzIyaEdFMzd3aTdiVXBFYWV6NVE3aU8wbFNZa2pMejRPZTV1RDg3cGFnTEJxWFJHNkFWeTZCZmlyYktkNFBfbGpRZEZVenRfUnhKaUk?oc=5"
+  },
+  {
+   "title": "양주시, 상수도 운영관리 전국 1위…2024년 이어 두 번째 최우수",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5DRTgyN1BoWDJNTHh1bEhVeXhZaXpFTkRtMDNYcm8tdG1xdVFGZi1kLWFmSG9pWVNmeGtKaHN0Z3JIZW1Nejk5T1dUSjdxMHA1cTIxUmJHLXhxT3lWQkZ2NHliODc?oc=5",
+   "source": "https://www.ppss.kr/",
+   "date": "2026-12-07",
+   "region": "경기",
+   "city": "",
+   "focus": false,
+   "kind": "기사",
+   "tags": [
+    "상수도"
+   ],
+   "summary": "",
+   "figures": [],
+   "group": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5DRTgyN1BoWDJNTHh1bEhVeXhZaXpFTkRtMDNYcm8tdG1xdVFGZi1kLWFmSG9pWVNmeGtKaHN0Z3JIZW1Nejk5T1dUSjdxMHA1cTIxUmJHLXhxT3lWQkZ2NHliODc?oc=5"
+  },
+  {
+   "title": "속초시, 겨울철 수돗물 공급 중단 막는다…동파 예방대책 추진",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBCS01VdV9iS04wWEdGLWw0NmZEckFyTU9ST0g5RVBlVXhhSkFrMHpaV3JacG56WE1xcDI5X0pUUk9HU1VmUENNSnk0a0VISFFkT09qa3RRWlpya0RsUlJGY9IBYEFVX3lxTFBCS01VdV9iS04wWEdGLWw0NmZEckFyTU9ST0g5RVBlVXhhSkFrMHpaV3JacG56WE1xcDI5X0pUUk9HU1VmUENNSnk0a0VISFFkT09qa3RRWlpya0RsUlJGYw?oc=5",
+   "source": "연합뉴스",
+   "date": "2026-12-07",
+   "region": "강원",
+   "city": "",
+   "focus": false,
+   "kind": "기사",
+   "tags": [
+    "상수도"
+   ],
+   "summary": "",
+   "figures": [],
+   "group": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBCS01VdV9iS04wWEdGLWw0NmZEckFyTU9ST0g5RVBlVXhhSkFrMHpaV3JacG56WE1xcDI5X0pUUk9HU1VmUENNSnk0a0VISFFkT09qa3RRWlpya0RsUlJGY9IBYEFVX3lxTFBCS01VdV9iS04wWEdGLWw0NmZEckFyTU9ST0g5RVBlVXhhSkFrMHpaV3JacG56WE1xcDI5X0pUUk9HU1VmUENNSnk0a0VISFFkT09qa3RRWlpya0RsUlJGYw?oc=5"
+  },
+  {
+   "title": "정수장 소형생물 대응체계 구축사업 완료···2년 연속 A등급",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5kQmhxU3hmLV93S29JYVpUa3BXTVhWcFpCSGt4cUJLZnBUazJPOE5DQjdJSVE5Z21aU1JlUXBGMURPZzB6cW1PcFlWb00yNzJfNHM3dlRrNHFJaW9FN1ZaZ1dMbVZ5NG1LTm1fMkVR?oc=5",
+   "source": "https://www.newfilenews.com/",
+   "date": "2026-12-07",
+   "region": "전국",
+   "city": "",
+   "focus": false,
+   "kind": "기사",
+   "tags": [
+    "상수도"
+   ],
+   "summary": "",
+   "figures": [],
+   "group": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5kQmhxU3hmLV93S29JYVpUa3BXTVhWcFpCSGt4cUJLZnBUazJPOE5DQjdJSVE5Z21aU1JlUXBGMURPZzB6cW1PcFlWb00yNzJfNHM3dlRrNHFJaW9FN1ZaZ1dMbVZ5NG1LTm1fMkVR?oc=5"
+  },
+  {
+   "title": "[미국] 인디애나 아메리칸워터, 6천만달러 규모 시모어 정수장 준공",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1TU1ZlX0VieXNCeHp0YzZfNW1QcVFXZjc3ajNIV3lvSXNwSGlTMEY5T3N3VE5PdnNiSFVGRTd3OXdENDF4Wk9tWUtJcmNNX3pmd083djh1bWg1aVR3dm94R1c5cWJoMTZnNnFBWkpnYlNtZ9IBdkFVX3lxTE5XRGR6TThzZUZjdXY5cDdLTGhFUEZ2elRkRlhSTHdzZi1lLWd3aFJ1bnJHVlhZTUgxYnFwRGx5ODdjOHpWMnZDdEdwQkR1dndibGRYemtaQlpwMkdpaGtwQnM4SGhJQzdSOTB2eU9qaENkV28xcmc?oc=5",
+   "source": "워터저널",
+   "date": "2026-12-07",
+   "region": "해외",
+   "city": "",
+   "focus": false,
+   "kind": "기사",
+   "tags": [
+    "상수도"
+   ],
+   "summary": "",
+   "figures": [],
+   "group": "https://news.google.com/rss/articles/CBMickFVX3lxTE1TU1ZlX0VieXNCeHp0YzZfNW1QcVFXZjc3ajNIV3lvSXNwSGlTMEY5T3N3VE5PdnNiSFVGRTd3OXdENDF4Wk9tWUtJcmNNX3pmd083djh1bWg1aVR3dm94R1c5cWJoMTZnNnFBWkpnYlNtZ9IBdkFVX3lxTE5XRGR6TThzZUZjdXY5cDdLTGhFUEZ2elRkRlhSTHdzZi1lLWd3aFJ1bnJHVlhZTUgxYnFwRGx5ODdjOHpWMnZDdEdwQkR1dndibGRYemtaQlpwMkdpaGtwQnM4SGhJQzdSOTB2eU9qaENkV28xcmc?oc=5"
+  },
+  {
+   "title": "전북 연합 밴드, 삼천정수장서 찬양 버스킹으로 온기 전한다",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9TTHdsNHJ5R0VVRE1qVlRVNDBHMEVQTTdWWm9TTGRSYzhTdWVXZUpTSWNNY0VyM203Z0JVRTJWendYX0hsa3hwU1pSZnBVdkx1V0RrUzNSNU9oMTk5SHZPa1JqLVlTZ2tNV3FWcEZaWWrSAXBBVV95cUxPU0x3bDRyeUdFVURNalZUVTQwRzBFUE03VlpvU0xkUmM4U3VlV2VKU0ljTWNFcjNtN2dCVUUyVnp3WF9IbGt4cFNaUmZwVXZMdVdEa1MzUjVPaDE5OUh2T2tSai1ZU2drTVdxVnBGWllq?oc=5",
+   "source": "데일리굿뉴스",
+   "date": "2026-12-07",
+   "region": "전북",
+   "city": "",
+   "focus": false,
+   "kind": "기사",
+   "tags": [
+    "상수도"
+   ],
+   "summary": "",
+   "figures": [],
+   "group": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9TTHdsNHJ5R0VVRE1qVlRVNDBHMEVQTTdWWm9TTGRSYzhTdWVXZUpTSWNNY0VyM203Z0JVRTJWendYX0hsa3hwU1pSZnBVdkx1V0RrUzNSNU9oMTk5SHZPa1JqLVlTZ2tNV3FWcEZaWWrSAXBBVV95cUxPU0x3bDRyeUdFVURNalZUVTQwRzBFUE03VlpvU0xkUmM4U3VlV2VKU0ljTWNFcjNtN2dCVUUyVnp3WF9IbGt4cFNaUmZwVXZMdVdEa1MzUjVPaDE5OUh2T2tSai1ZU2drTVdxVnBGWllq?oc=5"
+  },
+  {
+   "title": "울산시, 8일 오후 11시 50분부터 남구 삼산동 일대 단수",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1ZSGs0TVNxTWJpM2dWRlVhVk1xTDZvMmIxWG53OVZ5blB6RmxNc0JCVDhOX2h6ZmUtUDZhbzFiUkZ1Mjh5SjRDb2l3V3ltSkR0Y2xMQ1RMX1Nsei1tVW1qaFc3NndpeVM0dGFr?oc=5",
+   "source": "CNB뉴스",
+   "date": "2026-12-07",
+   "region": "울산",
+   "city": "",
+   "focus": false,
+   "kind": "기사",
+   "tags": [],
+   "summary": "",
+   "figures": [],
+   "group": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1YTHV6cjRBdnBXRXZDV0dQa2lHb0VrcXR0Q0RtemZCYVhPeWVPRmstSUw3RHVWQWozaVlRamZrS3FVUjAzQkdGcE8xMzl2a2w5OHhzV1JR?oc=5"
+  },
+  {
+   "title": "부산 북항 충장지하차도 누수 하자보수…1개 차로 통제",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5sSE1YY3hOVDh6aTI1WkhhckJXWmNmVzVYRjlJd2ZCck50Zm9MNEo3OG5RWFpvSl8tU19OZDAwWmxLRnUwZkp3RHlaX3lLNllPRS1JUV81Z1ptX1FENXVaY9IBYEFVX3lxTE5sSE1YY3hOVDh6aTI1WkhhckJXWmNmVzVYRjlJd2ZCck50Zm9MNEo3OG5RWFpvSl8tU19OZDAwWmxLRnUwZkp3RHlaX3lLNllPRS1JUV81Z1ptX1FENXVaYw?oc=5",
+   "source": "연합뉴스",
+   "date": "2026-12-07",
+   "region": "부산",
+   "city": "",
+   "focus": false,
+   "kind": "기사",
+   "tags": [],
+   "summary": "",
+   "figures": [],
+   "group": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5sSE1YY3hOVDh6aTI1WkhhckJXWmNmVzVYRjlJd2ZCck50Zm9MNEo3OG5RWFpvSl8tU19OZDAwWmxLRnUwZkp3RHlaX3lLNllPRS1JUV81Z1ptX1FENXVaY9IBYEFVX3lxTE5sSE1YY3hOVDh6aTI1WkhhckJXWmNmVzVYRjlJd2ZCck50Zm9MNEo3OG5RWFpvSl8tU19OZDAwWmxLRnUwZkp3RHlaX3lLNllPRS1JUV81Z1ptX1FENXVaYw?oc=5"
+  },
+  {
+   "title": "누수 신고부터 보수까지 한 번에…수원교육지원청, ‘비 새는 학교건물’ 제로화",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5LUlUxb1JFNm9pbWotNWczeXRFUWZwRmdEM0RzMWFKdWFaNWNfVXo4Wnh5cXhkemR3N1NHMjRnbkg0cFlPeGphazNVaU5DVHdJV3V4dHh0NWZQV3c?oc=5",
+   "source": "경기일보",
+   "date": "2026-12-07",
+   "region": "경기",
+   "city": "",
+   "focus": false,
+   "kind": "기사",
+   "tags": [
+    "지원사업"
+   ],
+   "summary": "",
+   "figures": [],
+   "group": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5LUlUxb1JFNm9pbWotNWczeXRFUWZwRmdEM0RzMWFKdWFaNWNfVXo4Wnh5cXhkemR3N1NHMjRnbkg0cFlPeGphazNVaU5DVHdJV3V4dHh0NWZQV3c?oc=5"
+  },
+  {
+   "title": "\"첨단 산업시설 누수 막는다\"…현엔, '복합방수공법'으로 신기술 인증 획득",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBnYm9ONm1LYWR4MG5ieXJ3ZmszazM0VHNlZmloWmUwU2NrNUo2V0hmdFRKS1JUd1d6R0hlQmk5X3poWW1zaEwwZnJSSFQwX05RaERjeWIzQ1d2TElMeVhyOUdkckhtekdMekHSAW9BVV95cUxOc3lDV0NnRXpqclp0dllya1RkS0dNV1FWOFNVOEV2dUg3aVpXaHQ3U0VsV0hrNmxRcW5DR2NHQ04zaFd3STlNR25xSURlclNudjBsOTg1SEwwZFliazM3ZmotTGVpS1M0dEQtNk9pdXc?oc=5",
+   "source": "머니투데이",
+   "date": "2026-12-07",
+   "region": "전국",
+   "city": "",
+   "focus": false,
+   "kind": "기사",
+   "tags": [],
+   "summary": "",
+   "figures": [],
+   "group": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBnYm9ONm1LYWR4MG5ieXJ3ZmszazM0VHNlZmloWmUwU2NrNUo2V0hmdFRKS1JUd1d6R0hlQmk5X3poWW1zaEwwZnJSSFQwX05RaERjeWIzQ1d2TElMeVhyOUdkckhtekdMekHSAW9BVV95cUxOc3lDV0NnRXpqclp0dllya1RkS0dNV1FWOFNVOEV2dUg3aVpXaHQ3U0VsV0hrNmxRcW5DR2NHQ04zaFd3STlNR25xSURlclNudjBsOTg1SEwwZFliazM3ZmotTGVpS1M0dEQtNk9pdXc?oc=5"
+  },
+  {
+   "title": "커세어 노틸러스 II 수랭 쿨러 누수 문제 확인, 출하 중단 및 브라켓 무상 교체",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5jRldRODdRczVBYWFvTS1PTUw4anEzam1YSGU1OXlOSnZaWnZTaW9XRzczMkNmeXAwbFBSa1p5LWtmUEo1UmgxQg?oc=5",
+   "source": "케이벤치",
+   "date": "2026-12-07",
+   "region": "전국",
+   "city": "",
+   "focus": false,
+   "kind": "기사",
+   "tags": [],
+   "summary": "",
+   "figures": [],
+   "group": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5jRldRODdRczVBYWFvTS1PTUw4anEzam1YSGU1OXlOSnZaWnZTaW9XRzczMkNmeXAwbFBSa1p5LWtmUEo1UmgxQg?oc=5"
+  },
+  {
+   "title": "국가 지출 400조 루피아 누수, 프라보워 대통령 국가지출조달기관 설립",
+   "url": "https://news.google.com/rss/articles/CBMiqgNBVV95cUxNZkV5VnlQcHMwaXZFZzVnUzJrSVRfNlBYWU4wbUFxajBWN1QycGJLVmhOakEyWk5mQjNfM1A0amZnVElEMjRNbkdRVlYxdmx3Z0tTaUJEdDYxY1hZSmtuXzBhbWxQZnBHTW9Fckc1eFBCZlBYZVNvQ3Y5dXViZ1NzZEduSXpwRFZ4dTJnR0czQ3NMdjJfOEYxUnFDX0dmT0NhVjRBYWVfd05LbUNIakVKWWZub0xERUU1NkZhOHpfVVljNEoybXN3ZGdPUm9rLURDU2FULXRTMzNhQU54bTFad1NvMW05ZWM2d1dHMHh1Nm9Tc1A2ZW1XR0NLOTJDOEkyRmdOLVF2YlB4SFJ3bk8ycWJlVEF5QXZIbzh3WjlQdThtRWUwTkVVLWhORFhzX0dXc3Q3M3V0UG1JUExwbTdTeW44RS1LRld2OU9maXhIcVAtRkJBNEhGOG9wWFlEdEhCdE95bjE1WEU4WUpMdDdSaFc2WlYtaV94ckRsSHhzVkJDY29mMjlRMkd6WmJ0dHFQRmlrRUZPWFlSd25rU2JSNk9VTnVZNlNsTVE?oc=5",
+   "source": "IDNFinancials",
+   "date": "2026-12-07",
+   "region": "전국",
+   "city": "",
+   "focus": false,
+   "kind": "기사",
+   "tags": [],
+   "summary": "",
+   "figures": [],
+   "group": "https://news.google.com/rss/articles/CBMiqgNBVV95cUxNZkV5VnlQcHMwaXZFZzVnUzJrSVRfNlBYWU4wbUFxajBWN1QycGJLVmhOakEyWk5mQjNfM1A0amZnVElEMjRNbkdRVlYxdmx3Z0tTaUJEdDYxY1hZSmtuXzBhbWxQZnBHTW9Fckc1eFBCZlBYZVNvQ3Y5dXViZ1NzZEduSXpwRFZ4dTJnR0czQ3NMdjJfOEYxUnFDX0dmT0NhVjRBYWVfd05LbUNIakVKWWZub0xERUU1NkZhOHpfVVljNEoybXN3ZGdPUm9rLURDU2FULXRTMzNhQU54bTFad1NvMW05ZWM2d1dHMHh1Nm9Tc1A2ZW1XR0NLOTJDOEkyRmdOLVF2YlB4SFJ3bk8ycWJlVEF5QXZIbzh3WjlQdThtRWUwTkVVLWhORFhzX0dXc3Q3M3V0UG1JUExwbTdTeW44RS1LRld2OU9maXhIcVAtRkJBNEhGOG9wWFlEdEhCdE95bjE1WEU4WUpMdDdSaFc2WlYtaV94ckRsSHhzVkJDY29mMjlRMkd6WmJ0dHFQRmlrRUZPWFlSd25rU2JSNk9VTnVZNlNsTVE?oc=5"
+  },
+  {
+   "title": "부산해수청 \"충장지하차도 누수, 지반·구조적 특성 때문\"",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAySVE5cVVBSGwxTUEzT2pJNVV5WVc1RTZ3WW9yZkFUNDFwYWdjcmhjazJ0dHdPLU9uZWdiLW1iNW9JVWlxZUxfY3lxckxJNW5NQ1E?oc=5",
+   "source": "노컷뉴스",
+   "date": "2026-12-07",
+   "region": "부산",
+   "city": "",
+   "focus": false,
+   "kind": "기사",
+   "tags": [],
+   "summary": "",
+   "figures": [],
+   "group": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAySVE5cVVBSGwxTUEzT2pJNVV5WVc1RTZ3WW9yZkFUNDFwYWdjcmhjazJ0dHdPLU9uZWdiLW1iNW9JVWlxZUxfY3lxckxJNW5NQ1E?oc=5"
+  },
+  {
+   "title": "[연속기획 3부-⑭축산과] 197억 연어 양식은 무산, 427억 분뇨시설엔 ‘적자’ 경고",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBIeXh2REtpSV9ZMTVZeHRfUWlaaXZqTXJKRVVFQWhEcjU2YXBqYzdVR3RFN0UzQXlQWl9yWERBczNBSmgtUUkxZ0wxaGdtZmVSTjJOckh3OHdMVmZzdUZIR0o2S0JrakhDOVRGdA?oc=5",
+   "source": "K-Life TV",
+   "date": "2026-12-07",
+   "region": "전국",
+   "city": "",
+   "focus": true,
+   "kind": "기사",
+   "tags": [
+    "분뇨"
+   ],
+   "summary": "",
+   "figures": [],
+   "group": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBIeXh2REtpSV9ZMTVZeHRfUWlaaXZqTXJKRVVFQWhEcjU2YXBqYzdVR3RFN0UzQXlQWl9yWERBczNBSmgtUUkxZ0wxaGdtZmVSTjJOckh3OHdMVmZzdUZIR0o2S0JrakhDOVRGdA?oc=5"
+  },
+  {
+   "title": "여름마다 물차 기다리던 덕적도, 모래 속에 물 가두는 '지하수저류댐' 7일부터 시범 가동",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBzOG1heUlocFFmZ0JsVTJuLVVKaFlBalpPcm93RTF6WVBtME00SmZlWFVkX19SeVc0a25ZQTU3aFdTaWVHUkNaWkg3b2cyV245VkczV2dLdFU0SWMxcTUyd2FibjRQTlg0ekhlctIBcEFVX3lxTE9LbWFlSDZhZEstREQ0aGtFNDlOak1rek54bmRHaktPaVJfN09uMU96NHVjcHI3QThiVlEzODNoblBLYTFnbkRZMV9uUW5qcWFRUXREcFE2ZmJhYnlJOE5Nd3E3cTJhZjBoZWc4S2xEdmQ?oc=5",
+   "source": "한국미디어창업뉴스",
+   "date": "2026-12-07",
+   "region": "전국",
+   "city": "",
+   "focus": false,
+   "kind": "기사",
+   "tags": [
+    "지하수"
+   ],
+   "summary": "",
+   "figures": [],
+   "group": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBzOG1heUlocFFmZ0JsVTJuLVVKaFlBalpPcm93RTF6WVBtME00SmZlWFVkX19SeVc0a25ZQTU3aFdTaWVHUkNaWkg3b2cyV245VkczV2dLdFU0SWMxcTUyd2FibjRQTlg0ekhlctIBcEFVX3lxTE9LbWFlSDZhZEstREQ0aGtFNDlOak1rek54bmRHaktPaVJfN09uMU96NHVjcHI3QThiVlEzODNoblBLYTFnbkRZMV9uUW5qcWFRUXREcFE2ZmJhYnlJOE5Nd3E3cTJhZjBoZWc4S2xEdmQ?oc=5"
+  },
+  {
+   "title": "(영상)폭우 속 정화조에 빠진 말…소방대원들 극적 구조",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBDdGpxZUtxZUlFMWJXTlpWUzJqS0xNSHEwcHR6QnpyYWpzUU53WXBvcU9yWXZqUVlZSXhORWFnNlpXZkRwV05Zb1lKVEdkd2tqdVFVRjJxZ0xHbTlrQ3lCMDlqc3k?oc=5",
+   "source": "KNEWSLA",
+   "date": "2026-12-07",
+   "region": "전국",
+   "city": "",
+   "focus": true,
+   "kind": "기사",
+   "tags": [
+    "정화조"
+   ],
+   "summary": "",
+   "figures": [],
+   "group": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBDdGpxZUtxZUlFMWJXTlpWUzJqS0xNSHEwcHR6QnpyYWpzUU53WXBvcU9yWXZqUVlZSXhORWFnNlpXZkRwV05Zb1lKVEdkd2tqdVFVRjJxZ0xHbTlrQ3lCMDlqc3k?oc=5"
+  },
+  {
    "title": "대구시, ‘2026 공공하수도 운영·관리 실태점검’ 우수 기관 선정",
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE10aXNiei1UM204eDhIVlFNZnI0S2ozNV85bHRfamF2OVduNkxUdW0ybGo1OVBHQ2o4c3ZrNzFMSGxlRWJUcS1iMXJwWTFpdTEyeGJCaEEtQ3ZPZjg4dm9zUFc5OWQ3QUhqeHN3Q1VsVQ?oc=5",
    "source": "뉴스파이어",
@@ -430,6 +1006,796 @@
    "summary": "",
    "figures": [],
    "group": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1SM3kzOWxHMXduUlhaUzZzQkNwX0NISTN4N0prWjNYandYSk9tNW1yS2xyRzVYQXk3dmNNbUVOcG96c1ZnWHQzT3hDNWQxcVVSU3gxdGxnYW5UQVA0MmJBa2pXNXg?oc=5"
+  },
+  {
+   "title": "부산 일광하수처리장 하루 8000㎥ 증설",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5KWlVnNUF2M3ZuUTJoLTZQeDlVT1p0cC1BRUdKU2FjLURSaC1vd1pvcFFrQTBQN1Rpc3p1MHFpZTFNdjc4VkFndFlpRHdTMmMzaHhEdkNCVDAtdUhRLUpVcFlodTFLT09UeHc?oc=5",
+   "source": "토목신문",
+   "date": "2026-12-06",
+   "region": "부산",
+   "city": "",
+   "focus": false,
+   "kind": "기사",
+   "tags": [
+    "하수처리장"
+   ],
+   "summary": "",
+   "figures": [],
+   "group": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5KWlVnNUF2M3ZuUTJoLTZQeDlVT1p0cC1BRUdKU2FjLURSaC1vd1pvcFFrQTBQN1Rpc3p1MHFpZTFNdjc4VkFndFlpRHdTMmMzaHhEdkNCVDAtdUhRLUpVcFlodTFLT09UeHc?oc=5"
+  },
+  {
+   "title": "대구시, 공공하수도 운영 관리 우수기관 선정",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1Ma0Q2VzY2ZGllemRRNXlqYXRHWmxQUHA2emR3dlFkZXQzbkYwZ291ZW9HY2JoejVHVWtCeUl3aHEyRmlnSW85U0VpY1dCV1BKSWlkSGZVcGk?oc=5",
+   "source": "경북신문",
+   "date": "2026-12-06",
+   "region": "대구",
+   "city": "",
+   "focus": false,
+   "kind": "기사",
+   "tags": [],
+   "summary": "",
+   "figures": [],
+   "group": "https://news.google.com/rss/articles/CBMib0FVX3lxTE10aXNiei1UM204eDhIVlFNZnI0S2ozNV85bHRfamF2OVduNkxUdW0ybGo1OVBHQ2o4c3ZrNzFMSGxlRWJUcS1iMXJwWTFpdTEyeGJCaEEtQ3ZPZjg4dm9zUFc5OWQ3QUhqeHN3Q1VsVQ?oc=5"
+  },
+  {
+   "title": "대구시, 공공하수도 운영 우수기관…침수 예방·에너지 절감 호평",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5pWDBwVUxWUGh5aXdKeGJ6cTJBaThPaXJnTzRnQnFycWVRRkFWS2U2TjNDTGUzZ3VhdlNCbDE4Ylh1aDZybFRMV1BaemxPZGdTa2F0SGJoeXlWZw?oc=5",
+   "source": "경북매일",
+   "date": "2026-12-06",
+   "region": "대구",
+   "city": "",
+   "focus": false,
+   "kind": "기사",
+   "tags": [
+    "침수"
+   ],
+   "summary": "",
+   "figures": [],
+   "group": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5pWDBwVUxWUGh5aXdKeGJ6cTJBaThPaXJnTzRnQnFycWVRRkFWS2U2TjNDTGUzZ3VhdlNCbDE4Ylh1aDZybFRMV1BaemxPZGdTa2F0SGJoeXlWZw?oc=5"
+  },
+  {
+   "title": "[동두천 민선 9기 공약 대해부⑦] 하수처리시설 지하화·AI 안전망, 생활환경 바꾼다",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1Kb0w3azFEbllubmxQQ2ViLW1vN190U0VBMmd1TWs1V3NXM0tmRTBlZ3B6aTdOMlhpUW5WTlA1UWdoUEZla2NiQmVvTzRUT1N6Z29nMjdPQXZXY3lUUDdTejhtb0hGMWxHQ2w0RXB3?oc=5",
+   "source": "뉴스타운",
+   "date": "2026-12-06",
+   "region": "경기",
+   "city": "",
+   "focus": false,
+   "kind": "기사",
+   "tags": [
+    "하수처리장"
+   ],
+   "summary": "",
+   "figures": [],
+   "group": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1Kb0w3azFEbllubmxQQ2ViLW1vN190U0VBMmd1TWs1V3NXM0tmRTBlZ3B6aTdOMlhpUW5WTlA1UWdoUEZla2NiQmVvTzRUT1N6Z29nMjdPQXZXY3lUUDdTejhtb0hGMWxHQ2w0RXB3?oc=5"
+  },
+  {
+   "title": "충주시, 공공하수도 관리 역량 전국 평가서 2년 연속 인정",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9INWxLay0tcUJzQWhPVzBEaU9qXzVzZGJsbjBGUDdndVp3RDNxOEktcVlSSDhTMnZIa0xHdjNGblJVbGg4d2V5am50SkVTVGVWaDlERW9PV0JsR2VCZUJTR3VPalJadDMzSzNCQndR?oc=5",
+   "source": "충청도민일보",
+   "date": "2026-12-06",
+   "region": "충북",
+   "city": "",
+   "focus": false,
+   "kind": "기사",
+   "tags": [],
+   "summary": "",
+   "figures": [],
+   "group": "https://news.google.com/rss/articles/CBMickFVX3lxTE1WUjZwRVA1T2dUQmRuWG1Yb2plcHh2Q2FqVnVIWVN2cTVjR29kYVp0QXRRN0ZsRExRZFBUaVpyWUlGSjk3bkZTWmJKMDNMbTltalBUSXVCTUxiWHNaV0xXMjFKVXZnRW9RQ241Y3RzOV8tZ9IBckFVX3lxTE1WUjZwRVA1T2dUQmRuWG1Yb2plcHh2Q2FqVnVIWVN2cTVjR29kYVp0QXRRN0ZsRExRZFBUaVpyWUlGSjk3bkZTWmJKMDNMbTltalBUSXVCTUxiWHNaV0xXMjFKVXZnRW9RQ241Y3RzOV8tZw?oc=5"
+  },
+  {
+   "title": "부천시, 공공하수도 실태평가 8년 연속 우수기관 선정",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9obG45TEI1Y1hQMWdibVVkX3VPQjBsblFMc3pTMldSMjVkUVVNNkFLR1FzdXNwX2prWWpPQkRQTUdFZEZNUG1Yb096ZHpRQW40TmZBOUtiTi14YnlMd1FuZ1FjVk8xLTUxOE14dnNaSmZUQdIBdkFVX3lxTE1wVnBjaWJWQUlXM1JtX1U3b05UdGZGbTBEcHhuMktDdEJ3eFdpdDFwWXhuV2VRU2FBdWtDVk16bGNhemNXSGFfM2JkaXBiVTZ6dnNUbnJnVGFITFI5b2pzNGUyTFpqTnF5TGhLZkJlUkIxSVp4a0E?oc=5",
+   "source": "부천저널",
+   "date": "2026-12-06",
+   "region": "경기",
+   "city": "",
+   "focus": false,
+   "kind": "기사",
+   "tags": [],
+   "summary": "",
+   "figures": [],
+   "group": "https://news.google.com/rss/articles/CBMickFVX3lxTE9obG45TEI1Y1hQMWdibVVkX3VPQjBsblFMc3pTMldSMjVkUVVNNkFLR1FzdXNwX2prWWpPQkRQTUdFZEZNUG1Yb096ZHpRQW40TmZBOUtiTi14YnlMd1FuZ1FjVk8xLTUxOE14dnNaSmZUQdIBdkFVX3lxTE1wVnBjaWJWQUlXM1JtX1U3b05UdGZGbTBEcHhuMktDdEJ3eFdpdDFwWXhuV2VRU2FBdWtDVk16bGNhemNXSGFfM2JkaXBiVTZ6dnNUbnJnVGFITFI5b2pzNGUyTFpqTnF5TGhLZkJlUkIxSVp4a0E?oc=5"
+  },
+  {
+   "title": "이장섭 청주시장, 원도심 하수관로 정비 현장점검",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5mdXFxWUlkWEFxUFRpUWd2UmhjWjFyNnNlYkVkSVpNZlNqdnJCT0FtYktrUWlxVjZrUG5ZdHU1MEY5bHkyWi1JVnNNVDIxWV83Uzh4WTFUdF8xcEU4UHg5d2g0a2NmN3pkQkRTODFn0gFuQVVfeXFMTmZ1cXFZSWRYQXFQVGlRZ3ZSaGNaMXI2c2ViRWRJWk1mU2p2ckJPQW1iS2tRaXFWNmtQbll0dTUwRjlseTJaLUlWc01UMjFZXzdTOHhZMVR0XzFwRThQeDl3aDRrY2Y3emRCRFM4MWc?oc=5",
+   "source": "중부매일",
+   "date": "2026-12-06",
+   "region": "충북",
+   "city": "",
+   "focus": false,
+   "kind": "기사",
+   "tags": [
+    "점검",
+    "하수관로"
+   ],
+   "summary": "",
+   "figures": [],
+   "group": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1RR3lsaXc4ZHotT2YzWFlacXFkdjhnSmpFNk5QLXBIaVFxamRVUFNhOFNkU1dzT09wZnNneGtVZkc3R3ZWU0NINHlBbENIa3Z1MGpJd1JsUGF5TGktOWVyMG0yODhocVN5TjItRVJwdkjSAXRBVV95cUxNTmJJRk9zWWd3WFUzemdXWms5U0tobjdZM1F3ZUNubVRhSnAydE5scUZOcUVIV1hzSHVZU1F5d0gxQ013MjNIekpPeUdPeHhKeGpDcU13ZW16bWNTTVVnbHEyQjFhcFVnZWF1WDhvV2RxME5PTQ?oc=5"
+  },
+  {
+   "title": "이장섭 청주시장, 무심천처리구역 하수관로 정비 현장 점검",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5RQ0pPUlZyOC1LYk9VWjM5ZEFRQTRkSE9Tdmt4MTA1VEVab1Q1SkdHbWRtY01wMThVbGhMc1VETGc3QXhvN0M3a3NqQ2ZNYWtNUDlaMWxUbnR2UlhORjNBYjFoTzZhaXds?oc=5",
+   "source": "충청타임즈",
+   "date": "2026-12-06",
+   "region": "충북",
+   "city": "",
+   "focus": false,
+   "kind": "기사",
+   "tags": [
+    "점검",
+    "하수관로"
+   ],
+   "summary": "",
+   "figures": [],
+   "group": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1RR3lsaXc4ZHotT2YzWFlacXFkdjhnSmpFNk5QLXBIaVFxamRVUFNhOFNkU1dzT09wZnNneGtVZkc3R3ZWU0NINHlBbENIa3Z1MGpJd1JsUGF5TGktOWVyMG0yODhocVN5TjItRVJwdkjSAXRBVV95cUxNTmJJRk9zWWd3WFUzemdXWms5U0tobjdZM1F3ZUNubVRhSnAydE5scUZOcUVIV1hzSHVZU1F5d0gxQ013MjNIekpPeUdPeHhKeGpDcU13ZW16bWNTTVVnbHEyQjFhcFVnZWF1WDhvV2RxME5PTQ?oc=5"
+  },
+  {
+   "title": "LH, 시흥장현 하수관로 4.63㎞ 보수공법 재공모",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1rMTYwb1hVQS11U0FYSFI4WC1OTDdiSjM3Y3NRZl82Tl9uSDlYUjNGN3dYX1NLRFlIb1NRdkF3UGlHQ3pTclBiRTh3QWNLZW5HajVOQkVZeHMtcXJlYVNHWWdZY211R3dEX0E?oc=5",
+   "source": "토목신문",
+   "date": "2026-12-06",
+   "region": "경기",
+   "city": "",
+   "focus": false,
+   "kind": "기사",
+   "tags": [
+    "하수관로"
+   ],
+   "summary": "",
+   "figures": [],
+   "group": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1rMTYwb1hVQS11U0FYSFI4WC1OTDdiSjM3Y3NRZl82Tl9uSDlYUjNGN3dYX1NLRFlIb1NRdkF3UGlHQ3pTclBiRTh3QWNLZW5HajVOQkVZeHMtcXJlYVNHWWdZY211R3dEX0E?oc=5"
+  },
+  {
+   "title": "울산 동구 쇠평마을 하수관로 3㎞ 부설공사 준공",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9mT0pYclEyNVNiUkpneHVqcXlheFFCaXV3QnJmWXJVcmRld0lKeEZ6V2k4bUNXTTNlUzVCa1dHZnpmYTllcm4wcVlrS2w5RklzVUhSbF9oRW9SVnhYbUpGdUg2V0dqeUZkRkg5Ql9n0gFyQVVfeXFMTmhhUU5Dc3V4TXVOa09MYVBQZzBHWll3SjZEd2hwTEg4N1o0QXgxczB5dFcyVFdidnlwa29KbXRrU0RQWGpRTWZYSUhfSkUyb21JY0d1YXQzSTJWSTNhdThBR2VfaUVJZ2NjbzNsYXd5TU1R?oc=5",
+   "source": "울산신문",
+   "date": "2026-12-06",
+   "region": "울산",
+   "city": "",
+   "focus": false,
+   "kind": "기사",
+   "tags": [
+    "하수관로"
+   ],
+   "summary": "",
+   "figures": [],
+   "group": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE91TXBEeHNXbHdqTmV2clZPX2dDRzJMNnpPVU9JVG9fWFBCSUpVQzNURWZxb0xJeHJ1czN4U3NjdWdQWFFyLUlfT3RpU1htRi1XQVE?oc=5"
+  },
+  {
+   "title": "춘천 노후하수관 2.8㎞ 비굴착 정비",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1fWUNrcVA4anhBWjB6bFdTUEZ6czF2WjNaZ0tIdE4xS05Kd1BQbkg0NEdTTHQxbDBRNGJmblFibXREaEdPRjJuWldTUUFvLVlzbXlSQU5jRWNQYVJDeTZWQzNFMUM4ejF2a2c?oc=5",
+   "source": "토목신문",
+   "date": "2026-12-06",
+   "region": "강원",
+   "city": "",
+   "focus": false,
+   "kind": "기사",
+   "tags": [
+    "하수관로"
+   ],
+   "summary": "",
+   "figures": [],
+   "group": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9td1RJZVFrQnBrV3VFc21xWkpyX21PeHUtaVk2MVIwSXVFRW1DbG5tbmFqOUVkaGRBWWFwZzh5aTR4NkY5SlQtU0hLWERpY0xXM2t5MWE2X1o5S2NyQXQ5bDhVUC12RlBmVmMxTmt3UzTSAXRBVV95cUxNRXRZRHFRcnRjVGpPV0l2WU5ObkRaU25IUlFRT211TllUZG1BSVFjU0dyWkUxcTdJaHZTRHdaWnBBY1JlWkZQenl2NU5JdVg1bEhpZmtVTGk5cHoyME95OHI2WUhkMEd6ek5xMDJhUVNUcEx5aQ?oc=5"
+  },
+  {
+   "title": "[건설신기술]하수관 정밀시공 기술로 지하안전의 새 지평 연다",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ITXhFQnh0WkZBVGtIZGV1ZVdSLTJlVnJoUW1vTTZqWXJ1UXhvZnZkb0JrMnJFMzdFTGRheFZ6dFRhNlc1dW1Ca0NSUmM1OERtS0ZabDRHekpkX3dsRGt6M3lTbUNHMklsYmc?oc=5",
+   "source": "토목신문",
+   "date": "2026-12-06",
+   "region": "전국",
+   "city": "",
+   "focus": false,
+   "kind": "기사",
+   "tags": [
+    "하수관로"
+   ],
+   "summary": "",
+   "figures": [],
+   "group": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ITXhFQnh0WkZBVGtIZGV1ZVdSLTJlVnJoUW1vTTZqWXJ1UXhvZnZkb0JrMnJFMzdFTGRheFZ6dFRhNlc1dW1Ca0NSUmM1OERtS0ZabDRHekpkX3dsRGt6M3lTbUNHMklsYmc?oc=5"
+  },
+  {
+   "title": "침수 막고 탄소 줄이고 냄새 잡고 대구 하수도의 삼박자",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9pazlMdWtmQ19iR2dqNmhtSnRZX182bzRoNHhuUmhTTERFZ3VOUDRQUGctTHJ2ZVlJZHJMcnFfcmQySlo3bFZydHQ0eUgyQXBZekNWRE0tbTRPMDNieTJ4X2x0LUVaZ3E5YldSSVFFa27SAXRBVV95cUxQT0tyT21EbzJLbTIwUExhOWVaY2t6eDdBUXVmcm9fR3hwdV9ON3EtSGg5OHJKd1lTN0VRMUJmR0VtWXpvUmFacE54blZ1NlNYX1RwT2dZU2ZLVDJlLTRVYXVMZUo5M2s0YnRyaHQ4d2hEbEsxNA?oc=5",
+   "source": "뉴스클레임",
+   "date": "2026-12-06",
+   "region": "대구",
+   "city": "",
+   "focus": false,
+   "kind": "기사",
+   "tags": [
+    "침수"
+   ],
+   "summary": "",
+   "figures": [],
+   "group": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9pazlMdWtmQ19iR2dqNmhtSnRZX182bzRoNHhuUmhTTERFZ3VOUDRQUGctTHJ2ZVlJZHJMcnFfcmQySlo3bFZydHQ0eUgyQXBZekNWRE0tbTRPMDNieTJ4X2x0LUVaZ3E5YldSSVFFa27SAXRBVV95cUxQT0tyT21EbzJLbTIwUExhOWVaY2t6eDdBUXVmcm9fR3hwdV9ON3EtSGg5OHJKd1lTN0VRMUJmR0VtWXpvUmFacE54blZ1NlNYX1RwT2dZU2ZLVDJlLTRVYXVMZUo5M2s0YnRyaHQ4d2hEbEsxNA?oc=5"
+  },
+  {
+   "title": "대구시, 땅속 상·하수도 지도 정밀 보정…안전사고 막는다",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9tWWh6OE1Qd3QtYzZxZGloNWxjeGhueHUxdlBqN05BQWJrWUdDeXk5VXdia3N3eDNhYmFEeE9RRVNzU21peXU4bDhmMXRnWGpYaVkyb0QwRVN3OFhnT1BsdWlOTXJKWFVP?oc=5",
+   "source": "대경일보",
+   "date": "2026-12-06",
+   "region": "대구",
+   "city": "",
+   "focus": false,
+   "kind": "기사",
+   "tags": [],
+   "summary": "",
+   "figures": [],
+   "group": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9tWWh6OE1Qd3QtYzZxZGloNWxjeGhueHUxdlBqN05BQWJrWUdDeXk5VXdia3N3eDNhYmFEeE9RRVNzU21peXU4bDhmMXRnWGpYaVkyb0QwRVN3OFhnT1BsdWlOTXJKWFVP?oc=5"
+  },
+  {
+   "title": "대구시, 공공하수도 운영·관리 실태점검 ‘우수 기관’",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE52ZFpfanpVNVNqTEVJdm1XQlRybTVzd2tZQk52eS1NNVVwM3NoUXNxc0lJVF81bTFTdlBBSlRXZzVMZ2t5OTk0SHR1VGEwUlp0NFFaSl9oVFhmLURCbmtEWGFQYUlYbFNV?oc=5",
+   "source": "대경일보",
+   "date": "2026-12-06",
+   "region": "대구",
+   "city": "",
+   "focus": false,
+   "kind": "기사",
+   "tags": [
+    "점검"
+   ],
+   "summary": "",
+   "figures": [],
+   "group": "https://news.google.com/rss/articles/CBMib0FVX3lxTE10aXNiei1UM204eDhIVlFNZnI0S2ozNV85bHRfamF2OVduNkxUdW0ybGo1OVBHQ2o4c3ZrNzFMSGxlRWJUcS1iMXJwWTFpdTEyeGJCaEEtQ3ZPZjg4dm9zUFc5OWQ3QUhqeHN3Q1VsVQ?oc=5"
+  },
+  {
+   "title": "충주 공공하수도, 시 최초 2년 연속 '우수기관'",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9pQVpsLUVZdm5YU19DNFQ5d0FVcjVXS2xTaGQwOW01Zm9IU1BOVkpkQ1BHLWFRSWxwZTBtTUNCVzlwTUZvd0dwd3Ezd0JST1p4WWxRdzY1WVYtSVd3X09tZkt3?oc=5",
+   "source": "충북일보",
+   "date": "2026-12-06",
+   "region": "충북",
+   "city": "",
+   "focus": false,
+   "kind": "기사",
+   "tags": [],
+   "summary": "",
+   "figures": [],
+   "group": "https://news.google.com/rss/articles/CBMickFVX3lxTE1WUjZwRVA1T2dUQmRuWG1Yb2plcHh2Q2FqVnVIWVN2cTVjR29kYVp0QXRRN0ZsRExRZFBUaVpyWUlGSjk3bkZTWmJKMDNMbTltalBUSXVCTUxiWHNaV0xXMjFKVXZnRW9RQ241Y3RzOV8tZ9IBckFVX3lxTE1WUjZwRVA1T2dUQmRuWG1Yb2plcHh2Q2FqVnVIWVN2cTVjR29kYVp0QXRRN0ZsRExRZFBUaVpyWUlGSjk3bkZTWmJKMDNMbTltalBUSXVCTUxiWHNaV0xXMjFKVXZnRW9RQ241Y3RzOV8tZw?oc=5"
+  },
+  {
+   "title": "충주시, 하수도 운영 2년 연속 ‘우수’…에너지 자립률 32% 돌파·침수 예방 호평",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5WOUVyWExzNHpDVTIxeUFMaE5ROTJkMGVnMzFZbEoyVHQ1aHlucl8xaERrSy1EUTItU01PdFhNU3lpZTJZRzRHZkQ3am5aQ3dKYVBYLWI1VTI0aGUyaDAxR2pfT0ZGRlJKWHc?oc=5",
+   "source": "충청매일",
+   "date": "2026-12-06",
+   "region": "충북",
+   "city": "",
+   "focus": false,
+   "kind": "기사",
+   "tags": [
+    "침수"
+   ],
+   "summary": "",
+   "figures": [],
+   "group": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5WOUVyWExzNHpDVTIxeUFMaE5ROTJkMGVnMzFZbEoyVHQ1aHlucl8xaERrSy1EUTItU01PdFhNU3lpZTJZRzRHZkQ3am5aQ3dKYVBYLWI1VTI0aGUyaDAxR2pfT0ZGRlJKWHc?oc=5"
+  },
+  {
+   "title": "대구시, 전국 공공하수도 관리 우수 기관 선정…선제적 물 관리 역량 입증",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9QZzNScjZvblM2YmdYNlJNSjZETGtLREpGWWsycm5CVXJDb0h1N3F6d251OVdLd3VLVG1zY0ExZUxvaE5zRDBta3djdUJpTmlMamlTcmpRNjY5NUQ1ckJfbGF1UlRodWt2?oc=5",
+   "source": "더쎈뉴스",
+   "date": "2026-12-06",
+   "region": "대구",
+   "city": "",
+   "focus": false,
+   "kind": "기사",
+   "tags": [],
+   "summary": "",
+   "figures": [],
+   "group": "https://news.google.com/rss/articles/CBMib0FVX3lxTE10aXNiei1UM204eDhIVlFNZnI0S2ozNV85bHRfamF2OVduNkxUdW0ybGo1OVBHQ2o4c3ZrNzFMSGxlRWJUcS1iMXJwWTFpdTEyeGJCaEEtQ3ZPZjg4dm9zUFc5OWQ3QUhqeHN3Q1VsVQ?oc=5"
+  },
+  {
+   "title": "대구시, 2026년 공공하수도 운영·관리 실태점검 우수 기관 선정",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBTRkdxZGV6Q1B1SENHOWpYSFRubnFzNWFBSXQyZzdYZ1ktLUFuMkdiY0J0VFZSa2lGVF9Jd1R6cXQwTEowaDZ4SmRhbV9EeFdrSndEYVVZeUpOVUQwS0V6UU9pSEVZOUx2MlhOVTdqNFJQUQ?oc=5",
+   "source": "웹이코노미",
+   "date": "2026-12-06",
+   "region": "대구",
+   "city": "",
+   "focus": false,
+   "kind": "기사",
+   "tags": [
+    "점검"
+   ],
+   "summary": "",
+   "figures": [],
+   "group": "https://news.google.com/rss/articles/CBMib0FVX3lxTE10aXNiei1UM204eDhIVlFNZnI0S2ozNV85bHRfamF2OVduNkxUdW0ybGo1OVBHQ2o4c3ZrNzFMSGxlRWJUcS1iMXJwWTFpdTEyeGJCaEEtQ3ZPZjg4dm9zUFc5OWQ3QUhqeHN3Q1VsVQ?oc=5"
+  },
+  {
+   "title": "아산, ‘올바른 생활하수 배출 캠페인’ 추진…하수 역류 예방 앞장",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5ISDVlZmpMN0dXbUpFMl91ZnhrSGFJNHQ4bzkxTVZFdFBMNEFseGM0QzNMWFQ2emdXM3l2MVRuSE1IYVRSTFI3UWRLOEFfeTFhX3BnYTMtRENNZGhGNUYwOHBGa3FRcVQ5SnZR?oc=5",
+   "source": "아산데스크",
+   "date": "2026-12-06",
+   "region": "충남",
+   "city": "",
+   "focus": false,
+   "kind": "기사",
+   "tags": [
+    "유출"
+   ],
+   "summary": "",
+   "figures": [],
+   "group": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5XSFpSd3J2dE9lX0pZNUlVLWZ1NU1wbWVEbmdjVkpzYlhDLXFjQXVDRUVWd3NXUkdJdnRHMzRMTVBhTWwzQ0hSNTJBUHRkUEpnT1ZIdkZNdDNWUmxObGN1d3VMa3dhQVZCRGRua1dYRnQ1LTlKM2c?oc=5"
+  },
+  {
+   "title": "땅속 수도관 위치 다시 잰다…대구 동·북·수성구 320㎞ 정비",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA1bkpNQUZNWk91NnZ4eEZKRnFiMUI5ZWRmOHV2RzlBVTBXX2EwSzV3b0wzSV91d1RCcUQ2eDYxSlByNTduSTd4ZVJnWXdvTk5qQWhNbXd3TDdTZw?oc=5",
+   "source": "경북매일",
+   "date": "2026-12-06",
+   "region": "대구",
+   "city": "",
+   "focus": false,
+   "kind": "기사",
+   "tags": [],
+   "summary": "",
+   "figures": [],
+   "group": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA1bkpNQUZNWk91NnZ4eEZKRnFiMUI5ZWRmOHV2RzlBVTBXX2EwSzV3b0wzSV91d1RCcUQ2eDYxSlByNTduSTd4ZVJnWXdvTk5qQWhNbXd3TDdTZw?oc=5"
+  },
+  {
+   "title": "일본 맨홀 카드 우편 배송 안 해…현장서 1인 1장 배포",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4wMmZYTVY0T0RGNWUzWnU3VkFqNDhXZ3FJRVMycTF0QmlJenV0YXJ3UzBYLUZldlVmWGJaYU5DcEFtMUxUYTJZQTdLa0taal9scmNMd1N4dlZobGVyS1JvTFBhN2V5dw?oc=5",
+   "source": "비건뉴스",
+   "date": "2026-12-06",
+   "region": "해외",
+   "city": "",
+   "focus": false,
+   "kind": "기사",
+   "tags": [],
+   "summary": "",
+   "figures": [],
+   "group": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4wMmZYTVY0T0RGNWUzWnU3VkFqNDhXZ3FJRVMycTF0QmlJenV0YXJ3UzBYLUZldlVmWGJaYU5DcEFtMUxUYTJZQTdLa0taal9scmNMd1N4dlZobGVyS1JvTFBhN2V5dw?oc=5"
+  },
+  {
+   "title": "사천시, 내년부터 분뇨 수집‧운반 수수료 인상",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5wZFFmTkt1Y3JBT1ZTNlBuLUwwT2RrQmZlU0otRVFva0FkM1pua29FdU5WUjlValE1OFJBNGZRSlZDTHIyWi1rR05mN0M2d0wxUGlsa3FCNnhNMG9IVF9Oc2d0NnI3dXQ0cWJCdNIBb0FVX3lxTE1jZ29XY3NINzU2aC1pZFBneXZQeERpNlQ1TWYwWlRORnBQQjVodTJxQmRDSE5OcTRLbGRBTzN2bXdub0RDUnl0S0I4eFRlZjduSHVNSmx1bG1xWlhjQ2tnanRTeVJqUWJIc2oya2VQTQ?oc=5",
+   "source": "경남저널",
+   "date": "2026-12-06",
+   "region": "경남",
+   "city": "",
+   "focus": true,
+   "kind": "기사",
+   "tags": [
+    "분뇨"
+   ],
+   "summary": "",
+   "figures": [],
+   "group": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8zYnZTNGFXUk9xWDJGdm9nVENLMndHSUppcGo2OW0yNFNEblVoM1ZyWC1XY0s2WnkzZ2RzdFlSQm13bnVqLWswWXRyYWlEdG5PRXdYRg?oc=5"
+  },
+  {
+   "title": "대구 상수도, 동절기 급수대책 추진… 한파·동파 총력 대응",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5mWGM2S3E5UTczd2lHNW5ORzZwQTlyb0FzVXlnRTRiSFBTTy1ETTNXZUxvdlRfOFdYRzJrc3Z3WWhVVDJPU2NjV2dKTDBxZlA2ZC16Q0RTQXJNRzFBZUxuOHdYT3FydnBrRXZn?oc=5",
+   "source": "BBS 불교방송",
+   "date": "2026-12-06",
+   "region": "대구",
+   "city": "",
+   "focus": false,
+   "kind": "기사",
+   "tags": [
+    "상수도"
+   ],
+   "summary": "",
+   "figures": [],
+   "group": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5mWGM2S3E5UTczd2lHNW5ORzZwQTlyb0FzVXlnRTRiSFBTTy1ETTNXZUxvdlRfOFdYRzJrc3Z3WWhVVDJPU2NjV2dKTDBxZlA2ZC16Q0RTQXJNRzFBZUxuOHdYT3FydnBrRXZn?oc=5"
+  },
+  {
+   "title": "대구시, 겨울철 상수도 동파 예방…동절기 급수대책 추진",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4tOUM0WW5zRUVfa0lObUlmMW1BRTRLLXhEV2ZSMHlmSHZ3TnpLejdHeWoxbDdBRXlYb2pzeEtUMkFCZjhQOHZyQTRzdHo1U29MNW13YUJSYzdzN3FTZDdrREJ5Tkw?oc=5",
+   "source": "매일일보",
+   "date": "2026-12-06",
+   "region": "대구",
+   "city": "",
+   "focus": false,
+   "kind": "기사",
+   "tags": [
+    "상수도"
+   ],
+   "summary": "",
+   "figures": [],
+   "group": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9mVFZEbzJ3OEx4a1FSZlFaZ3IyZDVtZ3pTa2hFNUI2RXpfOTFtNkJFUUhIdVVCcTluejNhYjZkVldMajdjN21nc1ZESHJrSWZ5dFlGVmFzWVk?oc=5"
+  },
+  {
+   "title": "대구시 상수도사업본부, 겨울철 수도 동파 막는다… 24시간 긴급 복구 체계 가동",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9fT2R4cFgwc3VXbzRUS2tkN0xIMVo3TV94THN3cWlueWo3ME5QWFlRVWZaT3FrUXNTaTRocGoyQkJMdnI0cW41Q0x2cWs5MzVENkR0bTNick5haWhzTXhRYl9tSEFoZk1hMlE?oc=5",
+   "source": "www.hidomin.com",
+   "date": "2026-12-06",
+   "region": "대구",
+   "city": "",
+   "focus": false,
+   "kind": "기사",
+   "tags": [
+    "상수도"
+   ],
+   "summary": "",
+   "figures": [],
+   "group": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9mVFZEbzJ3OEx4a1FSZlFaZ3IyZDVtZ3pTa2hFNUI2RXpfOTFtNkJFUUhIdVVCcTluejNhYjZkVldMajdjN21nc1ZESHJrSWZ5dFlGVmFzWVk?oc=5"
+  },
+  {
+   "title": "대구시, 겨울철 한파 대비 상수도 비상대응체계 가동...동파·누수 피해 막는다",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB4Ukh2N3o4ckF0c29oY3ZpdExPeHdjbTJXLWdLMmVqRnItV3BqWk1GMFplbW9Oc3VBNnkzc3pwY2FPYnBGT1NPcko1cHBlN3lHN0NuWE84M0h5d2tEakNibHJUVEF4RDNJc0xz?oc=5",
+   "source": "프레시안",
+   "date": "2026-12-06",
+   "region": "대구",
+   "city": "",
+   "focus": false,
+   "kind": "기사",
+   "tags": [
+    "상수도"
+   ],
+   "summary": "",
+   "figures": [],
+   "group": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9mVFZEbzJ3OEx4a1FSZlFaZ3IyZDVtZ3pTa2hFNUI2RXpfOTFtNkJFUUhIdVVCcTluejNhYjZkVldMajdjN21nc1ZESHJrSWZ5dFlGVmFzWVk?oc=5"
+  },
+  {
+   "title": "고흥, 2026년 노후 상수도 정비사업 최우수 지자체 선정",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE80VmF2d0NYaXJVbnNDMlRHMlRmRElERm1tcl96SkxUbzlxbWROTTUzSWdKazBGZy1FNEV2TmhmZ19sS3dZcTg0YUR5SEstdFhLNm9HOGpRZGo1ekNoamx4eWw5QmxIVUlBQXZWMGtQc9IBb0FVX3lxTE80VmF2d0NYaXJVbnNDMlRHMlRmRElERm1tcl96SkxUbzlxbWROTTUzSWdKazBGZy1FNEV2TmhmZ19sS3dZcTg0YUR5SEstdFhLNm9HOGpRZGo1ekNoamx4eWw5QmxIVUlBQXZWMGtQcw?oc=5",
+   "source": "서울일보",
+   "date": "2026-12-06",
+   "region": "전남",
+   "city": "",
+   "focus": false,
+   "kind": "기사",
+   "tags": [
+    "상수도"
+   ],
+   "summary": "",
+   "figures": [],
+   "group": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4wb2VsZ0lEVy1oOUhQMTBJekk2Nm9jVUlSUnZWUzJRWHFIdmVQZTJQa1dnUUxKSGEzM0JqUXlpNlA4SlJLYlBQYTJfT1RpclpuU3NwanE1VGZkdFV0WDBQbXBjYVJXUHVNajJKc1lXcGlyRXM?oc=5"
+  },
+  {
+   "title": "김포시, 상수도 운영관리 평가 3년 연속 최우수권…수돗물 품질관리 성과 입증",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9CM3FCV2dmdGtWMUliSmh2WWkxRVJsV3NncXBNc2tPOVdtNkIyaDd1VmJrWGVlYk5VSXRhbk9jSUFBYTVlZ01meDBibmV6Z0VUU2Q3eFZRTGhOVC15cXZhUEpMeWEydy1ULUNB?oc=5",
+   "source": "시정일보",
+   "date": "2026-12-06",
+   "region": "경기",
+   "city": "",
+   "focus": false,
+   "kind": "기사",
+   "tags": [
+    "상수도"
+   ],
+   "summary": "",
+   "figures": [],
+   "group": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9CM3FCV2dmdGtWMUliSmh2WWkxRVJsV3NncXBNc2tPOVdtNkIyaDd1VmJrWGVlYk5VSXRhbk9jSUFBYTVlZ01meDBibmV6Z0VUU2Q3eFZRTGhOVC15cXZhUEpMeWEydy1ULUNB?oc=5"
+  },
+  {
+   "title": "대구, 수도 동파·누수 24시간 복구…계량기 동파 신고 120",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE94ZnkyNUJiTVY4STNlZG1XOUpMNGRRTDlINkZxWTdDZllUVmk2WkszT0ZzSVp2N2c4VTlQZEplQUstUUdnNHN5cjhOZTdVdDBoc2ViS0VnX3FrQQ?oc=5",
+   "source": "경북매일",
+   "date": "2026-12-06",
+   "region": "대구",
+   "city": "",
+   "focus": false,
+   "kind": "기사",
+   "tags": [],
+   "summary": "",
+   "figures": [],
+   "group": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE94ZnkyNUJiTVY4STNlZG1XOUpMNGRRTDlINkZxWTdDZllUVmk2WkszT0ZzSVp2N2c4VTlQZEplQUstUUdnNHN5cjhOZTdVdDBoc2ViS0VnX3FrQQ?oc=5"
+  },
+  {
+   "title": "김종억 용인시의원, 상수도 원격검침 \"취약지역부터 설치해야\"",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9zNUVpQXpIdXprUjlRaktJMkVlc182V1ZSN2wwaFk4UU1fSHdYNDQzcEpIT3BPb0VCN0s0OXVqNDZMTURmNlBTd1RjMW90Z3lZaXY1bURVVmNHTjdJQVBEYldpWkFCbUgtYzVqb193Yzl5c0ZsTjRMSnhkUmg?oc=5",
+   "source": "글로벌에픽",
+   "date": "2026-12-06",
+   "region": "경기",
+   "city": "",
+   "focus": false,
+   "kind": "기사",
+   "tags": [
+    "상수도"
+   ],
+   "summary": "",
+   "figures": [],
+   "group": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9zNUVpQXpIdXprUjlRaktJMkVlc182V1ZSN2wwaFk4UU1fSHdYNDQzcEpIT3BPb0VCN0s0OXVqNDZMTURmNlBTd1RjMW90Z3lZaXY1bURVVmNHTjdJQVBEYldpWkFCbUgtYzVqb193Yzl5c0ZsTjRMSnhkUmg?oc=5"
+  },
+  {
+   "title": "의성 수돗물 유수율 67%…연말 70% 목표로 운영 효율화",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE50d3JONXhZV09pRUdWMmpnWWd0ZEhsRHh4QkhDdGJZcUhGNnZDNDNqY3RfQTNhVmVBbnJvNG0zQWFVZS1sZU5oN01CT29TVmtRQTA4R1lYSHlBV0MwU0tPVGNsX3NGemZ6anYyMVpsOA?oc=5",
+   "source": "경북일보",
+   "date": "2026-12-06",
+   "region": "경북",
+   "city": "",
+   "focus": false,
+   "kind": "기사",
+   "tags": [
+    "상수도"
+   ],
+   "summary": "",
+   "figures": [],
+   "group": "https://news.google.com/rss/articles/CBMib0FVX3lxTE50d3JONXhZV09pRUdWMmpnWWd0ZEhsRHh4QkhDdGJZcUhGNnZDNDNqY3RfQTNhVmVBbnJvNG0zQWFVZS1sZU5oN01CT29TVmtRQTA4R1lYSHlBV0MwU0tPVGNsX3NGemZ6anYyMVpsOA?oc=5"
+  },
+  {
+   "title": "울산시, 남구 삼산동 지역 2,624세대 수돗물 단수 8일 오후 11시 50분 ~ 9일 오전 5시",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9tTWl5SmIybW5ySlBwU0VLenJBaVBEY3dIcTJMdElZaE1CSjN6ZTR5NC0xY1J5bURZaDFsU1l6c3phMnhQeC1TX0hNRE9HeFNNMlhNTWRpd01PTk04NVHSAV5BVV95cUxPbU1peUpiMm1uckpQcFNFS3pyQWlQRGN3SHEyTHRJWWhNQkozemU0eTQtMWNSeW1EWWgxbFNZenN6YTJ4UHgtU19ITURPR3hTTTJYTU1kaXdNT05NODVR?oc=5",
+   "source": "세계로컬타임즈",
+   "date": "2026-12-06",
+   "region": "울산",
+   "city": "",
+   "focus": false,
+   "kind": "기사",
+   "tags": [
+    "상수도"
+   ],
+   "summary": "",
+   "figures": [],
+   "group": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5tMjZHSkFuLTY0d3pCQml1Y1B5UWRSWGYyT3k0a29hV2hpYzdSMTZtYTFsR1lFaEQ5SnNUMWw5Z3JBcjBMSzVLRElmanhTeE5VT2w2alR2YzdFMkhvX01HcDE5VExrV2ZGWUpoLWdn?oc=5"
+  },
+  {
+   "title": "기후부, 덕적도 지하수저류댐 구축…하루 200t 공급",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE50WTZXNWRpRFgwMUZwMXR1WENZZU1LRWpES0pFNlRxal9DblRMRTB5eEZnQk1aa1U0NkJfOHN2QnZJalFFa0xmbER5WlFjQWZoYWZ2MjFpY3ZJQkY4eFRMTFVha3c2RkdUY3ozMW5JdEXSAXBBVV95cUxOdFk2VzVkaURYMDFGcDF0dVhDWWVNS0VqREtKRTZUcWpfQ25UTEUweXhGZ0JNWmtVNDZCXzhzdkJ2SWpRRWtMZmxEeVpRY0FmaGFmdjIxaWN2SUJGOHhUTExVYWt3NkZHVGN6MzFuSXRF?oc=5",
+   "source": "전기신문",
+   "date": "2026-12-06",
+   "region": "전국",
+   "city": "",
+   "focus": false,
+   "kind": "기사",
+   "tags": [
+    "지하수"
+   ],
+   "summary": "",
+   "figures": [],
+   "group": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1FTjNpS1FCZVhiSzFiSVRFZVVKbm54ZDJyZG1fUEdmR1lKRGhacWpJdHdPUENmRUZROTdlOW9aTVFKSlBnajhxUGRRVVBLekRoWTBYS1NFWFJxd9IBWEFVX3lxTE9ZNm94VFlJTS1VOWJtTWs2dVM2RmJPVjljbl8zUmpVZ0pzV0dBZ3pBWVRXVG5nSHJmbWxsT0VZUnVZY2JBeGQ2cVhuMzBtTUt0elJsSXVTanE?oc=5"
+  },
+  {
+   "title": "대구시, 한파에 수도관 터지고 도로 얼기 전에…동절기 급수 비상체계 가동",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE01NzBLd2NRcEVFR3cwQzlLa09qNThLQ2VtYmJVR0ZYM0RCNTYwckUxNnRVaWZKdy1rVV93aDNubkRaZWdjdHhfRXR3Yw?oc=5",
+   "source": "아이뉴스24",
+   "date": "2026-12-06",
+   "region": "대구",
+   "city": "",
+   "focus": false,
+   "kind": "기사",
+   "tags": [
+    "상수도"
+   ],
+   "summary": "",
+   "figures": [],
+   "group": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE01NzBLd2NRcEVFR3cwQzlLa09qNThLQ2VtYmJVR0ZYM0RCNTYwckUxNnRVaWZKdy1rVV93aDNubkRaZWdjdHhfRXR3Yw?oc=5"
+  },
+  {
+   "title": "울산 삼산동 2,624세대 단수…8일 밤 11시50분부터",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBIYnExTUJ5RjVfdzExYlJDc1VjNDBNYzBkSzVsSUQwRVUzUTF2WTFQVUhabER6aXJHSGRhMDNKcHFoN3hZc2U2YlZld1E5c0hOQ3ZsQVJmZjUxU3FHNEwzdUdOQ2ZPaEFHb1Z3aEd30gFuQVVfeXFMUEhicTFNQnlGNV93MTFiUkNzVWM0ME1jMGRLNWxJRDBFVTNRMXZZMVBVSFpsRHppckdIZGEwM0pwcWg3eFlzZTZiVmV3UTlzSE5DdmxBUmZmNTFTcUc0TDN1R05DZk9oQUdvVndoR3c?oc=5",
+   "source": "울산매일 - 울산최초, 최고의 조간신문",
+   "date": "2026-12-06",
+   "region": "울산",
+   "city": "",
+   "focus": false,
+   "kind": "기사",
+   "tags": [],
+   "summary": "",
+   "figures": [],
+   "group": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1YTHV6cjRBdnBXRXZDV0dQa2lHb0VrcXR0Q0RtemZCYVhPeWVPRmstSUw3RHVWQWozaVlRamZrS3FVUjAzQkdGcE8xMzl2a2w5OHhzV1JR?oc=5"
+  },
+  {
+   "title": "울산시, 남구 삼산동 2,624세대 수돗물 8일 밤부터 단수",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5ETTg0SXJlLXZEU0Nxb3Y4MVBqVm5PUENoRDZQNDlwbFY2Y2V5WEpCYjBOVk1oMUh1eF9NOHY5cWdxdGE2aEMtYTc2NnduVEIxMVRZRmpXNnV4cGkwWEhpT0JMaGRqV2lGRGZqVUpHcDVDdw?oc=5",
+   "source": "웹이코노미",
+   "date": "2026-12-06",
+   "region": "울산",
+   "city": "",
+   "focus": false,
+   "kind": "기사",
+   "tags": [
+    "상수도"
+   ],
+   "summary": "",
+   "figures": [],
+   "group": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1YTHV6cjRBdnBXRXZDV0dQa2lHb0VrcXR0Q0RtemZCYVhPeWVPRmstSUw3RHVWQWozaVlRamZrS3FVUjAzQkdGcE8xMzl2a2w5OHhzV1JR?oc=5"
+  },
+  {
+   "title": "기후에너지환경부, 섬마을 물 걱정 덜어줄 덕적도 지하수저류댐, 시범운영 시작",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBsT1BCODBOYVVCdXQtbFA5cG5JREdqdW5VOUt6SzAyRk9MUFVVbUFTNVQtalVPa1dfUndNZWNadC1HZFQwUEJIR2lkTms?oc=5",
+   "source": "시사일보",
+   "date": "2026-12-06",
+   "region": "전국",
+   "city": "",
+   "focus": false,
+   "kind": "기사",
+   "tags": [
+    "지하수"
+   ],
+   "summary": "",
+   "figures": [],
+   "group": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBsT1BCODBOYVVCdXQtbFA5cG5JREdqdW5VOUt6SzAyRk9MUFVVbUFTNVQtalVPa1dfUndNZWNadC1HZFQwUEJIR2lkTms?oc=5"
+  },
+  {
+   "title": "영하 10도 이틀이면 수도관 비상… 경북도, 22개 시군 동파 대응체계 가동",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4zNHpsTWhnQ0ZFaXdqamdJb1YwLXZyOU83a0tSUldpRjdnTWJyQzM3S1JPOW5yaW5QWVBOdk50YlczWWtJN1k0X2U2aHV3dUJvTC1WOTVQWTQwNEtObVJHTHVRbC0?oc=5",
+   "source": "경북TV",
+   "date": "2026-12-06",
+   "region": "경북",
+   "city": "",
+   "focus": false,
+   "kind": "기사",
+   "tags": [],
+   "summary": "",
+   "figures": [],
+   "group": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4zNHpsTWhnQ0ZFaXdqamdJb1YwLXZyOU83a0tSUldpRjdnTWJyQzM3S1JPOW5yaW5QWVBOdk50YlczWWtJN1k0X2U2aHV3dUJvTC1WOTVQWTQwNEtObVJHTHVRbC0?oc=5"
+  },
+  {
+   "title": "남구 삼산동 2,600여 가구 8일 밤 단수",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE40NEcxTEpvMEl3ZUZmamhUYkk0TV9hdkFhOHFKU3R5U0lUWTlXdUdQdEcwaGVWY0xVeV9RM0lVQ0hhTjh6bTlzS1ZXVFVfYzY5MnZESDN0ZUpycUl6WHBXcmktb3pnZw?oc=5",
+   "source": "KBS 뉴스",
+   "date": "2026-12-06",
+   "region": "전국",
+   "city": "",
+   "focus": false,
+   "kind": "기사",
+   "tags": [],
+   "summary": "",
+   "figures": [],
+   "group": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE40NEcxTEpvMEl3ZUZmamhUYkk0TV9hdkFhOHFKU3R5U0lUWTlXdUdQdEcwaGVWY0xVeV9RM0lVQ0hhTjh6bTlzS1ZXVFVfYzY5MnZESDN0ZUpycUl6WHBXcmktb3pnZw?oc=5"
+  },
+  {
+   "title": "남구 삼산동 2천624세대, 8일 밤부터 단수",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFByUnE1TUJfandMdk1CaER4VDJ4d0ZTSVJvNXFxR012dDRtRWlPWnFSZ2h0YjFRZlk3WkhZQzdxWmdRcmNwdEpCSV9MSVZDUkRFcnd3LQ?oc=5",
+   "source": "울산MBC",
+   "date": "2026-12-06",
+   "region": "전국",
+   "city": "",
+   "focus": false,
+   "kind": "기사",
+   "tags": [],
+   "summary": "",
+   "figures": [],
+   "group": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE40NEcxTEpvMEl3ZUZmamhUYkk0TV9hdkFhOHFKU3R5U0lUWTlXdUdQdEcwaGVWY0xVeV9RM0lVQ0hhTjh6bTlzS1ZXVFVfYzY5MnZESDN0ZUpycUl6WHBXcmktb3pnZw?oc=5"
+  },
+  {
+   "title": "\"생수·통조림 비축해야…단전·단수 일주일 갈 수 있어\" 전문가 경고한 이유",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5yN0ZqRlo5LWYzcmd2a3dSZER1ejg2ZzlUMWF2VVowcEZtX1p4eWlKbUJ2VGFsVFdLQmREU05xWmt4NzZFdHpGejRmYTQ5aDEzNzk3TGtpb2FtN1JJeFB3Mg?oc=5",
+   "source": "아시아경제",
+   "date": "2026-12-06",
+   "region": "전국",
+   "city": "",
+   "focus": false,
+   "kind": "기사",
+   "tags": [],
+   "summary": "",
+   "figures": [],
+   "group": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5yN0ZqRlo5LWYzcmd2a3dSZER1ejg2ZzlUMWF2VVowcEZtX1p4eWlKbUJ2VGFsVFdLQmREU05xWmt4NzZFdHpGejRmYTQ5aDEzNzk3TGtpb2FtN1JJeFB3Mg?oc=5"
+  },
+  {
+   "title": "'관리비 냈는데 단수·단전 위기'…관리비 횡령 혐의 상가 운영회장 경찰 수사",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1aT0drRkpmMm54aUxvS01PcElWQ2NFTFMxcC14NzJRRlI3aVpkdVR6WUtZUTV5UXp4TDRNUkVLZHNpSmZVUkZXSlFMOU0?oc=5",
+   "source": "아이뉴스24",
+   "date": "2026-12-06",
+   "region": "전국",
+   "city": "",
+   "focus": false,
+   "kind": "기사",
+   "tags": [],
+   "summary": "",
+   "figures": [],
+   "group": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1aT0drRkpmMm54aUxvS01PcElWQ2NFTFMxcC14NzJRRlI3aVpkdVR6WUtZUTV5UXp4TDRNUkVLZHNpSmZVUkZXSlFMOU0?oc=5"
+  },
+  {
+   "title": "충장지하차도 개통 8개월 만에 누수…북항 일대 또 정체",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTFV6aVNGZjZjQXI3dEFxOWNIYmIzaEtoWVJKUUE0ZEZGMl9rc21kcmZmbWxsMzN3S293QUpiUlBlQ1JLWUVxLTUwOFkwWWY3TmVMcmhRNzVVaU9yLWpnUHgyQ1MyVW5zMlNPb1lGYTdGcklmNjUzQzU3TXpQRzZQYzB1TVpzcG5MV1hLdVhB?oc=5",
+   "source": "국제신문",
+   "date": "2026-12-06",
+   "region": "전국",
+   "city": "",
+   "focus": false,
+   "kind": "기사",
+   "tags": [],
+   "summary": "",
+   "figures": [],
+   "group": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTFV6aVNGZjZjQXI3dEFxOWNIYmIzaEtoWVJKUUE0ZEZGMl9rc21kcmZmbWxsMzN3S293QUpiUlBlQ1JLWUVxLTUwOFkwWWY3TmVMcmhRNzVVaU9yLWpnUHgyQ1MyVW5zMlNPb1lGYTdGcklmNjUzQzU3TXpQRzZQYzB1TVpzcG5MV1hLdVhB?oc=5"
+  },
+  {
+   "title": "예산 누수 우려에 불명확한 산출 근거까지…부안군 복지예산 도마에",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0zZ2c1bWtTcVhURUZVV2xRZndzZGhKa2FuV1MySHdQS0J1QXd5R1Q1ZzdSV202al9YWHBQcWM4MmlPVFRsM3VlelNCQXdsbmVrR3VrUVIxWkNiTDdpR2FkYjdpLTBaQQ?oc=5",
+   "source": "부안뉴스",
+   "date": "2026-12-06",
+   "region": "충남",
+   "city": "",
+   "focus": false,
+   "kind": "기사",
+   "tags": [],
+   "summary": "",
+   "figures": [],
+   "group": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0zZ2c1bWtTcVhURUZVV2xRZndzZGhKa2FuV1MySHdQS0J1QXd5R1Q1ZzdSV202al9YWHBQcWM4MmlPVFRsM3VlelNCQXdsbmVrR3VrUVIxWkNiTDdpR2FkYjdpLTBaQQ?oc=5"
+  },
+  {
+   "title": "텀블러 누수 땐 모델명부터…패킹 교체 여부 확인",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE51SFpueko3eDJ1LVBhblVqVkVGY1dleG9FWDNjR0xvb2NKdWk3REM5VENCQUdhNDlSa3hFNEo2QUE1Q09HZXBJTHkyUk4yMENqZkxiRmJOLUxBUXh1OGZRc2NIaU9tdw?oc=5",
+   "source": "비건뉴스",
+   "date": "2026-12-06",
+   "region": "전국",
+   "city": "",
+   "focus": false,
+   "kind": "기사",
+   "tags": [],
+   "summary": "",
+   "figures": [],
+   "group": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE51SFpueko3eDJ1LVBhblVqVkVGY1dleG9FWDNjR0xvb2NKdWk3REM5VENCQUdhNDlSa3hFNEo2QUE1Q09HZXBJTHkyUk4yMENqZkxiRmJOLUxBUXh1OGZRc2NIaU9tdw?oc=5"
+  },
+  {
+   "title": "사천시, 2027년부터 분뇨 수집‧운반 수수료 인상",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBGUHZUWlNXeTNiSHcxaUZaTDh4bmthTGR1dzh4REZFTU5SUjdMNmc2SWV5ak00ZEpxLUZJZE1KR3FYYW1hVVNHcnBJMHhpQnNwZnlRcjRZejhiem5Pc0g3OXhMdENjRnpNZms4QWJSZGF5UQ?oc=5",
+   "source": "웹이코노미",
+   "date": "2026-12-06",
+   "region": "경남",
+   "city": "",
+   "focus": true,
+   "kind": "기사",
+   "tags": [
+    "분뇨"
+   ],
+   "summary": "",
+   "figures": [],
+   "group": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8zYnZTNGFXUk9xWDJGdm9nVENLMndHSUppcGo2OW0yNFNEblVoM1ZyWC1XY0s2WnkzZ2RzdFlSQm13bnVqLWswWXRyYWlEdG5PRXdYRg?oc=5"
+  },
+  {
+   "title": "하루 55만t 물 내주고 혜택은 전무…여주시민 ‘용수공급 강력 반발’",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1lWlptbmplWGlqa2dRdkdYZ0draXFNcldhR3VCUWFNSzFPNFo3eEJmOUhpVThXVmhvOXJhdlBzMC1hQlRTRWhLbnQzSk9rdk9BclFiSzhIeHBzRk5DS1Y3dEVaeThkT1RlbHVfRnpjWQ?oc=5",
+   "source": "중부일보",
+   "date": "2026-12-06",
+   "region": "경기",
+   "city": "",
+   "focus": false,
+   "kind": "기사",
+   "tags": [],
+   "summary": "",
+   "figures": [],
+   "group": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1lWlptbmplWGlqa2dRdkdYZ0draXFNcldhR3VCUWFNSzFPNFo3eEJmOUhpVThXVmhvOXJhdlBzMC1hQlRTRWhLbnQzSk9rdk9BclFiSzhIeHBzRk5DS1Y3dEVaeThkT1RlbHVfRnpjWQ?oc=5"
+  },
+  {
+   "title": "김시은 광주시의원, 용수공급 상생대책 성과 공개 요구…정부서 얻은 것 질의",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5MVEdwbFlxV1JYYXQ2d2MtU3hIa3pGem9iUjJqRVVRb0FjLW9hcm5SZHFTSHU4Nm41c0RQQklDd3huRUZ6dGRtcFAtTVk2UEZxbVJQb29jS3VWNHZkUmhTQUxxUUxpREdQUzJr?oc=5",
+   "source": "팔당유역신문",
+   "date": "2026-12-06",
+   "region": "전국",
+   "city": "",
+   "focus": false,
+   "kind": "기사",
+   "tags": [],
+   "summary": "",
+   "figures": [],
+   "group": "https://news.google.com/rss/articles/CBMickFVX3lxTE45bjZLOEd3bGdHMUhtX2VNSnIxTE5rTHJIa296NlQxUFFmT0NBUEMwb3pzcHlNRWg4Mk5oU1Z0NFNRM0xkQlp4SkdfZ0VZb2ZQS005RnN1MnE5bjFsa3R2bG5BcnhFZkl5Y21ISTVIRkxDUQ?oc=5"
+  },
+  {
+   "title": "[사설] 반도체 용수 확보, 섬진강 염해 대책부터 세워야",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBBUWxMOHRzUEU0R2RrTWgxMUxxWENCRE43c3IzVS1hODBqWlFzalNSZm9iM1gtTjN3ZE0zRHVTbm9oYUJfVWRWRmxOQ2tsc2ZuTmtuUkpKUVJxYXFUNE5SQldCZ3hlRGp0U1E?oc=5",
+   "source": "경남도민일보",
+   "date": "2026-12-06",
+   "region": "전국",
+   "city": "",
+   "focus": false,
+   "kind": "기고",
+   "tags": [],
+   "summary": "",
+   "figures": [],
+   "group": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5MbWdGYVBLbFVGS2ZDdkFobXNkYlJuX2t0bGVYM2U5QllGTzZHWV9FcFlxRW4taG9HTlNhUWxrRkhVMjg3ZzdUSzRTX2NadElPTXNxVjRvam93TUF1VjN3eERLWlVZRXNZSEE?oc=5"
+  },
+  {
+   "title": "보은군 북암리에 470억 규모 농촌용수개발 추진",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1CNkIzVHlPODhIMkhGZ3hKYTVCVzVVRkJLb1NKZ19ZMEhyeXFXOTNMRk1HT0dBazRIUXVQYWZnNlFQOTN4TkszTktvU1Q2WkNBUmY0WEhUeWdnQW9PTUgyQ25n?oc=5",
+   "source": "충북일보",
+   "date": "2026-12-06",
+   "region": "충북",
+   "city": "",
+   "focus": false,
+   "kind": "기사",
+   "tags": [],
+   "summary": "",
+   "figures": [],
+   "group": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1CNkIzVHlPODhIMkhGZ3hKYTVCVzVVRkJLb1NKZ19ZMEhyeXFXOTNMRk1HT0dBazRIUXVQYWZnNlFQOTN4TkszTktvU1Q2WkNBUmY0WEhUeWdnQW9PTUgyQ25n?oc=5"
+  },
+  {
+   "title": "덕적도 지하수저류댐, 12월 7일부터 3개월 시범운영",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE93MEV3TVo0TFY4eDc0U0VZbi1LTXFVVEZfTk5kVG9nUklLS0h3cDZJR2tOVkplUk4xcU14WVBuM3RaTnhVWlA5X0ZaNVI0VnNtblN0aF9vZVJFb1IyNkNFLVVBaGNPcEdYT1E?oc=5",
+   "source": "이즈보험",
+   "date": "2026-12-06",
+   "region": "전국",
+   "city": "",
+   "focus": false,
+   "kind": "기사",
+   "tags": [
+    "지하수"
+   ],
+   "summary": "",
+   "figures": [],
+   "group": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBsT1BCODBOYVVCdXQtbFA5cG5JREdqdW5VOUt6SzAyRk9MUFVVbUFTNVQtalVPa1dfUndNZWNadC1HZFQwUEJIR2lkTms?oc=5"
   },
   {
    "title": "새는 물을 막아 제주 바다와 지하수를 지킨다",
@@ -966,6 +2332,52 @@
    "summary": "",
    "figures": [],
    "group": "https://news.google.com/rss/articles/CBMia0FVX3lxTE41Q3dhZFQ4cllWa0REZmdScXd4cmU0Zkh2REotVm9NUWxIdndQSUpiMXF0LUZrOGJoeFJuaXkwd05iWnBmRTBkdW5zZV81UGUxREg5S1V0MHcwbkNIVmhScDNuall4eHpxUTgw?oc=5"
+  },
+  {
+   "title": "군포시, ‘2026 공공하수도 운영·관리 실태평가’ 우수상 수상 > 뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9kdTRkNW1HdTJ1ak5fTEdKRG04WFljRnducGt4SFBGbC1OSm8yN0ZmWlR5dnJvZXFxTFpYODBZQncwNVVZZ1VMSnd4bENYeGZnR3ZJaUdTemhNT2ZwRUZmWmd3ZjhxalM4Mlg3RlhkRnI5U0l6YlNEeEtn?oc=5",
+   "source": "www.koreajournal.co.kr",
+   "date": "2026-12-05",
+   "region": "경기",
+   "city": "",
+   "focus": false,
+   "kind": "기사",
+   "tags": [],
+   "summary": "",
+   "figures": [],
+   "group": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0tbXcxZjNNaUVObVpYNlQxOVhjb1Z6N3NfdW1RTFdTd01lS1Q4endEZ2dBWFNuNkhRQi1UMmdzMEROX3ZuSEstNkZueFVXa3hMNVdqLVdhcmlMTnZNSXBMOVVR?oc=5"
+  },
+  {
+   "title": "김제시, 백구중블록 노후 상수도 정비사업 '탄력'",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9CSEYtRmNYMk1pcm1jWVJoQmtXZDc4TXJaX1FQeVViM2dRQnZoLVhsQmdYUVZFd0pXT2hra1JxVW15UUw5XzNCSTVmMVY?oc=5",
+   "source": "아이뉴스24",
+   "date": "2026-12-05",
+   "region": "전북",
+   "city": "",
+   "focus": false,
+   "kind": "기사",
+   "tags": [
+    "상수도"
+   ],
+   "summary": "",
+   "figures": [],
+   "group": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9CSEYtRmNYMk1pcm1jWVJoQmtXZDc4TXJaX1FQeVViM2dRQnZoLVhsQmdYUVZFd0pXT2hra1JxVW15UUw5XzNCSTVmMVY?oc=5"
+  },
+  {
+   "title": "울산 남구 삼산동 2,624세대 수돗물 공급 일시 중단… 상수관망 누수 원인 정밀 진단",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE85a0x4MHVRb18yQWdpbjBsTkRlcHBBQ0M4R0hob3JkLW0tb042dmRFc0RtbkJHdkk2M2JvekFoM0ZLZ3ZXak9ZWFF2cGotVl9qaVVLbF9QRV9pT2lE?oc=5",
+   "source": "피디언뉴스",
+   "date": "2026-12-05",
+   "region": "울산",
+   "city": "",
+   "focus": false,
+   "kind": "기사",
+   "tags": [
+    "상수도"
+   ],
+   "summary": "",
+   "figures": [],
+   "group": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1YTHV6cjRBdnBXRXZDV0dQa2lHb0VrcXR0Q0RtemZCYVhPeWVPRmstSUw3RHVWQWozaVlRamZrS3FVUjAzQkdGcE8xMzl2a2w5OHhzV1JR?oc=5"
   },
   {
    "title": "진주시, 노후 하수관로 165㎞ 정밀조사·정비",
@@ -16377,7 +17789,7 @@
    ],
    "summary": "",
    "figures": [],
-   "group": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1mWklabjhTSF80OFhSZFNNY1VKTVZxSFZLUGRneWFSQ1ZYRmFpTm1HeXlteEhURFBJc2M0d3hGS0taUHZyTUlIaDhxRFlWMjFMRHc?oc=5"
+   "group": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5rN3M3eUhMbEhVN3dnSzFWT1I5eEpoaW1ZYnFnQ0hCOURmVktFa3Qwa014SDRWOGM2M2JoRG82TkoweGZNMTBkUzhhbWs1ZVhVWkNKUHdwS0pOMXQwWHRsVXRDYlBqZFZiRXBRWVNR0gFuQVVfeXFMTms3czd5SExsSFU3d2dLMVZPUjl4SmhpbVlicWdDSEI5RGZWS0VrdDBrTXhINFY4YzYzYmhEbzZOSjB4Zk0xMGRTOGFtazVlWFVaQ0pQd3BLSk4xdDBYdGxVdENiUGpkVmJFcFFZU1E?oc=5"
   },
   {
    "title": "작은 관심에서 시작된 현장 행정 급수 취약지역 단수 위험 막았다",
@@ -17607,7 +19019,7 @@
    ],
    "summary": "",
    "figures": [],
-   "group": "https://www.news1.kr/local/ulsan/6345119"
+   "group": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5tMjZHSkFuLTY0d3pCQml1Y1B5UWRSWGYyT3k0a29hV2hpYzdSMTZtYTFsR1lFaEQ5SnNUMWw5Z3JBcjBMSzVLRElmanhTeE5VT2w2alR2YzdFMkhvX01HcDE5VExrV2ZGWUpoLWdn?oc=5"
   },
   {
    "title": "“수돗물 못 믿어 매일 사 마셨는데”…유명 생수서 발암물질 나오자 비상 걸린 ‘이 나라’",
@@ -17855,7 +19267,7 @@
    ],
    "summary": "",
    "figures": [],
-   "group": "https://www.news1.kr/local/ulsan/6345119"
+   "group": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5tMjZHSkFuLTY0d3pCQml1Y1B5UWRSWGYyT3k0a29hV2hpYzdSMTZtYTFsR1lFaEQ5SnNUMWw5Z3JBcjBMSzVLRElmanhTeE5VT2w2alR2YzdFMkhvX01HcDE5VExrV2ZGWUpoLWdn?oc=5"
   },
   {
    "title": "인천시의회, 방치 지하수 관정 복구 지원 근거 마련",
@@ -23516,7 +24928,7 @@
    ],
    "summary": "",
    "figures": [],
-   "group": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5yekpvMDZLTFRWTDlaZk9leVlGRGlNcDBSNnVSNUxkWXp5OF9ramxvakNNcWxLSXRnUHJPZlB5SUVxaHFjd0NlTHk3VnR2TzZ6aklkbmlBRlhaQy0xYVhvcVRTRVhSenVLZFNJLTJVSzhEcl9LSkEtcDRFZFVqQQ?oc=5"
+   "group": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9lLXhCY1FzVjI3NWhxbDJEM2NzTE1oNHlxS3dEMzQ5aFlXeGpxYi1MOWkyUUttUE9WZlJSWVBKUTZNcmxTcU5CeTB0OA?oc=5"
   },
   {
    "title": "수돗물 필터 변색…전주 10개 배수지 검사, 망간 불검출",
@@ -23548,7 +24960,7 @@
    ],
    "summary": "",
    "figures": [],
-   "group": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5yekpvMDZLTFRWTDlaZk9leVlGRGlNcDBSNnVSNUxkWXp5OF9ramxvakNNcWxLSXRnUHJPZlB5SUVxaHFjd0NlTHk3VnR2TzZ6aklkbmlBRlhaQy0xYVhvcVRTRVhSenVLZFNJLTJVSzhEcl9LSkEtcDRFZFVqQQ?oc=5"
+   "group": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9lLXhCY1FzVjI3NWhxbDJEM2NzTE1oNHlxS3dEMzQ5aFlXeGpxYi1MOWkyUUttUE9WZlJSWVBKUTZNcmxTcU5CeTB0OA?oc=5"
   },
   {
    "title": "전주 수돗물 10곳 모두 적합…망간 불검출",
@@ -23580,7 +24992,7 @@
    ],
    "summary": "",
    "figures": [],
-   "group": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5yekpvMDZLTFRWTDlaZk9leVlGRGlNcDBSNnVSNUxkWXp5OF9ramxvakNNcWxLSXRnUHJPZlB5SUVxaHFjd0NlTHk3VnR2TzZ6aklkbmlBRlhaQy0xYVhvcVRTRVhSenVLZFNJLTJVSzhEcl9LSkEtcDRFZFVqQQ?oc=5"
+   "group": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBxc3VFNDJzUEw3U21yOWJRTFk3NWZWV0ljM0sybFJGZmhmZ1VKZGJZUTVDR2Nza0VfTUQwNGFrNERnc3JtSVVTbXU3NW5DdU1OeHc?oc=5"
   },
   {
    "title": "산루이스오비스포 식수탱크서 정체불명 물질 유입 우려…주민에 ‘수돗물 마시지 말라’ 경고",
@@ -24504,7 +25916,7 @@
    ],
    "summary": "",
    "figures": [],
-   "group": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5WYzdxU1gzZkJtNkJ0aURVS004a0pWVWZzRC1UZ3BwX3pLS1dyU2lKRjNrZkZUbjBjek9jTXk4S3ZnQ2dKeXVKMFJ2VGtVU3I4OEs2cFhSTVhoRE9iaEk1MkNyMV92R0gycVdDRTNsUQ?oc=5"
+   "group": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ELWlUUUhwNTZmTGdIWkFaLXJNaExqT0JsWUk3WVA3UF9nRm9HOG1fN3hFTl9WNHlXbHdrT2NKbnUydGpfZUpnckZPOUR6NEJrSU5aT21WOW5SOGvSAWBBVV95cUxQRTJKc2R4emhKQUluOUsxTVRldFV3NXVKVWtnaWdXakdoSEF5YXdXQ1ltZU9QNXZMLVdJYmVlMXZCLWhpVkowUDEwdEZsYlptZlpuWUtyX1JkUy1HTmZlVGY?oc=5"
   },
   {
    "title": "포항시, 수돗물 공급·수질검사 현황 점검…관리 개선 방안 논의",
@@ -24634,7 +26046,7 @@
    ],
    "summary": "",
    "figures": [],
-   "group": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5yekpvMDZLTFRWTDlaZk9leVlGRGlNcDBSNnVSNUxkWXp5OF9ramxvakNNcWxLSXRnUHJPZlB5SUVxaHFjd0NlTHk3VnR2TzZ6aklkbmlBRlhaQy0xYVhvcVRTRVhSenVLZFNJLTJVSzhEcl9LSkEtcDRFZFVqQQ?oc=5"
+   "group": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBxc3VFNDJzUEw3U21yOWJRTFk3NWZWV0ljM0sybFJGZmhmZ1VKZGJZUTVDR2Nza0VfTUQwNGFrNERnc3JtSVVTbXU3NW5DdU1OeHc?oc=5"
   },
   {
    "title": "전북자치도, 고산정수장 현장점검…수돗물 수질관리 강화",
@@ -45852,7 +47264,7 @@
    ],
    "summary": "",
    "figures": [],
-   "group": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1ldkNOaG8zVU9vWWVtVFFPRmZQdHJ4dEdjR2cyOUVGSXZtM0hBZTBwWHpxZHdRMHRaak83Q09FbGEyTmhyOTNYb2p0TUJEVl9tMG1ScEhIZXFlWkNRTnlB0gFfQVVfeXFMTWV2Q05obzNVT29ZZW1UUU9GZlB0cnh0R2NHZzI5RUZJdm0zSEFlMHBYenFkd1EwdFpqTzdDT0VsYTJOaHI5M1hvanRNQkRWX20wbVJwSEhlcWVaQ1FOeUE?oc=5"
+   "group": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1jbDVQTWt5cmZ1TEZULXhzVnNQU1ZpZktDazNQMkRrUkd5aEZsQUpmdDA2akVnZlBRZUVNZ09XdmhxeTFxc1lCQmJXSEFLS0tWWjlKNnJybmtNQU1GcFJTZFA3dEpmQQ?oc=5"
   },
   {
    "title": "유충 발견 시 정밀역학조사반 즉시 투입… 한강청, 수도권 57개 정수장 점검",
@@ -46034,7 +47446,7 @@
    ],
    "summary": "",
    "figures": [],
-   "group": "https://news.google.com/rss/articles/CBMibkFVX3lxTE91SFQybVNaSW9JRkh1QVFRdnMtamVHeUhGTUwtZGRvU3dneUREbXJBR3NYSXBmQk40WmdoWnQ4eTNPU05PVEsxOEVxbURGcVdZWVNmMVVhRW5XSEo5RnFFOGN4S0dwSEVYUWhGZTJR?oc=5"
+   "group": "https://news.google.com/rss/articles/CBMickFVX3lxTE5sdDF2TUJyXzhOeWZwcDZNNjFqdVZtcFExZHJRZzFDaGZuZFhnbmtPYmo5V2h6NXVrMGVGRTY1Z0JUTVU5SFVmT0tUMU5sSTh3RHlZR2xObGdzc1ZGMHYwbFEtVUhfNU5aSTdkTmNRLVBYQQ?oc=5"
   },
   {
    "title": "건보공단 특사경 도입 논쟁 가열…\"재정누수차단\" vs \"수사권남용\"",
@@ -47007,7 +48419,7 @@
    ],
    "summary": "",
    "figures": [],
-   "group": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5Xd2N1SlVLdWlzel9YQTVFMks4YzAyNW1XVVFfd3pQOHBEZ2w3NC1WLWhweV82cnp0X0h6NG9jMjMtZkdQTmpyQUNKSVlIZXQ5RzAyeWJGUEFZRlnSAWBBVV95cUxOcHVtTzNlbnVaUTRHRndEY2trbldHakMzNUFTdGZEaTVGaUVYN3dwaXR5VWpUamZaSzc4dnZPc2taY3BwWEdIUTZFaFBQbWZJVWczOWlTN1JkOEFtNzZmZmQ?oc=5"
+   "group": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5DZS1CMGVaWVNGVVVZZ0FSbEFnc1BZbXJkcnBSUzMwMzRXYkxtOHFUbENrbmhCdjNEZXVYanVyVUFOand6d0FNZDdDdm94MEVtbkRoR0R4X3ppUktwLXJDVU8tOVlLRHduMVE?oc=5"
   },
   {
    "title": "전주시, 수돗물 수질검사 '적합'… 시민 불편 해소 조치 지속",
@@ -47964,7 +49376,7 @@
    ],
    "summary": "",
    "figures": [],
-   "group": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ocUxhS0N4S3h4UWl0S0VlbW1PYXFUMEhZNDh4WTZvMFRQR2xFY3BlNjRxcEFmNU0yY3pZc29SRTZGejI2R3lvWmM5bU1RU3hKdUcwck5zVU5meGs?oc=5"
+   "group": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9pQkFNYnloS2tKeENlbXZTdDAtdV8zZnNONjNZM0ZLbmNfd0JyOUdQWEJpZ29XOU40RXAwdE5EUHRURDBsMnFXSDV1S0RDSFI4a2t6StIBWEFVX3lxTE80emM4cXRJcHZTSlBjZWxhSEp2eTUzTGdBd0pGazZIT3dYRTdMb2djTFdNajNkS2k2dFRvMlQtMnlyUzlXTm1qNE4zVnE4SGthSUVwNjA4dnk?oc=5"
   },
   {
    "title": "김정원 부산시의원, “상수도본부 반복되는 안전비 누락·부실 감독 질타”",
@@ -48305,7 +49717,7 @@
    ],
    "summary": "",
    "figures": [],
-   "group": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1ldkNOaG8zVU9vWWVtVFFPRmZQdHJ4dEdjR2cyOUVGSXZtM0hBZTBwWHpxZHdRMHRaak83Q09FbGEyTmhyOTNYb2p0TUJEVl9tMG1ScEhIZXFlWkNRTnlB0gFfQVVfeXFMTWV2Q05obzNVT29ZZW1UUU9GZlB0cnh0R2NHZzI5RUZJdm0zSEFlMHBYenFkd1EwdFpqTzdDT0VsYTJOaHI5M1hvanRNQkRWX20wbVJwSEhlcWVaQ1FOeUE?oc=5"
+   "group": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1mUTN0UkVteFlxdVFhZmFNWml4b1lpTHJGNGJNay1ZaTRXNlBKV2RXdFdJcWRWYmExVEJ3RXRsSjRwaWRoNUw0ZkdnTjd3eE10U0E?oc=5"
   },
   {
    "title": "전주시, 수돗물 필터 변색 해결 위해 관계기관 공동 대응 강화",
@@ -48385,7 +49797,7 @@
    ],
    "summary": "",
    "figures": [],
-   "group": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ocUxhS0N4S3h4UWl0S0VlbW1PYXFUMEhZNDh4WTZvMFRQR2xFY3BlNjRxcEFmNU0yY3pZc29SRTZGejI2R3lvWmM5bU1RU3hKdUcwck5zVU5meGs?oc=5"
+   "group": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9EY0w5c21wU1B4Y3FJbHRtNjZBT1RvTmJ3VFc1ejRqem4tT3NodnBFN0VDM2N1TVRWcTFVV0FIY2k4Vy1hZmp6VVdzSUxscll6eHRfdHk0TEQ3eDBwSjFqbjZXQjhQYl9lbmJGSFF2M1M?oc=5"
   },
   {
    "title": "K-water 용담댐 수질 변화 선제 대응… 안정적 수돗물 공급 총력",
@@ -48599,7 +50011,7 @@
    "tags": [],
    "summary": "",
    "figures": [],
-   "group": "https://news.google.com/rss/articles/CBMibkFVX3lxTE91SFQybVNaSW9JRkh1QVFRdnMtamVHeUhGTUwtZGRvU3dneUREbXJBR3NYSXBmQk40WmdoWnQ4eTNPU05PVEsxOEVxbURGcVdZWVNmMVVhRW5XSEo5RnFFOGN4S0dwSEVYUWhGZTJR?oc=5"
+   "group": "https://news.google.com/rss/articles/CBMickFVX3lxTE5sdDF2TUJyXzhOeWZwcDZNNjFqdVZtcFExZHJRZzFDaGZuZFhnbmtPYmo5V2h6NXVrMGVGRTY1Z0JUTVU5SFVmT0tUMU5sSTh3RHlZR2xObGdzc1ZGMHYwbFEtVUhfNU5aSTdkTmNRLVBYQQ?oc=5"
   },
   {
    "title": "[데스크칼럼] 분양받은 것은 희망이었는데, 돌아온 것은 누수와 싸움뿐인가:설악타임즈",
@@ -48629,7 +50041,7 @@
    ],
    "summary": "",
    "figures": [],
-   "group": "https://news.google.com/rss/articles/CBMibkFVX3lxTE91SFQybVNaSW9JRkh1QVFRdnMtamVHeUhGTUwtZGRvU3dneUREbXJBR3NYSXBmQk40WmdoWnQ4eTNPU05PVEsxOEVxbURGcVdZWVNmMVVhRW5XSEo5RnFFOGN4S0dwSEVYUWhGZTJR?oc=5"
+   "group": "https://news.google.com/rss/articles/CBMiakFVX3lxTE42N0Z4QzBSWXkxb3ZjWWhTVTB2Z1J2dzNFT3ppOEFVd3d2b2Q3aFNPRWtsOWVjMzBwUEZ3RHNqZ2x1UTE1RTI2Q2lTdXJaODczUGpQcmhDN2hRZnlGUXNNMzlNRFRjb1kzclE?oc=5"
   },
   {
    "title": "경기도의회 김영희 부위원장, 학교 누수 관리와 초등돌봄 운영 실태 점검",
@@ -48645,7 +50057,7 @@
    ],
    "summary": "",
    "figures": [],
-   "group": "https://news.google.com/rss/articles/CBMibkFVX3lxTE91SFQybVNaSW9JRkh1QVFRdnMtamVHeUhGTUwtZGRvU3dneUREbXJBR3NYSXBmQk40WmdoWnQ4eTNPU05PVEsxOEVxbURGcVdZWVNmMVVhRW5XSEo5RnFFOGN4S0dwSEVYUWhGZTJR?oc=5"
+   "group": "https://news.google.com/rss/articles/CBMiakFVX3lxTE42N0Z4QzBSWXkxb3ZjWWhTVTB2Z1J2dzNFT3ppOEFVd3d2b2Q3aFNPRWtsOWVjMzBwUEZ3RHNqZ2x1UTE1RTI2Q2lTdXJaODczUGpQcmhDN2hRZnlGUXNNMzlNRFRjb1kzclE?oc=5"
   },
   {
    "title": "시흥물환경센터 분뇨처리장서 분뇨 유출…한 달 지나도 악취 진동",
@@ -48741,7 +50153,7 @@
    ],
    "summary": "",
    "figures": [],
-   "group": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBnMV9rVDIzVmM5aDM0LTE1R1hCU0JDSk9GdHlIWW44WFMyZGs0Sk5hTXFVUFdGaUp3UGdhOWpFeHJMZ0lIX25pb1pYZ2IzY0gtMk9RT2UzTXhfN1VkY3p1aXR0WXUydDBEaDkwa0hB?oc=5"
+   "group": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1KM01uUXpGNVRxcXFpQWg2dUptZ3MxRlU3Z3NnenZSTlMzWUMwMHRRTVRiWERYbElQMW5XTkdoTFNyTThGeDM2M1JaU1BrVkEzRnl4N1RFNG5kbUUwVmRJOHNVX3BjTllwTl9EQnRGVUXSAXBBVV95cUxNSjNNblF6RjVUcXFxaUFoNnVKbWdzMUZVN2dzZ3p2Uk5TM1lDMDB0UU1UYlhEWGxJUDFuV05HaExTck04RngzNjNSWlNQa1ZBM0Z5eDdURTRuZG1FMFZkSThzVV9wY05ZcE5fREJ0RlVF?oc=5"
   },
   {
    "title": "\"버리는 하수로 300만 가구 난방 가능\"...17일부터 재생에너지 인정",
@@ -48820,7 +50232,7 @@
    ],
    "summary": "",
    "figures": [],
-   "group": "https://news.google.com/rss/articles/CBMibkFVX3lxTE91SFQybVNaSW9JRkh1QVFRdnMtamVHeUhGTUwtZGRvU3dneUREbXJBR3NYSXBmQk40WmdoWnQ4eTNPU05PVEsxOEVxbURGcVdZWVNmMVVhRW5XSEo5RnFFOGN4S0dwSEVYUWhGZTJR?oc=5"
+   "group": "https://news.google.com/rss/articles/CBMiakFVX3lxTE42N0Z4QzBSWXkxb3ZjWWhTVTB2Z1J2dzNFT3ppOEFVd3d2b2Q3aFNPRWtsOWVjMzBwUEZ3RHNqZ2x1UTE1RTI2Q2lTdXJaODczUGpQcmhDN2hRZnlGUXNNMzlNRFRjb1kzclE?oc=5"
   },
   {
    "title": "인천환경공단, AI 활용 하수처리·수질분석 연구성과 2건 발표",
@@ -51567,7 +52979,7 @@
    ],
    "summary": "",
    "figures": [],
-   "group": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5WYzdxU1gzZkJtNkJ0aURVS004a0pWVWZzRC1UZ3BwX3pLS1dyU2lKRjNrZkZUbjBjek9jTXk4S3ZnQ2dKeXVKMFJ2VGtVU3I4OEs2cFhSTVhoRE9iaEk1MkNyMV92R0gycVdDRTNsUQ?oc=5"
+   "group": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE10bkp0YnJSQzlzd3ZIck1jS2JLWFFfQV9BS1pwQWxaczhaUzJnZy1zOVBfOEhzRUIwcGhCU09OV1V2aEg1ZXFxVW9SMnZ6ZTN6OXRMdA?oc=5"
   },
   {
    "title": "전주시, 수돗물 필터 변색 관련 6개 배수지 검사…47개 항목 기준 충족",
@@ -51647,7 +53059,7 @@
    ],
    "summary": "",
    "figures": [],
-   "group": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5WYzdxU1gzZkJtNkJ0aURVS004a0pWVWZzRC1UZ3BwX3pLS1dyU2lKRjNrZkZUbjBjek9jTXk4S3ZnQ2dKeXVKMFJ2VGtVU3I4OEs2cFhSTVhoRE9iaEk1MkNyMV92R0gycVdDRTNsUQ?oc=5"
+   "group": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9lLXhCY1FzVjI3NWhxbDJEM2NzTE1oNHlxS3dEMzQ5aFlXeGpxYi1MOWkyUUttUE9WZlJSWVBKUTZNcmxTcU5CeTB0OA?oc=5"
   },
   {
    "title": "수공 전주권지사, 용담댐 수질 변화 대응 고산정수장 정수처리 공정 고도화",
@@ -53920,7 +55332,7 @@
    ],
    "summary": "",
    "figures": [],
-   "group": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1ldkNOaG8zVU9vWWVtVFFPRmZQdHJ4dEdjR2cyOUVGSXZtM0hBZTBwWHpxZHdRMHRaak83Q09FbGEyTmhyOTNYb2p0TUJEVl9tMG1ScEhIZXFlWkNRTnlB0gFfQVVfeXFMTWV2Q05obzNVT29ZZW1UUU9GZlB0cnh0R2NHZzI5RUZJdm0zSEFlMHBYenFkd1EwdFpqTzdDT0VsYTJOaHI5M1hvanRNQkRWX20wbVJwSEhlcWVaQ1FOeUE?oc=5"
+   "group": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1jbDVQTWt5cmZ1TEZULXhzVnNQU1ZpZktDazNQMkRrUkd5aEZsQUpmdDA2akVnZlBRZUVNZ09XdmhxeTFxc1lCQmJXSEFLS0tWWjlKNnJybmtNQU1GcFJTZFA3dEpmQQ?oc=5"
   },
   {
    "title": "수돗물 안정 홍보보다 원인 규명이 먼저다",
@@ -53952,7 +55364,7 @@
    ],
    "summary": "",
    "figures": [],
-   "group": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5Xd2N1SlVLdWlzel9YQTVFMks4YzAyNW1XVVFfd3pQOHBEZ2w3NC1WLWhweV82cnp0X0h6NG9jMjMtZkdQTmpyQUNKSVlIZXQ5RzAyeWJGUEFZRlnSAWBBVV95cUxOcHVtTzNlbnVaUTRHRndEY2trbldHakMzNUFTdGZEaTVGaUVYN3dwaXR5VWpUamZaSzc4dnZPc2taY3BwWEdIUTZFaFBQbWZJVWczOWlTN1JkOEFtNzZmZmQ?oc=5"
+   "group": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1jbDVQTWt5cmZ1TEZULXhzVnNQU1ZpZktDazNQMkRrUkd5aEZsQUpmdDA2akVnZlBRZUVNZ09XdmhxeTFxc1lCQmJXSEFLS0tWWjlKNnJybmtNQU1GcFJTZFA3dEpmQQ?oc=5"
   },
   {
    "title": "전주시의회 \"수돗물 필터 변색, 원인 조속한 규명\" 촉구",
@@ -53968,7 +55380,7 @@
    ],
    "summary": "",
    "figures": [],
-   "group": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5Xd2N1SlVLdWlzel9YQTVFMks4YzAyNW1XVVFfd3pQOHBEZ2w3NC1WLWhweV82cnp0X0h6NG9jMjMtZkdQTmpyQUNKSVlIZXQ5RzAyeWJGUEFZRlnSAWBBVV95cUxOcHVtTzNlbnVaUTRHRndEY2trbldHakMzNUFTdGZEaTVGaUVYN3dwaXR5VWpUamZaSzc4dnZPc2taY3BwWEdIUTZFaFBQbWZJVWczOWlTN1JkOEFtNzZmZmQ?oc=5"
+   "group": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1jbDVQTWt5cmZ1TEZULXhzVnNQU1ZpZktDazNQMkRrUkd5aEZsQUpmdDA2akVnZlBRZUVNZ09XdmhxeTFxc1lCQmJXSEFLS0tWWjlKNnJybmtNQU1GcFJTZFA3dEpmQQ?oc=5"
   },
   {
    "title": "[데스크칼럼] 시민의 수돗물 불안, 원인 규명과 책임 있는 행정이 우선이다",
@@ -54000,7 +55412,7 @@
    ],
    "summary": "",
    "figures": [],
-   "group": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5Xd2N1SlVLdWlzel9YQTVFMks4YzAyNW1XVVFfd3pQOHBEZ2w3NC1WLWhweV82cnp0X0h6NG9jMjMtZkdQTmpyQUNKSVlIZXQ5RzAyeWJGUEFZRlnSAWBBVV95cUxOcHVtTzNlbnVaUTRHRndEY2trbldHakMzNUFTdGZEaTVGaUVYN3dwaXR5VWpUamZaSzc4dnZPc2taY3BwWEdIUTZFaFBQbWZJVWczOWlTN1JkOEFtNzZmZmQ?oc=5"
+   "group": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1jbDVQTWt5cmZ1TEZULXhzVnNQU1ZpZktDazNQMkRrUkd5aEZsQUpmdDA2akVnZlBRZUVNZ09XdmhxeTFxc1lCQmJXSEFLS0tWWjlKNnJybmtNQU1GcFJTZFA3dEpmQQ?oc=5"
   },
   {
    "title": "전주시의회, '수돗물 필터 변색 사태'에 수자원공사 공식 항의 추진",
@@ -54032,7 +55444,7 @@
    ],
    "summary": "",
    "figures": [],
-   "group": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5Xd2N1SlVLdWlzel9YQTVFMks4YzAyNW1XVVFfd3pQOHBEZ2w3NC1WLWhweV82cnp0X0h6NG9jMjMtZkdQTmpyQUNKSVlIZXQ5RzAyeWJGUEFZRlnSAWBBVV95cUxOcHVtTzNlbnVaUTRHRndEY2trbldHakMzNUFTdGZEaTVGaUVYN3dwaXR5VWpUamZaSzc4dnZPc2taY3BwWEdIUTZFaFBQbWZJVWczOWlTN1JkOEFtNzZmZmQ?oc=5"
+   "group": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1jbDVQTWt5cmZ1TEZULXhzVnNQU1ZpZktDazNQMkRrUkd5aEZsQUpmdDA2akVnZlBRZUVNZ09XdmhxeTFxc1lCQmJXSEFLS0tWWjlKNnJybmtNQU1GcFJTZFA3dEpmQQ?oc=5"
   },
   {
    "title": "전주시의회, 수돗물 필터 변색 원인 규명·재발 방지 촉구",
@@ -54685,7 +56097,7 @@
    ],
    "summary": "",
    "figures": [],
-   "group": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE9mVXo0ZU55cHVILTRxTkZMZVQwNHh0WTdxZEJTaC1vbTRha2JWa2ZBRUJIQ3BWcjd1TFNacnVRNGI?oc=5"
+   "group": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA4V2h4QlREakpWRHp5ejFVWHc4RXJ2Q2I3eTJVd3IwWUV6bmdIeXZlWFJicHhObG9uTURBUDBQQnlwSXI2T1RkT2hRME8wMkVFZG4yUHBiaWFZbTg3dTZCMEkyNkJ5ZXlfYmQ5alM3YWvSAXBBVV95cUxQOFdoeEJURGpKVkR6eXoxVVh3OEVydkNiN3kyVXdyMFlFem5nSHl2ZVhSYnB4Tmxvbk1EQVAwUEJ5cElyNk9UZE9oUTBPMDJFRWRuMlBwYmlhWW04N3U2QjBJMjZCeWV5X2JkOWpTN2Fr?oc=5"
   },
   {
    "title": "상주 낙동면 3개 마을, 하수관로 정비사업 주민설명회",
@@ -54717,7 +56129,7 @@
    ],
    "summary": "",
    "figures": [],
-   "group": "https://www.asiatoday.co.kr/kn/view.php?key=20261106010002448"
+   "group": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA4V2h4QlREakpWRHp5ejFVWHc4RXJ2Q2I3eTJVd3IwWUV6bmdIeXZlWFJicHhObG9uTURBUDBQQnlwSXI2T1RkT2hRME8wMkVFZG4yUHBiaWFZbTg3dTZCMEkyNkJ5ZXlfYmQ5alM3YWvSAXBBVV95cUxQOFdoeEJURGpKVkR6eXoxVVh3OEVydkNiN3kyVXdyMFlFem5nSHl2ZVhSYnB4Tmxvbk1EQVAwUEJ5cElyNk9UZE9oUTBPMDJFRWRuMlBwYmlhWW04N3U2QjBJMjZCeWV5X2JkOWpTN2Fr?oc=5"
   },
   {
    "title": "[밀물썰물] 미국 하수도 사회주의",
@@ -54780,7 +56192,7 @@
    ],
    "summary": "",
    "figures": [],
-   "group": "https://www.news1.kr/local/ulsan/6345119"
+   "group": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5rN3M3eUhMbEhVN3dnSzFWT1I5eEpoaW1ZYnFnQ0hCOURmVktFa3Qwa014SDRWOGM2M2JoRG82TkoweGZNMTBkUzhhbWs1ZVhVWkNKUHdwS0pOMXQwWHRsVXRDYlBqZFZiRXBRWVNR0gFuQVVfeXFMTms3czd5SExsSFU3d2dLMVZPUjl4SmhpbVlicWdDSEI5RGZWS0VrdDBrTXhINFY4YzYzYmhEbzZOSjB4Zk0xMGRTOGFtazVlWFVaQ0pQd3BLSk4xdDBYdGxVdENiUGpkVmJFcFFZU1E?oc=5"
   },
   {
    "title": "속초시, 10~24일 네 차례 노후 상수관 야간 누수시험 나선다",
@@ -54925,7 +56337,7 @@
    ],
    "summary": "",
    "figures": [],
-   "group": "https://www.news1.kr/local/ulsan/6345119"
+   "group": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5rN3M3eUhMbEhVN3dnSzFWT1I5eEpoaW1ZYnFnQ0hCOURmVktFa3Qwa014SDRWOGM2M2JoRG82TkoweGZNMTBkUzhhbWs1ZVhVWkNKUHdwS0pOMXQwWHRsVXRDYlBqZFZiRXBRWVNR0gFuQVVfeXFMTms3czd5SExsSFU3d2dLMVZPUjl4SmhpbVlicWdDSEI5RGZWS0VrdDBrTXhINFY4YzYzYmhEbzZOSjB4Zk0xMGRTOGFtazVlWFVaQ0pQd3BLSk4xdDBYdGxVdENiUGpkVmJFcFFZU1E?oc=5"
   },
   {
    "title": "전주 수돗물 흙냄새 사태 진정세⋯망간 농도 낮아지며 안정화",
@@ -54941,7 +56353,7 @@
    ],
    "summary": "",
    "figures": [],
-   "group": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5WYzdxU1gzZkJtNkJ0aURVS004a0pWVWZzRC1UZ3BwX3pLS1dyU2lKRjNrZkZUbjBjek9jTXk4S3ZnQ2dKeXVKMFJ2VGtVU3I4OEs2cFhSTVhoRE9iaEk1MkNyMV92R0gycVdDRTNsUQ?oc=5"
+   "group": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBJNXlDcTZkd0RRTkpZUmZ0R3VGdmd5ZnNiSXQ5ZGFEbFlNRF9BZVJmeURCdW54NlVFMGZtbGtKY2VyWWJmdmFrM292dDQ0Yjh5STJZaXcxVExKN1lYYnpWcG1CRzNGYXZOTVpj0gFvQVVfeXFMTm45SzNsVGt1eTBLVnA4dk1tYlpSeXRuaTRSUFBsRGtoYXN0bzFuem1NZXp0SDJoRjNobDJydmZmZmVCc0I3S3RNeUJGRXJGcU02VjJGT0RPUFpBNXRfYVhHaWJreXFNZW5DMWxrSzFF?oc=5"
   },
   {
    "title": "속초시, 새는 수돗물 잡는다… 4차례 야간 누수시험",
@@ -55045,7 +56457,7 @@
    "tags": [],
    "summary": "",
    "figures": [],
-   "group": "https://news.google.com/rss/articles/CBMickFVX3lxTE1zRUVCOTNwRDhtS0FPS3F0YmlfcVh2aEkyQ0huTVJWRHl1VVl3SEhDSGljdV92Y2tNMTE2TkdCcVRqZ0VUWVk4Vk9OcXlNel9DMWUxOVJpV3FJYk9KY0ktUDc0c3NMU3BGYUQ4R05FLVBCd9IBckFVX3lxTE1zRUVCOTNwRDhtS0FPS3F0YmlfcVh2aEkyQ0huTVJWRHl1VVl3SEhDSGljdV92Y2tNMTE2TkdCcVRqZ0VUWVk4Vk9OcXlNel9DMWUxOVJpV3FJYk9KY0ktUDc0c3NMU3BGYUQ4R05FLVBCdw?oc=5"
+   "group": "https://news.google.com/rss/articles/CBMickFVX3lxTE5sdDF2TUJyXzhOeWZwcDZNNjFqdVZtcFExZHJRZzFDaGZuZFhnbmtPYmo5V2h6NXVrMGVGRTY1Z0JUTVU5SFVmT0tUMU5sSTh3RHlZR2xObGdzc1ZGMHYwbFEtVUhfNU5aSTdkTmNRLVBYQQ?oc=5"
   },
   {
    "title": "분양은 ‘그랜드 오프닝’, 입주민은 ‘누수 항의’… 한화포레나 평택지제역 현장에 무슨 일?",
@@ -55200,7 +56612,7 @@
    ],
    "summary": "",
    "figures": [],
-   "group": "https://www.asiatoday.co.kr/kn/view.php?key=20261106010002448"
+   "group": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA4V2h4QlREakpWRHp5ejFVWHc4RXJ2Q2I3eTJVd3IwWUV6bmdIeXZlWFJicHhObG9uTURBUDBQQnlwSXI2T1RkT2hRME8wMkVFZG4yUHBiaWFZbTg3dTZCMEkyNkJ5ZXlfYmQ5alM3YWvSAXBBVV95cUxQOFdoeEJURGpKVkR6eXoxVVh3OEVydkNiN3kyVXdyMFlFem5nSHl2ZVhSYnB4Tmxvbk1EQVAwUEJ5cElyNk9UZE9oUTBPMDJFRWRuMlBwYmlhWW04N3U2QjBJMjZCeWV5X2JkOWpTN2Fr?oc=5"
   },
   {
    "title": "전남도, 2030년까지 하수도 보급률 90% 목표",
@@ -55401,52 +56813,6 @@
    "group": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9QVEVIQkdpWFAzaF9lYVVBcnJQbVlEOGVremE1dTRBTmtaMmZrMFhGWXZackc4YU9Kd2lMb1NDVXFDYl81OUVLOHZiOHRySkJ5bmxSQ2JndTBJWENHOFlVYUE1N2w4TDFNYWfSAW5BVV95cUxNcEVUU1ZlXzZfYXd5a1JKWlNkck1MRENSU3RCUC1ZUmdBc1BhOE1scEFyWlVPczV5Sy0yYndleV9ZYjBLeFVaNHBRTTBEeHMzUWpNV2JjTTlncnlqYWN1ek9DNkhIWTFzT3RKQVNTUQ?oc=5"
   },
   {
-   "city": "익산시",
-   "date": "2026-11-06",
-   "figures": [
-    "총사업비 113억원",
-    "노후 하수관로 11.5㎞",
-    "영등동 6.9㎞·마동 3.9㎞·남중동 0.7㎞",
-    "영등1지구 후속사업 150억원"
-   ],
-   "focus": false,
-   "kind": "기사",
-   "region": "전북",
-   "source": "아시아투데이",
-   "summary": "익산시가 2022년 시작한 영등지구 노후 하수관로 정비를 113억 원을 들여 마무리했다. 영등2동·마동·남중동 일대에서 설치 20년이 넘은 관로 11.5㎞를 정밀조사 결과에 따라 바꿨고, 오수 역류·악취·땅꺼짐·침수를 줄이는 효과를 기대한다. 내년부터는 150억 원 규모의 영등1지구 정비를 이어 간다.",
-   "tags": [
-    "하수관로",
-    "싱크홀"
-   ],
-   "title": "익산시, 113억 투입 노후 하수관로 11.5㎞ 정비 완료",
-   "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261106010002448",
-   "id": "asiatoday-20261106010002448",
-   "group": "https://www.asiatoday.co.kr/kn/view.php?key=20261106010002448"
-  },
-  {
-   "city": "청송군",
-   "date": "2026-11-06",
-   "figures": [
-    "청송군 안덕면 양돈농장",
-    "가축분뇨법 제10조(공공수역 유입 금지)",
-    "배출량·경로 미확인"
-   ],
-   "focus": false,
-   "kind": "기사",
-   "region": "경북",
-   "source": "글로벌이코노믹",
-   "summary": "청송군 안덕면의 한 양돈농장에서 축산폐수가 제대로 처리되지 않은 채 밖으로 흘러나갔다는 제보가 나와 주민들이 식수원과 토양 오염을 걱정하고 있다. 배출량과 유출 시점·경로는 아직 확인되지 않았으며, 기사는 가축분뇨법상 공공수역 유입 금지와 지자체의 오염 방지 명령 권한을 짚었다. 행정처분·수사가 진행 중이라는 주장은 공식 확인이 필요한 상태다.",
-   "tags": [
-    "오수",
-    "수질",
-    "행정처분"
-   ],
-   "title": "청송 안덕면 돈사 축산폐수 무단 방류 의혹…식수원·토양 오염 우려",
-   "url": "https://www.g-enews.com/article/General-News/2026/11/2026110608230095557d9ce08d08_1",
-   "id": "genews-2026110608230095557",
-   "group": "https://www.g-enews.com/article/General-News/2026/11/2026110608230095557d9ce08d08_1"
-  },
-  {
    "city": "서귀포시",
    "date": "2026-11-06",
    "figures": [
@@ -55490,696 +56856,6 @@
    "url": "http://www.ihalla.com/article.php?aid=1793950315792500073",
    "id": "ihalla-1793950315792500073",
    "group": "http://www.ihalla.com/article.php?aid=1793950315792500073"
-  },
-  {
-   "city": "중구",
-   "date": "2026-11-06",
-   "figures": [
-    "3,195세대",
-    "11.10 23:50~11.11 05:00"
-   ],
-   "focus": false,
-   "kind": "기사",
-   "region": "울산",
-   "source": "뉴스1",
-   "summary": "울산시 상수도사업본부는 10일 밤 11시 50분부터 11일 새벽 5시까지 중구 우정동과 교동 일부 3,195세대의 수돗물 공급을 일시 중단한다고 밝혔다. 상수관망을 구역별로 고립해 누수 구간을 진단하는 작업 때문이다.",
-   "tags": [
-    "상수도",
-    "단수"
-   ],
-   "title": "10~11일 울산 중구 우정동·교동 3195세대 수돗물 단수",
-   "url": "https://www.news1.kr/local/ulsan/6345119",
-   "id": "news1-6345119",
-   "group": "https://www.news1.kr/local/ulsan/6345119"
-  },
-  {
-   "city": "서울특별시",
-   "date": "2026-11-06",
-   "figures": [
-    "수의계약 3,388건·약 1,323억원(3년)",
-    "1인 견적 2,899건(85.6%)",
-    "연 2회 이상 계약 업체 199→207→130곳"
-   ],
-   "focus": false,
-   "kind": "기사",
-   "region": "서울",
-   "source": "인천세계타임즈",
-   "summary": "서울시의회 양평호 의원이 11월 4일 서울아리수본부 행정사무감사에서 최근 3년간 산하기관 수의계약 3,388건(약 1,323억 원) 가운데 1인 견적이 2,899건(85.6%)이라며 반복 계약의 공정성을 따졌다. 본부는 전체 계약 기준 1인 견적 비율은 약 34%이고 같은 업체와의 소액 수의계약은 4회를 넘지 않게 관리한다고 답했다. 불용관 철거·누수 예방, 복도식 아파트 계량기 동파 대책도 함께 논의됐다.",
-   "tags": [
-    "상수도",
-    "제도"
-   ],
-   "title": "양평호 시의원, 아리수본부 반복 수의계약 집중점검... 계약 공정성과 상수도시설 안전관리 강화 주문",
-   "url": "https://incheon.thesegye.com/news/view/1065583664054330",
-   "id": "thesegye-1065583664054330",
-   "group": "https://incheon.thesegye.com/news/view/1065583664054330"
-  },
-  {
-   "title": "관악구 개인하수처리시설의 청소 및 분뇨처리 관련 조례안 ‘찬·반 격돌’",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1CTkZGMkJXWm1Ib1MxQnFmVmt2NS1sZGhmazVHSWlhejdJM3VoR084ZWthR09lUFlNbE5KNGhjalZMLW82TVdyTHp0MlJFOFpJNlVKQ3VRcWRoWFRZR0dDdGtzSlpiTXNqZ2c?oc=5",
-   "source": "관악신문",
-   "date": "2026-11-06",
-   "region": "서울",
-   "city": "",
-   "focus": true,
-   "kind": "기사",
-   "tags": [
-    "개인하수처리시설",
-    "분뇨",
-    "하수처리장"
-   ],
-   "summary": "",
-   "figures": [],
-   "group": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1CTkZGMkJXWm1Ib1MxQnFmVmt2NS1sZGhmazVHSWlhejdJM3VoR084ZWthR09lUFlNbE5KNGhjalZMLW82TVdyTHp0MlJFOFpJNlVKQ3VRcWRoWFRZR0dDdGtzSlpiTXNqZ2c?oc=5"
-  },
-  {
-   "title": "경주시, 자체 개발 하수처리 기술 사업화 추진",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9QS0dEYWltSm5lWWE4dDlVUHFJa2ppRl9NaU1XUlZQeWlLd2oyUFRJZ000M1MzRVJGQzQyVXNwbVhILWJ5dUR4dXFzUmtlcVI1dDBYazZEbUt5a1d5TVZHaHA3NXRmOVpmdy16UUZFTk1wQlRCM244RUpESTZDLUU?oc=5",
-   "source": "황성신문",
-   "date": "2026-11-06",
-   "region": "경북",
-   "city": "",
-   "focus": false,
-   "kind": "기사",
-   "tags": [],
-   "summary": "",
-   "figures": [],
-   "group": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9QS0dEYWltSm5lWWE4dDlVUHFJa2ppRl9NaU1XUlZQeWlLd2oyUFRJZ000M1MzRVJGQzQyVXNwbVhILWJ5dUR4dXFzUmtlcVI1dDBYazZEbUt5a1d5TVZHaHA3NXRmOVpmdy16UUZFTk1wQlRCM244RUpESTZDLUU?oc=5"
-  },
-  {
-   "title": "“쓰레기·분뇨·하수시설도 있는데 왜 또 덕천인가”…주민들, 정읍시에 ‘공론화’ 요구",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQLXRUZnM4STNBbE81ZDBHRUJYSTllVzdYd2c2cWpRZjNsb1hZOTJSLVAtODRMX2VwMEZ5RVYwTlhmbGNVdE8xeDJCcDN6bklQNi1rY2dhcEZYNFotNkhnS0lGZ1hEQzhMOFk4MklvQTI1eVZ2eWxaZ2M5RW83QWVva0VBN1VUT1U?oc=5",
-   "source": "전북도민일보",
-   "date": "2026-11-06",
-   "region": "전북",
-   "city": "",
-   "focus": true,
-   "kind": "기사",
-   "tags": [
-    "분뇨"
-   ],
-   "summary": "",
-   "figures": [],
-   "group": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQLXRUZnM4STNBbE81ZDBHRUJYSTllVzdYd2c2cWpRZjNsb1hZOTJSLVAtODRMX2VwMEZ5RVYwTlhmbGNVdE8xeDJCcDN6bklQNi1rY2dhcEZYNFotNkhnS0lGZ1hEQzhMOFk4MklvQTI1eVZ2eWxaZ2M5RW83QWVva0VBN1VUT1U?oc=5"
-  },
-  {
-   "title": "오산시, 2027년 국비 324억 원 건의…도로·하수도 확충",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5PZU10VVAxUUM2bDI2Z19zdUpzM1YyWGdrMGs4UGVhZHZJRzhucU5tc1JkRUx3RDhkaUxNdzU1NEFRX3Y4RXdnZElWenEwSHJGSFJabTNqaVV0OHVZUG9lUTJR?oc=5",
-   "source": "경인미래신문",
-   "date": "2026-11-06",
-   "region": "경기",
-   "city": "",
-   "focus": false,
-   "kind": "기사",
-   "tags": [],
-   "summary": "",
-   "figures": [],
-   "group": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5PZU10VVAxUUM2bDI2Z19zdUpzM1YyWGdrMGs4UGVhZHZJRzhucU5tc1JkRUx3RDhkaUxNdzU1NEFRX3Y4RXdnZElWenEwSHJGSFJabTNqaVV0OHVZUG9lUTJR?oc=5"
-  },
-  {
-   "title": "[익산소식] 영등지구 노후 하수관로 11.5㎞ 정비",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5PR3JNdkRhVlhJbTRUOWZTY0E1TkswcnlBWjgzYlpHMmxXTTBtQm5EWGVNbkxpc3ltSnBWRlIzUERCbGJCLURHZUNXWEE0YnY1cTBER3p3bHZYT21teV91X9IBYEFVX3lxTE5PR3JNdkRhVlhJbTRUOWZTY0E1TkswcnlBWjgzYlpHMmxXTTBtQm5EWGVNbkxpc3ltSnBWRlIzUERCbGJCLURHZUNXWEE0YnY1cTBER3p3bHZYT21teV91Xw?oc=5",
-   "source": "연합뉴스",
-   "date": "2026-11-06",
-   "region": "전북",
-   "city": "",
-   "focus": false,
-   "kind": "기사",
-   "tags": [
-    "하수관로"
-   ],
-   "summary": "",
-   "figures": [],
-   "group": "https://www.asiatoday.co.kr/kn/view.php?key=20261106010002448"
-  },
-  {
-   "title": "익산시 영등지구 하수관로 11.5㎞ 정비 마쳐 : 사회",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5zVHZtWGd2b3RqYmZrbVU2ZkNOQVd2UkFrTFowMlJGSFRCZFQycnViWmFhYl9iOE1rSEFrS1EyTDJLYmpJeGhiYjJJcw?oc=5",
-   "source": "재경일보",
-   "date": "2026-11-06",
-   "region": "전북",
-   "city": "",
-   "focus": false,
-   "kind": "기사",
-   "tags": [
-    "하수관로"
-   ],
-   "summary": "",
-   "figures": [],
-   "group": "https://www.asiatoday.co.kr/kn/view.php?key=20261106010002448"
-  },
-  {
-   "title": "거제해양관광개발공사 경영평가 ‘다’, 거제시 하수도 분야 ‘라’ 등급",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBabE95SWF0VUl6VkFnRHR0MzBINGt3WXd1QXRMYVpYTlRfMWxIaVFVNDBMODNpc0JtZ3Rkb0Y2akk4NmlfcENFbkllb1ViZUVFTW1LNHBia1FncktWMlBtZEVB0gFmQVVfeXFMTzlqaWlZakNBcVNla3o2ekVINHlmMkFuNzJCcS1EejQ0TlZZMU82S0NDUm1VcllqTUVOS1RJbU81S21WS0R6SHFpbkpvSlJEOWtJQWRSSGtuM3ZJRnlKUVRxYV85MXpn?oc=5",
-   "source": "거제인터넷신문",
-   "date": "2026-11-06",
-   "region": "경남",
-   "city": "",
-   "focus": false,
-   "kind": "기사",
-   "tags": [],
-   "summary": "",
-   "figures": [],
-   "group": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBabE95SWF0VUl6VkFnRHR0MzBINGt3WXd1QXRMYVpYTlRfMWxIaVFVNDBMODNpc0JtZ3Rkb0Y2akk4NmlfcENFbkllb1ViZUVFTW1LNHBia1FncktWMlBtZEVB0gFmQVVfeXFMTzlqaWlZakNBcVNla3o2ekVINHlmMkFuNzJCcS1EejQ0TlZZMU82S0NDUm1VcllqTUVOS1RJbU81S21WS0R6SHFpbkpvSlJEOWtJQWRSSGtuM3ZJRnlKUVRxYV85MXpn?oc=5"
-  },
-  {
-   "title": "용인 상하수도 요금 12월 인상…월 20톤 가정 2천 원 더 낸다",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE44VDBUbzdETFllUnBHd1l2bHNTZjJoYVFFZWNIWG94TDNmaWQ4Y2NxM1J2NUVCZzRQcjlRTEpXbFE5NW1HQXlSVFFBUEh6cmlkTnNFYjZFY0ZxT0o5REhSMDdFR0xoZEhpc0d4bg?oc=5",
-   "source": "용인시민신문",
-   "date": "2026-11-06",
-   "region": "경기",
-   "city": "",
-   "focus": false,
-   "kind": "기사",
-   "tags": [
-    "요금"
-   ],
-   "summary": "",
-   "figures": [],
-   "group": "https://news.google.com/rss/articles/CBMibEFVX3lxTE44VDBUbzdETFllUnBHd1l2bHNTZjJoYVFFZWNIWG94TDNmaWQ4Y2NxM1J2NUVCZzRQcjlRTEpXbFE5NW1HQXlSVFFBUEh6cmlkTnNFYjZFY0ZxT0o5REhSMDdFR0xoZEhpc0d4bg?oc=5"
-  },
-  {
-   "title": "전남광주 북구 일대서 상수도 흙탕물 신고 접수",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB0czdBNC1HcTZ3aE1UR2FHMnBjTEFkSVhGSWczX3AxT3JZOFJuUlo2OThYeXA4U056MjNoWjF2MFBfTWxBRnBnaGRRRFhWeTktSGhCN04wNnpYdEE?oc=5",
-   "source": "KBS 뉴스",
-   "date": "2026-11-06",
-   "region": "전남",
-   "city": "",
-   "focus": false,
-   "kind": "기사",
-   "tags": [
-    "상수도"
-   ],
-   "summary": "",
-   "figures": [],
-   "group": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB0czdBNC1HcTZ3aE1UR2FHMnBjTEFkSVhGSWczX3AxT3JZOFJuUlo2OThYeXA4U056MjNoWjF2MFBfTWxBRnBnaGRRRFhWeTktSGhCN04wNnpYdEE?oc=5"
-  },
-  {
-   "title": "노연수 시의원, \"말 따로 현장 따로\"… 상수도 야간 공사 소음·지반침하 위험에 주민 밤잠 설친다",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9pcmF2VXVDcHpIOGRpWFNxVm9RcHFpOHhsMm1ieU1iODhDdjNJSnd2dGRYSXp4WTAxeHZLSWI4N2FCN3dMTzYyT19tSnJrcFhDd1NfMjFxbU9qT3hyVXc?oc=5",
-   "source": "데일리환경",
-   "date": "2026-11-06",
-   "region": "전국",
-   "city": "",
-   "focus": false,
-   "kind": "기사",
-   "tags": [
-    "상수도",
-    "싱크홀"
-   ],
-   "summary": "",
-   "figures": [],
-   "group": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9pcmF2VXVDcHpIOGRpWFNxVm9RcHFpOHhsMm1ieU1iODhDdjNJSnd2dGRYSXp4WTAxeHZLSWI4N2FCN3dMTzYyT19tSnJrcFhDd1NfMjFxbU9qT3hyVXc?oc=5"
-  },
-  {
-   "title": "조달청, 상수도관 납품·인증 자료 비공개…의문 증폭",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1OODR5bFRaX09BZE9VQ21yWFhZOUV1anZqajlhWEZ0QVpuLXNGUWZjdXVqLVZfRmFranJDbGU4SzNwRUk3V0hGeTVab2dWWkRldmszNkt6LURzc2VyYnlOMnR3?oc=5",
-   "source": "경인미래신문",
-   "date": "2026-11-06",
-   "region": "전국",
-   "city": "",
-   "focus": false,
-   "kind": "기사",
-   "tags": [
-    "상수도"
-   ],
-   "summary": "",
-   "figures": [],
-   "group": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1OODR5bFRaX09BZE9VQ21yWFhZOUV1anZqajlhWEZ0QVpuLXNGUWZjdXVqLVZfRmFranJDbGU4SzNwRUk3V0hGeTVab2dWWkRldmszNkt6LURzc2VyYnlOMnR3?oc=5"
-  },
-  {
-   "title": "다자녀·기초수급자·장애인 상수도 사용료 감면",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4ycFdWTjZjZ0l6bXUtTDNYYmZtaGR6YzA1M2hZclY0UXFlWlZNYUhwUlhlanM3b1FrRmxNUTYxSWloOVFlRm1mMkkzb1g1dWxTaGM2T25NOWdGb2wzMjNIbmtCWDhGcE9rZ3fSAWxBVV95cUxOYlhzVlc5UDRWY2x5b1ZWel9Pbi1jcjhLQzZQWXFHTjR2TENOMFdGQ1JIMGxST2xFWGVvVGJKRVNLRmdXZGVMS2VBNF9IY0cwVUhpWjBWT05IQmFxcXFPZVllMi1LYzhaV0tqQWE?oc=5",
-   "source": "광양만신문",
-   "date": "2026-11-06",
-   "region": "전국",
-   "city": "",
-   "focus": false,
-   "kind": "기사",
-   "tags": [
-    "상수도"
-   ],
-   "summary": "",
-   "figures": [],
-   "group": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4ycFdWTjZjZ0l6bXUtTDNYYmZtaGR6YzA1M2hZclY0UXFlWlZNYUhwUlhlanM3b1FrRmxNUTYxSWloOVFlRm1mMkkzb1g1dWxTaGM2T25NOWdGb2wzMjNIbmtCWDhGcE9rZ3fSAWxBVV95cUxOYlhzVlc5UDRWY2x5b1ZWel9Pbi1jcjhLQzZQWXFHTjR2TENOMFdGQ1JIMGxST2xFWGVvVGJKRVNLRmdXZGVMS2VBNF9IY0cwVUhpWjBWT05IQmFxcXFPZVllMi1LYzhaV0tqQWE?oc=5"
-  },
-  {
-   "title": "서울시의회 노연수 의원, 반복되는 심야 소음...상수도 공사 현장 안전 및 소음관리 매뉴얼 강력 촉구",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5taC1KT0owRENRRElyZmlMbEsxUXFpZVllUTFyTk1MLU1BWDRNcjRuRG53WU1JMXU5ek1xbTYtQWc2NDM2WDBEdTk1RkpkaGxST2RNVHJiX1U3ckpxZHFNbGZlZw?oc=5",
-   "source": "경남도민뉴스",
-   "date": "2026-11-06",
-   "region": "서울",
-   "city": "",
-   "focus": false,
-   "kind": "기사",
-   "tags": [
-    "상수도"
-   ],
-   "summary": "",
-   "figures": [],
-   "group": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5taC1KT0owRENRRElyZmlMbEsxUXFpZVllUTFyTk1MLU1BWDRNcjRuRG53WU1JMXU5ek1xbTYtQWc2NDM2WDBEdTk1RkpkaGxST2RNVHJiX1U3ckpxZHFNbGZlZw?oc=5"
-  },
-  {
-   "title": "울산시, 중구 우정동·교동 지역 3,195세대 수돗물 단수",
-   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9VMjNGaVdKUVY3dFJrTXNTTDhmNVVTMHRlLUpXLVVGdDY5dGhfLW5nSVV4TFJLOERGVXVGV2ZfR3A0NXNrVWc4?oc=5",
-   "source": "코리아투데이뉴스",
-   "date": "2026-11-06",
-   "region": "울산",
-   "city": "",
-   "focus": false,
-   "kind": "기사",
-   "tags": [
-    "상수도"
-   ],
-   "summary": "",
-   "figures": [],
-   "group": "https://www.news1.kr/local/ulsan/6345119"
-  },
-  {
-   "title": "전남광주 두암·중흥동 수돗물서 흙탕물…\"자정께 정상화\"",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFByM2owQTVnbHRjLTZJRnhRd3A5TG9oaTg0RVh5cjl5X3R5bzh1T2xhVldScEt6Ml9mWjZ4YXUyWVBRUUJFNHhaU3JSZTRhcUFS0gFUQVVfeXFMUFFxWGFFMXVPeXlXSE1rMFYwclpnU0pFTmRsd3lzakpheThmck40SEVDWDZTU0FjX1dyYk9UaE5xaUx1ZnZ4ZHVCSlBna2lFUWdJQnNf?oc=5",
-   "source": "세계일보",
-   "date": "2026-11-06",
-   "region": "전남",
-   "city": "",
-   "focus": false,
-   "kind": "기사",
-   "tags": [
-    "상수도"
-   ],
-   "summary": "",
-   "figures": [],
-   "group": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFByM2owQTVnbHRjLTZJRnhRd3A5TG9oaTg0RVh5cjl5X3R5bzh1T2xhVldScEt6Ml9mWjZ4YXUyWVBRUUJFNHhaU3JSZTRhcUFS0gFUQVVfeXFMUFFxWGFFMXVPeXlXSE1rMFYwclpnU0pFTmRsd3lzakpheThmck40SEVDWDZTU0FjX1dyYk9UaE5xaUx1ZnZ4ZHVCSlBna2lFUWdJQnNf?oc=5"
-  },
-  {
-   "title": "진안군, 동절기 상수도 급수공사 신청 11월 16일부터 일시 중단",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE05N1NzbHVLVU1XU08xanFwT20xT3FYOUJZV3NtYndHUjJPN2UtdDZEY3VMam53Ukphd1VlU2hHSlNsdHZweFMyQzdTRlplZXY0WTF1ZXNQeWh2SFhkUmNkaFBaaWpDczdDTkNTTmtsaWdGUQ?oc=5",
-   "source": "웹이코노미",
-   "date": "2026-11-06",
-   "region": "전북",
-   "city": "",
-   "focus": false,
-   "kind": "기사",
-   "tags": [
-    "상수도"
-   ],
-   "summary": "",
-   "figures": [],
-   "group": "https://news.google.com/rss/articles/CBMickFVX3lxTE05N1NzbHVLVU1XU08xanFwT20xT3FYOUJZV3NtYndHUjJPN2UtdDZEY3VMam53Ukphd1VlU2hHSlNsdHZweFMyQzdTRlplZXY0WTF1ZXNQeWh2SFhkUmNkaFBaaWpDczdDTkNTTmtsaWdGUQ?oc=5"
-  },
-  {
-   "title": "진안군, 11월 16일부터 상수도 급수공사 신청 일시 중단…내년 3월 재개",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1acE5kX0FHdEozZE16THNtdGItZVlZS2FkTzFSWVVQM3dHY21fa01jMTR4bXdqVlZSVGhNMjgzbm9Sd1pvTnlDSDNlNXFPejNhZ25xTDJJMzBCT3JSMDU5RHp2UUJPejVONGJxcg?oc=5",
-   "source": "한국사회복지저널",
-   "date": "2026-11-06",
-   "region": "전북",
-   "city": "",
-   "focus": false,
-   "kind": "기사",
-   "tags": [
-    "상수도"
-   ],
-   "summary": "",
-   "figures": [],
-   "group": "https://news.google.com/rss/articles/CBMickFVX3lxTE05N1NzbHVLVU1XU08xanFwT20xT3FYOUJZV3NtYndHUjJPN2UtdDZEY3VMam53Ukphd1VlU2hHSlNsdHZweFMyQzdTRlplZXY0WTF1ZXNQeWh2SFhkUmNkaFBaaWpDczdDTkNTTmtsaWdGUQ?oc=5"
-  },
-  {
-   "title": "서울시의회 노연수 의원, 상수도 공사 심야 소음 및 도로함몰 문제 지적",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1SNUJPWUJxRDRCaEliS0dFYXNiQTVCVVUxMUtoaHhjZ2pIRk8zSHNVOFg3b2JaTjJtdl9qV3VQcDAxSVJPYklRLWI1SGJqblFZdFRnZFNET1ZJSUtvMlBQclRmVDdJNTRoOXZESTEzQUx3Zw?oc=5",
-   "source": "웹이코노미",
-   "date": "2026-11-06",
-   "region": "서울",
-   "city": "",
-   "focus": false,
-   "kind": "기사",
-   "tags": [
-    "상수도"
-   ],
-   "summary": "",
-   "figures": [],
-   "group": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5taC1KT0owRENRRElyZmlMbEsxUXFpZVllUTFyTk1MLU1BWDRNcjRuRG53WU1JMXU5ek1xbTYtQWc2NDM2WDBEdTk1RkpkaGxST2RNVHJiX1U3ckpxZHFNbGZlZw?oc=5"
-  },
-  {
-   "title": "함양군, 정수시설운영관리사 7명 추가 배출…수돗물 관리 강화",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1uckk0ZXJmYUFlY0RuTUZZTGVySGZka3lwYngtaGM5N1JPd1BxX3Q2RkJlS1o4cVhQUHRCU2pkdGpJYTFLLU43ZEVHSXBJWGpETHhMeXktZ2dMTVk5OU1YSmN3ZU50VC16b2dR0gFvQVVfeXFMTVJKZWY2U0JwbElRVEg4RWd5ZDRKdk5MT2h4cXFBRnpLdHY3ZjMtS3hHTlN3cmVYQmk3SEV3UEx1NlNpcDRnWXRLOXRGTkFqM0RvQVRtRlR3ZHN5Q0RWcTd4REg5ZC1OdElZUEk5NUM0?oc=5",
-   "source": "경남저널",
-   "date": "2026-11-06",
-   "region": "경남",
-   "city": "",
-   "focus": false,
-   "kind": "기사",
-   "tags": [
-    "상수도"
-   ],
-   "summary": "",
-   "figures": [],
-   "group": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1uckk0ZXJmYUFlY0RuTUZZTGVySGZka3lwYngtaGM5N1JPd1BxX3Q2RkJlS1o4cVhQUHRCU2pkdGpJYTFLLU43ZEVHSXBJWGpETHhMeXktZ2dMTVk5OU1YSmN3ZU50VC16b2dR0gFvQVVfeXFMTVJKZWY2U0JwbElRVEg4RWd5ZDRKdk5MT2h4cXFBRnpLdHY3ZjMtS3hHTlN3cmVYQmk3SEV3UEx1NlNpcDRnWXRLOXRGTkFqM0RvQVRtRlR3ZHN5Q0RWcTd4REg5ZC1OdElZUEk5NUM0?oc=5"
-  },
-  {
-   "title": "함양군, 정수시설 운영 전문 인력 확충으로 수돗물 관리 역량 강화",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBVQU9qM1FGUXYxWG04a3hNNWdFUENfa2d4cG9FQk04VEVqa3VkZ09FdXg4SDlDQUFrZm1sek9FLWpuMmhEVE9vdVdyN2w5ZnpEOTJ1Y3kweUJKVUtfQ1I0STRkUVQ?oc=5",
-   "source": "국제일보",
-   "date": "2026-11-06",
-   "region": "경남",
-   "city": "",
-   "focus": false,
-   "kind": "기사",
-   "tags": [
-    "상수도"
-   ],
-   "summary": "",
-   "figures": [],
-   "group": "https://www.newsgn.com/news/articleView.html?idxno=583954"
-  },
-  {
-   "title": "군산에서도 수돗물 이상 민원 50여 건 접수",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBhenExNDhPVzRNdkFBWDlOd3hXOXQ4OVVRTDViakdiLV9BZU5BT3JtcmM1ZDNiNlE5NzF3U2RnUGEwNUoycG9sOHNzdXYwbHA5SzZBQWtjT2loR1E?oc=5",
-   "source": "KBS 뉴스",
-   "date": "2026-11-06",
-   "region": "전북",
-   "city": "",
-   "focus": false,
-   "kind": "기사",
-   "tags": [
-    "상수도"
-   ],
-   "summary": "",
-   "figures": [],
-   "group": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBhenExNDhPVzRNdkFBWDlOd3hXOXQ4OVVRTDViakdiLV9BZU5BT3JtcmM1ZDNiNlE5NzF3U2RnUGEwNUoycG9sOHNzdXYwbHA5SzZBQWtjT2loR1E?oc=5"
-  },
-  {
-   "title": "러 기름탱크 불태우자…우크라 수돗물 끊겼다",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBlTlJPRTY2bmFVbzlfOEJEZnJxTTFfbGVIcml6eEhXV1c5R3h0SUVFaVNzZlJ2c3d5S0RNWldIb0Zac2RyTWZRd0pSa3cyeHh2cXh2QVpLMkczYjR6ckE?oc=5",
-   "source": "채널A",
-   "date": "2026-11-06",
-   "region": "전국",
-   "city": "",
-   "focus": false,
-   "kind": "기사",
-   "tags": [
-    "상수도"
-   ],
-   "summary": "",
-   "figures": [],
-   "group": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBlTlJPRTY2bmFVbzlfOEJEZnJxTTFfbGVIcml6eEhXV1c5R3h0SUVFaVNzZlJ2c3d5S0RNWldIb0Zac2RyTWZRd0pSa3cyeHh2cXh2QVpLMkczYjR6ckE?oc=5"
-  },
-  {
-   "title": "전남광주 북구 곳곳서 흙탕물 콸콸…주민들 수돗물 사용 불편",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5pZ0xJY0Y1S2VWOWJBUFRtcWtqd19NNkVMTDJvMVNZbmYyTW1NQ3N5X1pvcEdwdmc1dTJQTlJQbzZNWTNYRjhjbkRSclZQYlVDN05uNTJ2aUlHUHJxU0p6d3lJZTZpSXpDV0hDOERkUQ?oc=5",
-   "source": "진일보 | 전남일보",
-   "date": "2026-11-06",
-   "region": "전남",
-   "city": "",
-   "focus": false,
-   "kind": "기사",
-   "tags": [
-    "상수도"
-   ],
-   "summary": "",
-   "figures": [],
-   "group": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5pZ0xJY0Y1S2VWOWJBUFRtcWtqd19NNkVMTDJvMVNZbmYyTW1NQ3N5X1pvcEdwdmc1dTJQTlJQbzZNWTNYRjhjbkRSclZQYlVDN05uNTJ2aUlHUHJxU0p6d3lJZTZpSXpDV0hDOERkUQ?oc=5"
-  },
-  {
-   "title": "전주 등 4개 시·군 수돗물 필터 변색···환경단체 “용담호 관리 부실”",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1ldkNOaG8zVU9vWWVtVFFPRmZQdHJ4dEdjR2cyOUVGSXZtM0hBZTBwWHpxZHdRMHRaak83Q09FbGEyTmhyOTNYb2p0TUJEVl9tMG1ScEhIZXFlWkNRTnlB0gFfQVVfeXFMTWV2Q05obzNVT29ZZW1UUU9GZlB0cnh0R2NHZzI5RUZJdm0zSEFlMHBYenFkd1EwdFpqTzdDT0VsYTJOaHI5M1hvanRNQkRWX20wbVJwSEhlcWVaQ1FOeUE?oc=5",
-   "source": "경향신문",
-   "date": "2026-11-06",
-   "region": "전북",
-   "city": "",
-   "focus": false,
-   "kind": "기사",
-   "tags": [
-    "상수도"
-   ],
-   "summary": "",
-   "figures": [],
-   "group": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1ldkNOaG8zVU9vWWVtVFFPRmZQdHJ4dEdjR2cyOUVGSXZtM0hBZTBwWHpxZHdRMHRaak83Q09FbGEyTmhyOTNYb2p0TUJEVl9tMG1ScEhIZXFlWkNRTnlB0gFfQVVfeXFMTWV2Q05obzNVT29ZZW1UUU9GZlB0cnh0R2NHZzI5RUZJdm0zSEFlMHBYenFkd1EwdFpqTzdDT0VsYTJOaHI5M1hvanRNQkRWX20wbVJwSEhlcWVaQ1FOeUE?oc=5"
-  },
-  {
-   "title": "서울시, 서울시민 먹는 물 소비패턴 조사 결과 시민 4명 중 3명이 수돗물 아리수를 먹는 물로 이용",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5DaGlhbk5TMTFFc2F1TFM3aDgzVjI0UmUwYmxQNXV5dVpQejVOYmlBX21oOS1vQ2Z1MVlwVDJaZ2hiVFhqT0JKMy1Ham1welBsVy02U3JzQVFVSWVqSWJnLUszSQ?oc=5",
-   "source": "환경포커스",
-   "date": "2026-11-06",
-   "region": "서울",
-   "city": "",
-   "focus": false,
-   "kind": "기사",
-   "tags": [
-    "상수도"
-   ],
-   "summary": "",
-   "figures": [],
-   "group": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5DaGlhbk5TMTFFc2F1TFM3aDgzVjI0UmUwYmxQNXV5dVpQejVOYmlBX21oOS1vQ2Z1MVlwVDJaZ2hiVFhqT0JKMy1Ham1welBsVy02U3JzQVFVSWVqSWJnLUszSQ?oc=5"
-  },
-  {
-   "title": "용담호 수돗물 필터 변색 확산…전북환경연합, 근본 대책 촉구",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5Xd2N1SlVLdWlzel9YQTVFMks4YzAyNW1XVVFfd3pQOHBEZ2w3NC1WLWhweV82cnp0X0h6NG9jMjMtZkdQTmpyQUNKSVlIZXQ5RzAyeWJGUEFZRlnSAWBBVV95cUxOcHVtTzNlbnVaUTRHRndEY2trbldHakMzNUFTdGZEaTVGaUVYN3dwaXR5VWpUamZaSzc4dnZPc2taY3BwWEdIUTZFaFBQbWZJVWczOWlTN1JkOEFtNzZmZmQ?oc=5",
-   "source": "연합뉴스",
-   "date": "2026-11-06",
-   "region": "전북",
-   "city": "",
-   "focus": false,
-   "kind": "기사",
-   "tags": [
-    "상수도"
-   ],
-   "summary": "",
-   "figures": [],
-   "group": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5Xd2N1SlVLdWlzel9YQTVFMks4YzAyNW1XVVFfd3pQOHBEZ2w3NC1WLWhweV82cnp0X0h6NG9jMjMtZkdQTmpyQUNKSVlIZXQ5RzAyeWJGUEFZRlnSAWBBVV95cUxOcHVtTzNlbnVaUTRHRndEY2trbldHakMzNUFTdGZEaTVGaUVYN3dwaXR5VWpUamZaSzc4dnZPc2taY3BwWEdIUTZFaFBQbWZJVWczOWlTN1JkOEFtNzZmZmQ?oc=5"
-  },
-  {
-   "title": "“수돗물 이상 사태 근본 대책 마련해야”",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ocUxhS0N4S3h4UWl0S0VlbW1PYXFUMEhZNDh4WTZvMFRQR2xFY3BlNjRxcEFmNU0yY3pZc29SRTZGejI2R3lvWmM5bU1RU3hKdUcwck5zVU5meGs?oc=5",
-   "source": "KBS 뉴스",
-   "date": "2026-11-06",
-   "region": "전국",
-   "city": "",
-   "focus": false,
-   "kind": "기사",
-   "tags": [
-    "상수도"
-   ],
-   "summary": "",
-   "figures": [],
-   "group": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ocUxhS0N4S3h4UWl0S0VlbW1PYXFUMEhZNDh4WTZvMFRQR2xFY3BlNjRxcEFmNU0yY3pZc29SRTZGejI2R3lvWmM5bU1RU3hKdUcwck5zVU5meGs?oc=5"
-  },
-  {
-   "title": "전주시 흙냄새 수돗물 사태 안정기로 접어들어, 망간 농도 기준치 이하",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5WYzdxU1gzZkJtNkJ0aURVS004a0pWVWZzRC1UZ3BwX3pLS1dyU2lKRjNrZkZUbjBjek9jTXk4S3ZnQ2dKeXVKMFJ2VGtVU3I4OEs2cFhSTVhoRE9iaEk1MkNyMV92R0gycVdDRTNsUQ?oc=5",
-   "source": "서울신문",
-   "date": "2026-11-06",
-   "region": "전북",
-   "city": "",
-   "focus": false,
-   "kind": "기사",
-   "tags": [
-    "상수도"
-   ],
-   "summary": "",
-   "figures": [],
-   "group": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5WYzdxU1gzZkJtNkJ0aURVS004a0pWVWZzRC1UZ3BwX3pLS1dyU2lKRjNrZkZUbjBjek9jTXk4S3ZnQ2dKeXVKMFJ2VGtVU3I4OEs2cFhSTVhoRE9iaEk1MkNyMV92R0gycVdDRTNsUQ?oc=5"
-  },
-  {
-   "title": "이의안 시의원, 서울 저수조 위생 재질 전환 촉구…시민 수돗물 안전성 강화 필요",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8tTlVvLXIzLWFrRTNWY295XzRINS1FYlVQdEUxOE5RQjB4V0g1djMxazFiZHp3QW5TaVRtSUNSaGo0YW0zd2d6VThHZ0JoSXE3VzNCR0xkWkpmTmw4?oc=5",
-   "source": "뉴스핌",
-   "date": "2026-11-06",
-   "region": "서울",
-   "city": "",
-   "focus": false,
-   "kind": "기사",
-   "tags": [
-    "상수도"
-   ],
-   "summary": "",
-   "figures": [],
-   "group": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8tTlVvLXIzLWFrRTNWY295XzRINS1FYlVQdEUxOE5RQjB4V0g1djMxazFiZHp3QW5TaVRtSUNSaGo0YW0zd2d6VThHZ0JoSXE3VzNCR0xkWkpmTmw4?oc=5"
-  },
-  {
-   "title": "전주 수돗물 변색에 환경단체 \"기준치 이하라도 안심 못 해\"",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5IVDBGOVBPeVFiVXJBYjQ0bmFpTXN2b3I1TWFHN2lJeGswR2M4OElQZ2g3UmtHUFFKcmVrX1B2VUJ0V0V4eEVGNEI4azZpbGctX3RVMjA2b3ByVnk3Z2ZGQk1qa2g4ZkNoMG5z?oc=5",
-   "source": "프레시안",
-   "date": "2026-11-06",
-   "region": "전북",
-   "city": "",
-   "focus": false,
-   "kind": "기사",
-   "tags": [
-    "상수도"
-   ],
-   "summary": "",
-   "figures": [],
-   "group": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5IVDBGOVBPeVFiVXJBYjQ0bmFpTXN2b3I1TWFHN2lJeGswR2M4OElQZ2g3UmtHUFFKcmVrX1B2VUJ0V0V4eEVGNEI4azZpbGctX3RVMjA2b3ByVnk3Z2ZGQk1qa2g4ZkNoMG5z?oc=5"
-  },
-  {
-   "title": "전주시, 흙냄새 수돗물 망간 함유량 기준치 이하지만 수공에 강력 개선 권고",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA3M0o1Zjczbk9TSWM2QjNYdWRKVlpHb3VNaW1YYjFlOUNkWDBOZEdfbW1Cbnlld2tGMkxNUWFCTmhia3J2ak9FNkVzdUw5OTZwRVZaLW5TWQ?oc=5",
-   "source": "서울신문",
-   "date": "2026-11-06",
-   "region": "전북",
-   "city": "",
-   "focus": false,
-   "kind": "기사",
-   "tags": [
-    "상수도"
-   ],
-   "summary": "",
-   "figures": [],
-   "group": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5WYzdxU1gzZkJtNkJ0aURVS004a0pWVWZzRC1UZ3BwX3pLS1dyU2lKRjNrZkZUbjBjek9jTXk4S3ZnQ2dKeXVKMFJ2VGtVU3I4OEs2cFhSTVhoRE9iaEk1MkNyMV92R0gycVdDRTNsUQ?oc=5"
-  },
-  {
-   "title": "정수장 여과 ‘아이블럭’ 성능 개선…태국까지 공략 목표",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5sZ2FDQ0t3OXJSY3ZxNGZBRFF5bi14eXJ6YnZIZEhxSVVfUkF1c1cwRGxlcUlhbTZad0hfNGw4cm1GTmN6LTl5ME9ZTkk5RTAzQ3fSAVNBVV95cUxOZHdRUmxBWjN4d1l2MnNvY3lNOGY4MW9IUnVfcHp5bWhjUFUtZUlGVG9wUTVUdFdJWVFlTlp4Q3BDWU1nTEM4anpER1hEUkx2OUtWMA?oc=5",
-   "source": "서울경제",
-   "date": "2026-11-06",
-   "region": "해외",
-   "city": "",
-   "focus": false,
-   "kind": "기사",
-   "tags": [
-    "상수도"
-   ],
-   "summary": "",
-   "figures": [],
-   "group": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5sZ2FDQ0t3OXJSY3ZxNGZBRFF5bi14eXJ6YnZIZEhxSVVfUkF1c1cwRGxlcUlhbTZad0hfNGw4cm1GTmN6LTl5ME9ZTkk5RTAzQ3fSAVNBVV95cUxOZHdRUmxBWjN4d1l2MnNvY3lNOGY4MW9IUnVfcHp5bWhjUFUtZUlGVG9wUTVUdFdJWVFlTlp4Q3BDWU1nTEM4anpER1hEUkx2OUtWMA?oc=5"
-  },
-  {
-   "title": "울산 중구 우정·교동 일부지역, 오는 10일 야간 6시간 일시 단수",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9UYWp2SklmTE5FbnYwUmpDMVlWT1oyNzFDNTU2Uy1PYjBVS0w0c25kV0hDS2Fla1ZYNUZsNkxVekxDQ2Q5blV6T0dOWDRQRzlsRGhlMUhYRHBQMmJGdlF1aGdaaHQ0dk5JSG8w?oc=5",
-   "source": "BBS불교방송",
-   "date": "2026-11-06",
-   "region": "울산",
-   "city": "",
-   "focus": false,
-   "kind": "기사",
-   "tags": [],
-   "summary": "",
-   "figures": [],
-   "group": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9UYWp2SklmTE5FbnYwUmpDMVlWT1oyNzFDNTU2Uy1PYjBVS0w0c25kV0hDS2Fla1ZYNUZsNkxVekxDQ2Q5blV6T0dOWDRQRzlsRGhlMUhYRHBQMmJGdlF1aGdaaHQ0dk5JSG8w?oc=5"
-  },
-  {
-   "title": "경기도의회 김영희 의원, “신설학교까지 누수·화변기 설치… 교육환경 개선 근본대책 마련해야”",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1zRUVCOTNwRDhtS0FPS3F0YmlfcVh2aEkyQ0huTVJWRHl1VVl3SEhDSGljdV92Y2tNMTE2TkdCcVRqZ0VUWVk4Vk9OcXlNel9DMWUxOVJpV3FJYk9KY0ktUDc0c3NMU3BGYUQ4R05FLVBCd9IBckFVX3lxTE1zRUVCOTNwRDhtS0FPS3F0YmlfcVh2aEkyQ0huTVJWRHl1VVl3SEhDSGljdV92Y2tNMTE2TkdCcVRqZ0VUWVk4Vk9OcXlNel9DMWUxOVJpV3FJYk9KY0ktUDc0c3NMU3BGYUQ4R05FLVBCdw?oc=5",
-   "source": "경인종합일보",
-   "date": "2026-11-06",
-   "region": "경기",
-   "city": "",
-   "focus": false,
-   "kind": "기사",
-   "tags": [],
-   "summary": "",
-   "figures": [],
-   "group": "https://news.google.com/rss/articles/CBMickFVX3lxTE1zRUVCOTNwRDhtS0FPS3F0YmlfcVh2aEkyQ0huTVJWRHl1VVl3SEhDSGljdV92Y2tNMTE2TkdCcVRqZ0VUWVk4Vk9OcXlNel9DMWUxOVJpV3FJYk9KY0ktUDc0c3NMU3BGYUQ4R05FLVBCd9IBckFVX3lxTE1zRUVCOTNwRDhtS0FPS3F0YmlfcVh2aEkyQ0huTVJWRHl1VVl3SEhDSGljdV92Y2tNMTE2TkdCcVRqZ0VUWVk4Vk9OcXlNel9DMWUxOVJpV3FJYk9KY0ktUDc0c3NMU3BGYUQ4R05FLVBCdw?oc=5"
-  },
-  {
-   "title": "김영희 경기도의회 교육기획위원회 부위원장 “신설학교까지 누수·화변기 설치… 교육환경 개선 근본대책 마련해야”",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBRZV9uWGdqUHBvQTItRlhUZjlKX2JKTnJFSnpXcmtDUUF3NlpOUnFsWTN2WlVPRURNX2Q1aUZHemJhWnp1Z2hMUk94cHpPZy1WT0Iw?oc=5",
-   "source": "서울신문",
-   "date": "2026-11-06",
-   "region": "경기",
-   "city": "",
-   "focus": false,
-   "kind": "기사",
-   "tags": [],
-   "summary": "",
-   "figures": [],
-   "group": "https://news.google.com/rss/articles/CBMickFVX3lxTE1zRUVCOTNwRDhtS0FPS3F0YmlfcVh2aEkyQ0huTVJWRHl1VVl3SEhDSGljdV92Y2tNMTE2TkdCcVRqZ0VUWVk4Vk9OcXlNel9DMWUxOVJpV3FJYk9KY0ktUDc0c3NMU3BGYUQ4R05FLVBCd9IBckFVX3lxTE1zRUVCOTNwRDhtS0FPS3F0YmlfcVh2aEkyQ0huTVJWRHl1VVl3SEhDSGljdV92Y2tNMTE2TkdCcVRqZ0VUWVk4Vk9OcXlNel9DMWUxOVJpV3FJYk9KY0ktUDc0c3NMU3BGYUQ4R05FLVBCdw?oc=5"
-  },
-  {
-   "title": "가축분뇨 처리 부담 줄이고 농가 상생…자원순환 모델 주목 > 뉴스",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBVWk1wWHlSZnJzZEVyam8ycHE2NEwzTW51c1dDRkZMZ2lKalQ2V0dhcThVTWMtdlE2bnNPdENwTHZCZDJ3RWdTckwxY0VxVVRxMnk2V3o2SWtVeVdLeGJnY1hpdGVZc2NGa3owaA?oc=5",
-   "source": "지데일리",
-   "date": "2026-11-06",
-   "region": "전국",
-   "city": "",
-   "focus": false,
-   "kind": "기사",
-   "tags": [
-    "분뇨"
-   ],
-   "summary": "",
-   "figures": [],
-   "group": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBVWk1wWHlSZnJzZEVyam8ycHE2NEwzTW51c1dDRkZMZ2lKalQ2V0dhcThVTWMtdlE2bnNPdENwTHZCZDJ3RWdTckwxY0VxVVRxMnk2V3o2SWtVeVdLeGJnY1hpdGVZc2NGa3owaA?oc=5"
-  },
-  {
-   "title": "서루주식회사, 지하수 개발 공사 견적 재검토 서비스 시행… 관정 규모부터 시공 방식까지 점검",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1fRkEya0MxNmlDdjdjdnVBN2ZCdjc1V1BBaXZDZkdsbUppeEJkY1JqSXZ5SjNXZkQwMEg0dlJ1dDZrX0NlSHFhNUlYVFd6bThqaE16eHdB?oc=5",
-   "source": "피앤피뉴스",
-   "date": "2026-11-06",
-   "region": "전국",
-   "city": "",
-   "focus": false,
-   "kind": "기사",
-   "tags": [
-    "점검",
-    "지하수"
-   ],
-   "summary": "",
-   "figures": [],
-   "group": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1fRkEya0MxNmlDdjdjdnVBN2ZCdjc1V1BBaXZDZkdsbUppeEJkY1JqSXZ5SjNXZkQwMEg0dlJ1dDZrX0NlSHFhNUlYVFd6bThqaE16eHdB?oc=5"
-  },
-  {
-   "title": "[지하 기후리포트] 바다가 땅속으로...농업용 지하수 ‘염해 경보’",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE55dWRSaHFVWkpiaWNsWUtjVjNjaG44MVE2T3ZEZWQ3TG9peDV1RWNfYlhKQlVCZ1JuY0ZpdV9hNXdCUW9ObUtuTm5uTlhrQ2VkY19DdDVpSnl3cVJSRW1uQ3lWdU1PZ2xIcTFzUGh30gFyQVVfeXFMTkxfMkRmbDg5akllTEw1dHhoWUpiZUczcDhkVEhzaFZZcDdoU1BKbUd3Uk9CNFFjVWY5WG9IWUxpSmJ5UXQ0NzBwdzZfeUlpSG9tUW5WV3ZnRW5CMXNVemVSRmNGclh1R3pXZGxPN2VEc3FB?oc=5",
-   "source": "뉴스펭귄",
-   "date": "2026-11-06",
-   "region": "전국",
-   "city": "",
-   "focus": false,
-   "kind": "기사",
-   "tags": [
-    "지하수"
-   ],
-   "summary": "",
-   "figures": [],
-   "group": "https://news.google.com/rss/articles/CBMibkFVX3lxTE55dWRSaHFVWkpiaWNsWUtjVjNjaG44MVE2T3ZEZWQ3TG9peDV1RWNfYlhKQlVCZ1JuY0ZpdV9hNXdCUW9ObUtuTm5uTlhrQ2VkY19DdDVpSnl3cVJSRW1uQ3lWdU1PZ2xIcTFzUGh30gFyQVVfeXFMTkxfMkRmbDg5akllTEw1dHhoWUpiZUczcDhkVEhzaFZZcDdoU1BKbUd3Uk9CNFFjVWY5WG9IWUxpSmJ5UXQ0NzBwdzZfeUlpSG9tUW5WV3ZnRW5CMXNVemVSRmNGclh1R3pXZGxPN2VEc3FB?oc=5"
-  },
-  {
-   "title": "양경호 의원, 친환경 냉난방 기술 도입 지하수열 활용 방안 제시",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9Kd2hBUXlnczQ2b0F3a1N3TkZ1LXJ1RkxOWUxIOV9fYzlXLV9QTG9yLUkwY1M3Umt0dEI5bFNiTElBb19xaUQzLWFYbk54Wmcza3c0QnBKbC1wMUE4cnFfd3FqZkR5NE93?oc=5",
-   "source": "제주환경일보",
-   "date": "2026-11-06",
-   "region": "전국",
-   "city": "",
-   "focus": false,
-   "kind": "기사",
-   "tags": [
-    "지하수"
-   ],
-   "summary": "",
-   "figures": [],
-   "group": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9Kd2hBUXlnczQ2b0F3a1N3TkZ1LXJ1RkxOWUxIOV9fYzlXLV9QTG9yLUkwY1M3Umt0dEI5bFNiTElBb19xaUQzLWFYbk54Wmcza3c0QnBKbC1wMUE4cnFfd3FqZkR5NE93?oc=5"
-  },
-  {
-   "title": "반도체에 가뭄까지…수자원공사, 댐·지하수·바닷물로 '물그릇' 키운다",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4wYmVLNHVrMGhFalZUNnpmQjJ4MWtFckRicEp2OHdkdV9KMWtJNXctQnNTWGsxbWJiLThoTmdjb296c2JaNmVPeTd3OTNxbklmcXdlSktwRkRfV2x6bHRXb1luQkxhY29xZjdtWHQ2OHZfcUtUV0NR0gF3QVVfeXFMTjBiZUs0dWswaEVqVlQ2emZCMngxa0VyRGJwSnY4d2R1X0oxa0k1dy1Cc1NYazFtYmItOGhOZ2Nvb3pzYlo2ZU95N3c5M3FuSWZxd2VKS3BGRF9XbHpsdFdvWW5CTGFjb3FmN21YdDY4dl9xS1RXQ1E?oc=5",
-   "source": "스트레이트뉴스",
-   "date": "2026-11-06",
-   "region": "전국",
-   "city": "",
-   "focus": false,
-   "kind": "기사",
-   "tags": [
-    "지하수",
-    "가뭄"
-   ],
-   "summary": "",
-   "figures": [],
-   "group": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4wYmVLNHVrMGhFalZUNnpmQjJ4MWtFckRicEp2OHdkdV9KMWtJNXctQnNTWGsxbWJiLThoTmdjb296c2JaNmVPeTd3OTNxbklmcXdlSktwRkRfV2x6bHRXb1luQkxhY29xZjdtWHQ2OHZfcUtUV0NR0gF3QVVfeXFMTjBiZUs0dWswaEVqVlQ2emZCMngxa0VyRGJwSnY4d2R1X0oxa0k1dy1Cc1NYazFtYmItOGhOZ2Nvb3pzYlo2ZU95N3c5M3FuSWZxd2VKS3BGRF9XbHpsdFdvWW5CTGFjb3FmN21YdDY4dl9xS1RXQ1E?oc=5"
-  },
-  {
-   "title": "호남권 반도체 국가산단, 기업 투자조건 조율…전력·용수·교통망 협의",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBnMV9rVDIzVmM5aDM0LTE1R1hCU0JDSk9GdHlIWW44WFMyZGs0Sk5hTXFVUFdGaUp3UGdhOWpFeHJMZ0lIX25pb1pYZ2IzY0gtMk9RT2UzTXhfN1VkY3p1aXR0WXUydDBEaDkwa0hB?oc=5",
-   "source": "폴리뉴스 Polinews",
-   "date": "2026-11-06",
-   "region": "전국",
-   "city": "",
-   "focus": false,
-   "kind": "기사",
-   "tags": [],
-   "summary": "",
-   "figures": [],
-   "group": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBnMV9rVDIzVmM5aDM0LTE1R1hCU0JDSk9GdHlIWW44WFMyZGs0Sk5hTXFVUFdGaUp3UGdhOWpFeHJMZ0lIX25pb1pYZ2IzY0gtMk9RT2UzTXhfN1VkY3p1aXR0WXUydDBEaDkwa0hB?oc=5"
   },
   {
    "title": "“지하수 오염 우려에 제주 군사화” 환경평가 부동의 촉구",
@@ -56228,20 +56904,6 @@
    "summary": "",
    "figures": [],
    "group": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5KUHpDZ2dzU2xKelVpR1g3VUVxUFlEbUlaUTBiOVBrZjY3RExaQ1ZnTnBXRW5RX2x6M2ZpYmd0OW1GeExGQmw0NmpiaWh3VS1ocDk1eHZfeXlKa0ZEY09SOE5COTNtZnc?oc=5"
-  },
-  {
-   "title": "서산 운산·해미 5개 마을 하수도 정비 완료",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBEemJ3RW9zTzY0RXBiM05vRlhWczJKZFdLLUljOHhIcERNZHdVYkFWOThlbnJDS2lkdTVoOWJQOUpUVkdoV0xSTTJoWnlpNWZQNU44b2NHUWxSZWxObkJGQjBjUE1NcUp2Um9acktqd9IBc0FVX3lxTFB2YmU3ODZhX192eXhKb1Z1SVhhWl94QmU4ZWJMM3F3TjRnVnhiWW1Fd0FzSDE4TUkwTEd3aWhEdTZkVHhrMGZZMWVnRDg5TENZbkRxUzBHbTA3cVp3UGFRbk1uWlRxNEpKcUpUWlA3TGNBNmc?oc=5",
-   "source": "대전일보",
-   "date": "2026-11-06",
-   "region": "충남",
-   "city": "",
-   "focus": false,
-   "kind": "기사",
-   "tags": [],
-   "summary": "",
-   "figures": [],
-   "group": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBEemJ3RW9zTzY0RXBiM05vRlhWczJKZFdLLUljOHhIcERNZHdVYkFWOThlbnJDS2lkdTVoOWJQOUpUVkdoV0xSTTJoWnlpNWZQNU44b2NHUWxSZWxObkJGQjBjUE1NcUp2Um9acktqd9IBc0FVX3lxTFB2YmU3ODZhX192eXhKb1Z1SVhhWl94QmU4ZWJMM3F3TjRnVnhiWW1Fd0FzSDE4TUkwTEd3aWhEdTZkVHhrMGZZMWVnRDg5TENZbkRxUzBHbTA3cVp3UGFRbk1uWlRxNEpKcUpUWlA3TGNBNmc?oc=5"
   },
   {
    "city": "제주시",
@@ -56791,115 +57453,58 @@
  ],
  "reports": [
   {
-   "id": "대구",
-   "region": "대구",
-   "count": 121,
-   "updatedText": "2026.12.06 자동 집계",
-   "headline": "대구 상하수도 기사 121건 · 개인하수처리시설 0건",
-   "focus": [
-    "최근 개인하수처리시설 기사: 최근 개인하수처리시설 기사가 없습니다."
-   ],
-   "body": [
-    "많이 나온 주제: 상수도(104), 하수관로(11), 가뭄(9), 점검(7), 유출(6).",
-    "최신 기사: 대구시, ‘2026 공공하수도 운영·관리 실태점검’ 우수 기관 선정 (2026-12-06) / 대구광역시, 공공하수도 실태점검서 우수기관 선정...포상금 1200만 원 받아 (2026-12-06) / 대구광역시, 지하시설물 DB 개선사업 성과심사...상·하수도 320㎞ (2026-12-06)."
-   ],
-   "keyPoints": [
-    "전체 121건",
-    "개인하수처리시설 0건",
-    "기고·칼럼 0건"
-   ]
-  },
-  {
-   "id": "전남",
-   "region": "전남",
-   "count": 219,
-   "updatedText": "2026.12.06 자동 집계",
-   "headline": "전남 상하수도 기사 219건 · 개인하수처리시설 1건",
-   "focus": [
-    "최근 개인하수처리시설 기사: 정화조 철거도 않고 포장…광양시 황당한 공사 관리 (광양시민신문, 2026-12-01)"
-   ],
-   "body": [
-    "많이 나온 주제: 상수도(48), 하수처리장(37), 점검(24), 분뇨(17), 요금(8).",
-    "최신 기사: 전남광주통합시, 기후부 ‘공공하수도 운영·관리 실태점검’ 우수기관 선정 (2026-12-06) / K-가축분뇨 처리기술’ 아프리카 진출 시동… 전남바이오진흥원·재한카메룬인협회 맞손 (2026-12-05) / 전남광주특별시, 공공하수도 운영·관리 평가 우수상 (2026-12-05)."
-   ],
-   "keyPoints": [
-    "전체 219건",
-    "개인하수처리시설 1건",
-    "기고·칼럼 0건"
-   ]
-  },
-  {
-   "id": "강원",
-   "region": "강원",
-   "count": 154,
-   "updatedText": "2026.12.06 자동 집계",
-   "headline": "강원 상하수도 기사 154건 · 개인하수처리시설 2건",
-   "focus": [
-    "최근 개인하수처리시설 기사: 속초양양축산농협, 생축장 분뇨를 농경지 퇴비로 활용 (농민신문, 2026-11-30) / 정화조에 의존하는 북산면…도의회서 상·하수도 해법 촉구 (http://www.reporternside.com/, 2026-11-25)"
-   ],
-   "body": [
-    "많이 나온 주제: 상수도(86), 하수관로(20), 점검(19), 하수처리장(9), 분뇨(4).",
-    "최신 기사: 속초시 대포동 하수처리시설 부지 임시주차장 개방 (2026-12-06) / 가축분뇨가 자원으로… 철원군, 전국 축산환경 우수사례 ‘대상’ (2026-12-05) / ‘수돗물 안전↑’ 고흥·홍천·고창·거창, 노후 상수도 관리 우수 (2026-12-04)."
-   ],
-   "keyPoints": [
-    "전체 154건",
-    "개인하수처리시설 2건",
-    "기고·칼럼 0건"
-   ]
-  },
-  {
-   "id": "경남",
-   "region": "경남",
-   "count": 155,
-   "updatedText": "2026.12.06 자동 집계",
-   "headline": "경남 상하수도 기사 155건 · 개인하수처리시설 5건",
-   "focus": [
-    "최근 개인하수처리시설 기사: 사천시, 내년부터 분뇨수집·운반 수수료 15.5% 인상 (뉴스사천, 2026-12-06) / 사천시, 2027년부터 분뇨 수집·운반 수수료 현실화 (국제뉴스, 2026-12-06) / 경남 사천시, 내년 1월 1일부터 분뇨수집·운반 수수료 15.5% 인상···기본요금 2만 1520원 (더경남뉴스, 2026-12-05)"
-   ],
-   "body": [
-    "많이 나온 주제: 상수도(104), 분뇨(11), 하수관로(10), 지하수(7), 점검(6).",
-    "최신 기사: 진주시 \"노후 하수관로 정비, 공중화장실 몰카 탐지 도입\" (2026-12-06) / 사천시, 내년부터 분뇨수집·운반 수수료 15.5% 인상 (2026-12-06) / 사천시, 2027년부터 분뇨 수집·운반 수수료 현실화 (2026-12-06)."
-   ],
-   "keyPoints": [
-    "전체 155건",
-    "개인하수처리시설 5건",
-    "기고·칼럼 1건"
-   ]
-  },
-  {
    "id": "충북",
    "region": "충북",
-   "count": 259,
-   "updatedText": "2026.12.06 자동 집계",
-   "headline": "충북 상하수도 기사 259건 · 개인하수처리시설 16건",
+   "count": 267,
+   "updatedText": "2026.12.07 자동 집계",
+   "headline": "충북 상하수도 기사 267건 · 개인하수처리시설 16건",
    "focus": [
     "최근 개인하수처리시설 기사: 청주시, 전국 최초 ‘개인하수도 정비 비용 지원사업’ 추진… 정화조 폐쇄·배수설비 공사비 80% 지원 (중도일보, 2026-11-29) / 청주시, 개인하수도 정비비 80% 지원…전국 최초 추진 (어반톡, 2026-11-29) / 청주, 개인하수도 정비 비용 전국 최초 지원 추진 (서울일보, 2026-11-29)"
    ],
    "body": [
-    "많이 나온 주제: 상수도(135), 하수관로(23), 지원사업(22), 점검(17), 개인하수처리시설(13).",
-    "최신 기사: 청주시 하수도 요금, 기업 편향 논란 (2026-12-06) / 충주시, '공공하수도 운영·관리 평가' 시 최초 2년 연속 우수기관 선정 (2026-12-06) / 이한국 청주시의원, 하수도 세입 감소·세입추계 부적정 지적 (2026-12-05)."
+    "많이 나온 주제: 상수도(135), 하수관로(25), 지원사업(22), 점검(20), 개인하수처리시설(13).",
+    "최신 기사: 충주시 용두1 중계펌프장 노후시설 교체…하수처리 효율 높여 (2026-12-07) / 충주시,‘2026년 공공하수도 운영·관리 실태점검’2년 연속 우수기관 선정 : 네이버 블로그 (2026-12-07) / 청주시 하수도 요금, 기업 편향 논란 (2026-12-06)."
    ],
    "keyPoints": [
-    "전체 259건",
+    "전체 267건",
     "개인하수처리시설 16건",
     "기고·칼럼 0건"
    ]
   },
   {
+   "id": "전국",
+   "region": "전국",
+   "count": 885,
+   "updatedText": "2026.12.07 자동 집계",
+   "headline": "전국 상하수도 기사 885건 · 개인하수처리시설 36건",
+   "focus": [
+    "최근 개인하수처리시설 기사: [연속기획 3부-⑭축산과] 197억 연어 양식은 무산, 427억 분뇨시설엔 ‘적자’ 경고 (K-Life TV, 2026-12-07) / (영상)폭우 속 정화조에 빠진 말…소방대원들 극적 구조 (KNEWSLA, 2026-12-07) / 돼지분뇨 전자인계 기록, 농가부터 처리시설까지 (비건뉴스, 2026-12-01)"
+   ],
+   "body": [
+    "많이 나온 주제: 상수도(293), 분뇨(64), 하수처리장(57), 점검(48), 하수관로(40).",
+    "최신 기사: EU, 화장품·의약품 업체 하수 처리비 면제 기준 마련 착수 (2026-12-07) / K-water 장항물재생센터, 하수도 시설운영 지원 1명 채용 (2026-12-07) / [초점] 섬 지역 물 부족, 지하수저류댐으로 해결…기후위기 대응 대체수자원 확보 속도 (2026-12-07)."
+   ],
+   "keyPoints": [
+    "전체 885건",
+    "개인하수처리시설 36건",
+    "기고·칼럼 6건"
+   ]
+  },
+  {
    "id": "경기",
    "region": "경기",
-   "count": 495,
-   "updatedText": "2026.12.06 자동 집계",
-   "headline": "경기 상하수도 기사 495건 · 개인하수처리시설 12건",
+   "count": 508,
+   "updatedText": "2026.12.07 자동 집계",
+   "headline": "경기 상하수도 기사 508건 · 개인하수처리시설 12건",
    "focus": [
     "최근 개인하수처리시설 기사: 안성시, 분뇨이동 사전검사서 구제역 포착…확산 차단 총력 (뉴시스, 2026-12-03) / 김미경 경기도의원, “팔당상수원 노후 정화조 지원 80.3% 급감...수질오염 사전 예방 투자 절실” (더뉴스코리아, 2026-11-24) / 김미경 경기도의원, 팔당상수원 정화조 지원 예산 80% 급감 지적 (웹이코노미, 2026-11-24)"
    ],
    "body": [
-    "많이 나온 주제: 상수도(235), 점검(42), 하수처리장(39), 하수관로(32), 요금(23).",
-    "최신 기사: 평택시, 상수도관 인증제품 논란 속...소송 변호사보수 과다 지급 의혹 (2026-12-06) / 김시은 광주시의원, 용인 반도체산단 용수 협상 성과 공개 요구 (2026-12-05) / 여주교도소 하수 증설 논란...시비 ‘0원’ 주장에도 착공 뒤 재정 선투입 우려 (2026-12-05)."
+    "많이 나온 주제: 상수도(239), 점검(42), 하수처리장(40), 하수관로(33), 지원사업(22).",
+    "최신 기사: 구리시, 기후부 공공 하수도 운영·관리 평가서 소규모 하수도 ‘우수상’ (2026-12-07) / 구리시, 공공하수도 운영·관리 평가 ‘소규모 하수도 분야’ 우수상 (2026-12-07) / 구리시, 기후에너지환경부 공공하수도 운영·관리 실태 평가 '소규모 하수도 분야' 우수상 수상 (2026-12-07)."
    ],
    "keyPoints": [
-    "전체 495건",
+    "전체 508건",
     "개인하수처리시설 12건",
     "기고·칼럼 1건"
    ]
@@ -56907,46 +57512,179 @@
   {
    "id": "울산",
    "region": "울산",
-   "count": 83,
-   "updatedText": "2026.12.06 자동 집계",
-   "headline": "울산 상하수도 기사 83건 · 개인하수처리시설 1건",
+   "count": 88,
+   "updatedText": "2026.12.07 자동 집계",
+   "headline": "울산 상하수도 기사 88건 · 개인하수처리시설 1건",
    "focus": [
     "최근 개인하수처리시설 기사: 양홍식 의원 “기설치된 개인하수처리시설의 기술관리인 선임 유예” (뉴스N제주, 2026-11-10)"
    ],
    "body": [
-    "많이 나온 주제: 상수도(44), 점검(3), 하수관로(2), 지하수(1), 개인하수처리시설(1).",
-    "최신 기사: 울산 삼산동 2624세대 8일 밤 '단수'…9일 오전 5시까지 (2026-12-06) / 울산 남구 삼산동 2624세대 8일 밤 수돗물 공급 중단 (2026-12-06) / 울산시, 8일 밤~9일 새벽 삼산동 2624세대 단수 (2026-12-06)."
+    "많이 나온 주제: 상수도(46), 하수관로(4), 점검(3), 지하수(1), 개인하수처리시설(1).",
+    "최신 기사: 울산 동구, 쇠평마을 하수관로 부설공사 준공 (2026-12-07) / [울산시] 울산시, 남구 삼산동 지역 2천624세대 수돗물 단수 (2026-12-07) / 울산시, 8일 오후 11시 50분부터 남구 삼산동 일대 단수 (2026-12-07)."
    ],
    "keyPoints": [
-    "전체 83건",
+    "전체 88건",
     "개인하수처리시설 1건",
     "기고·칼럼 0건"
    ]
   },
   {
-   "id": "전국",
-   "region": "전국",
-   "count": 874,
-   "updatedText": "2026.12.06 자동 집계",
-   "headline": "전국 상하수도 기사 874건 · 개인하수처리시설 34건",
+   "id": "경남",
+   "region": "경남",
+   "count": 155,
+   "updatedText": "2026.12.07 자동 집계",
+   "headline": "경남 상하수도 기사 155건 · 개인하수처리시설 7건",
    "focus": [
-    "최근 개인하수처리시설 기사: 돼지분뇨 전자인계 기록, 농가부터 처리시설까지 (비건뉴스, 2026-12-01) / Bobcat S76, 비전-언어-행동 AI로 축사에서 자율 분뇨 처리 시연 - 뉴스 및 통계 (IndexBox, 2026-11-26) / 정화조 전환 저금리 융자 프로그램 시행…2050년까지 오수구덩이 퇴출 (KBFD, 2026-11-25)"
+    "최근 개인하수처리시설 기사: 사천시, 내년부터 분뇨수집·운반 수수료 15.5% 인상 (뉴스사천, 2026-12-06) / 사천시, 2027년부터 분뇨 수집·운반 수수료 현실화 (국제뉴스, 2026-12-06) / 사천시, 내년부터 분뇨 수집‧운반 수수료 인상 (경남저널, 2026-12-06)"
    ],
    "body": [
-    "많이 나온 주제: 상수도(297), 분뇨(64), 하수처리장(57), 점검(49), 하수관로(39).",
-    "최신 기사: 덕적도 '모래샘' 지하수댐 7일 시범운영…하루 200톤 공급 (2026-12-06) / 덕적도 '하루 200톤' 지하수저류댐 준공…섬 물 부족 덜까 (2026-12-06) / 물 부족 겪던 덕적도에 지하수저류댐…하루 200t 공급 (2026-12-06)."
+    "많이 나온 주제: 상수도(102), 분뇨(13), 하수관로(11), 지하수(7), 점검(6).",
+    "최신 기사: 진주시, 노후 하수관로 정비사업 2차 곧 착공 (2026-12-07) / 진주시 \"노후 하수관로 정비, 공중화장실 몰카 탐지 도입\" (2026-12-06) / 사천시, 내년부터 분뇨수집·운반 수수료 15.5% 인상 (2026-12-06)."
    ],
    "keyPoints": [
-    "전체 874건",
-    "개인하수처리시설 34건",
-    "기고·칼럼 5건"
+    "전체 155건",
+    "개인하수처리시설 7건",
+    "기고·칼럼 1건"
+   ]
+  },
+  {
+   "id": "경북",
+   "region": "경북",
+   "count": 204,
+   "updatedText": "2026.12.07 자동 집계",
+   "headline": "경북 상하수도 기사 204건 · 개인하수처리시설 2건",
+   "focus": [
+    "최근 개인하수처리시설 기사: 고형 분뇨 살포기 시장 2035년 전망: 축산 규모화와 영양분 재활용이 성장 견인 - 뉴스 및 통계 (IndexBox, 2026-11-25) / “버리던 하수찌꺼기·분뇨로 전기 만든다”… 영주시, 친환경 에너지 자립 시동 (경북매일, 2026-11-19)"
+   ],
+   "body": [
+    "많이 나온 주제: 상수도(124), 하수관로(20), 점검(15), 분뇨(14), 하수처리장(13).",
+    "최신 기사: 안동시, 공공하수도 운영․관리 실태점검 우수기관 선정 (2026-12-07) / 의성 수돗물 유수율 67%…연말 70% 목표로 운영 효율화 (2026-12-06) / 영하 10도 이틀이면 수도관 비상… 경북도, 22개 시군 동파 대응체계 가동 (2026-12-06)."
+   ],
+   "keyPoints": [
+    "전체 204건",
+    "개인하수처리시설 2건",
+    "기고·칼럼 2건"
+   ]
+  },
+  {
+   "id": "전북",
+   "region": "전북",
+   "count": 192,
+   "updatedText": "2026.12.07 자동 집계",
+   "headline": "전북 상하수도 기사 192건 · 개인하수처리시설 0건",
+   "focus": [
+    "최근 개인하수처리시설 기사: 최근 개인하수처리시설 기사가 없습니다."
+   ],
+   "body": [
+    "많이 나온 주제: 상수도(124), 점검(22), 악취(20), 분뇨(16), 하수처리장(14).",
+    "최신 기사: 전북개발공사 A등급 ‘유일ʼ…제주 상·하수도 ‘꼴찌ʼ [기획 - 비용혁신 지방공기업 ①] (2026-12-07) / 전북 연합 밴드, 삼천정수장서 찬양 버스킹으로 온기 전한다 (2026-12-07) / 김제시, 백구중블록 노후 상수도 정비사업 '탄력' (2026-12-05)."
+   ],
+   "keyPoints": [
+    "전체 192건",
+    "개인하수처리시설 0건",
+    "기고·칼럼 1건"
+   ]
+  },
+  {
+   "id": "대구",
+   "region": "대구",
+   "count": 137,
+   "updatedText": "2026.12.07 자동 집계",
+   "headline": "대구 상하수도 기사 137건 · 개인하수처리시설 0건",
+   "focus": [
+    "최근 개인하수처리시설 기사: 최근 개인하수처리시설 기사가 없습니다."
+   ],
+   "body": [
+    "많이 나온 주제: 상수도(111), 하수관로(11), 점검(9), 가뭄(9), 유출(6).",
+    "최신 기사: 대구상수도사업본부, 동절기 급수대책 추진 (2026-12-07) / 한파 속 상수도관 동파.누수 선제 차단…대구상수도사업본부, 동절기 급수대책 가동 (2026-12-07) / 대구시, ‘2026 공공하수도 운영·관리 실태점검’ 우수 기관 선정 (2026-12-06)."
+   ],
+   "keyPoints": [
+    "전체 137건",
+    "개인하수처리시설 0건",
+    "기고·칼럼 0건"
+   ]
+  },
+  {
+   "id": "강원",
+   "region": "강원",
+   "count": 159,
+   "updatedText": "2026.12.07 자동 집계",
+   "headline": "강원 상하수도 기사 159건 · 개인하수처리시설 2건",
+   "focus": [
+    "최근 개인하수처리시설 기사: 속초양양축산농협, 생축장 분뇨를 농경지 퇴비로 활용 (농민신문, 2026-11-30) / 정화조에 의존하는 북산면…도의회서 상·하수도 해법 촉구 (http://www.reporternside.com/, 2026-11-25)"
+   ],
+   "body": [
+    "많이 나온 주제: 상수도(90), 하수관로(21), 점검(19), 하수처리장(9), 분뇨(4).",
+    "최신 기사: 노후상수관망 정비사업 사후관리 평가 '우수' 지자체 홍천군 선정 (2026-12-07) / 물 새는 곳 줄였더니 성과로 돌아왔다…홍천군, 상수관망 관리 우수 지자체 선정 (2026-12-07) / 노후 상수관망 정비사업 사후관리 평가 우수 지자체에 홍천군 선정 (2026-12-07)."
+   ],
+   "keyPoints": [
+    "전체 159건",
+    "개인하수처리시설 2건",
+    "기고·칼럼 0건"
+   ]
+  },
+  {
+   "id": "해외",
+   "region": "해외",
+   "count": 64,
+   "updatedText": "2026.12.07 자동 집계",
+   "headline": "해외 상하수도 기사 64건 · 개인하수처리시설 9건",
+   "focus": [
+    "최근 개인하수처리시설 기사: 일본 하수도 재편…인구 감소 지역은 정화조로 (شبكة تواصل الإخبارية, 2026-12-04) / 일본 하수도 재편…인구 감소 지역은 정화조로 : 국제 (재경일보, 2026-12-04) / 정화조 슬러지 처리의 병목 현상 제거. (Vietnam.vn, 2026-12-01)"
+   ],
+   "body": [
+    "많이 나온 주제: 상수도(20), 정화조(9), 하수처리장(9), 점검(2), 유출(1).",
+    "최신 기사: [미국] 인디애나 아메리칸워터, 6천만달러 규모 시모어 정수장 준공 (2026-12-07) / 일본 맨홀 카드 우편 배송 안 해…현장서 1인 1장 배포 (2026-12-06) / 2050년까지 도시 상수도 부문에 대한 전문 계획 수립 과제 승인. (2026-12-05)."
+   ],
+   "keyPoints": [
+    "전체 64건",
+    "개인하수처리시설 9건",
+    "기고·칼럼 0건"
+   ]
+  },
+  {
+   "id": "부산",
+   "region": "부산",
+   "count": 90,
+   "updatedText": "2026.12.07 자동 집계",
+   "headline": "부산 상하수도 기사 90건 · 개인하수처리시설 8건",
+   "focus": [
+    "최근 개인하수처리시설 기사: 부산 분뇨처리시설, 1000억 원 투입에도 과부하 논란 (중도일보, 2026-11-15) / 윤태한 부산시의원 부의장,“1천억 원 투입한 분뇨처리 현대화사업 부실 운영”질타 (부패방지뉴스, 2026-11-14) / 윤태한 부산시의회 부의장, “1천억 원 투입한 분뇨처리 현대화사업 부실 운영” 질타 (교육연합신문, 2026-11-13)"
+   ],
+   "body": [
+    "많이 나온 주제: 상수도(40), 점검(16), 분뇨(9), 요금(5), 하수처리장(4).",
+    "최신 기사: 부산 북항 충장지하차도 누수 하자보수…1개 차로 통제 (2026-12-07) / 부산해수청 \"충장지하차도 누수, 지반·구조적 특성 때문\" (2026-12-07) / 부산 일광하수처리장 하루 8000㎥ 증설 (2026-12-06)."
+   ],
+   "keyPoints": [
+    "전체 90건",
+    "개인하수처리시설 8건",
+    "기고·칼럼 0건"
+   ]
+  },
+  {
+   "id": "전남",
+   "region": "전남",
+   "count": 217,
+   "updatedText": "2026.12.07 자동 집계",
+   "headline": "전남 상하수도 기사 217건 · 개인하수처리시설 1건",
+   "focus": [
+    "최근 개인하수처리시설 기사: 정화조 철거도 않고 포장…광양시 황당한 공사 관리 (광양시민신문, 2026-12-01)"
+   ],
+   "body": [
+    "많이 나온 주제: 상수도(46), 하수처리장(37), 점검(24), 분뇨(17), 요금(8).",
+    "최신 기사: 전남광주통합시, 기후부 ‘공공하수도 운영·관리 실태점검’ 우수기관 선정 (2026-12-06) / 고흥, 2026년 노후 상수도 정비사업 최우수 지자체 선정 (2026-12-06) / K-가축분뇨 처리기술’ 아프리카 진출 시동… 전남바이오진흥원·재한카메룬인협회 맞손 (2026-12-05)."
+   ],
+   "keyPoints": [
+    "전체 217건",
+    "개인하수처리시설 1건",
+    "기고·칼럼 0건"
    ]
   },
   {
    "id": "제주",
    "region": "제주",
    "count": 134,
-   "updatedText": "2026.12.06 자동 집계",
+   "updatedText": "2026.12.07 자동 집계",
    "headline": "제주 상하수도 기사 134건 · 개인하수처리시설 16건",
    "focus": [
     "최근 개인하수처리시설 기사: 돼지분뇨 냄새 진동하는 서귀포.. (서귀포방송, 2026-12-01) / 분뇨 유출에 악취저감시설 고장 방치까지…서귀포 축산시설 16곳 적발 (뉴스N제주, 2026-12-01) / [제주시] 제주시, 개인정화조 3천574개소 실태조사 완료 (워터저널, 2026-11-17)"
@@ -56964,76 +57702,38 @@
   {
    "id": "충남",
    "region": "충남",
-   "count": 171,
-   "updatedText": "2026.12.06 자동 집계",
-   "headline": "충남 상하수도 기사 171건 · 개인하수처리시설 2건",
+   "count": 172,
+   "updatedText": "2026.12.07 자동 집계",
+   "headline": "충남 상하수도 기사 172건 · 개인하수처리시설 2건",
    "focus": [
     "최근 개인하수처리시설 기사: 분뇨 하루 15톤 예상했는데 실제 250~300톤…천안 하수행정 질타 (아이뉴스24, 2026-12-02) / [저널25방송 기획 2] 정화조 매립 비용은 누가 부담했나…보령시 '소유자 전액 부담' 답변, 실제 지출 내역은 미확인 (저널25방송, 2026-11-18)"
    ],
    "body": [
     "많이 나온 주제: 상수도(69), 하수관로(34), 요금(18), 침수(12), 하수처리장(7).",
-    "최신 기사: 송치윤 서산시의원, 대호지 배수갑문 누수·염해 피해 대책 촉구 (2026-12-05) / 아산시, ‘올바른 생활하수 배출 캠페인’ 추진…하수 역류 예방 앞장 (2026-12-04) / 아산시, 하수 역류 민원 지역 찾아 생활하수 배출 개선 캠페인 (2026-12-04)."
+    "최신 기사: 아산, ‘올바른 생활하수 배출 캠페인’ 추진…하수 역류 예방 앞장 (2026-12-06) / 예산 누수 우려에 불명확한 산출 근거까지…부안군 복지예산 도마에 (2026-12-06) / 송치윤 서산시의원, 대호지 배수갑문 누수·염해 피해 대책 촉구 (2026-12-05)."
    ],
    "keyPoints": [
-    "전체 171건",
+    "전체 172건",
     "개인하수처리시설 2건",
     "기고·칼럼 2건"
    ]
   },
   {
-   "id": "해외",
-   "region": "해외",
-   "count": 63,
-   "updatedText": "2026.12.06 자동 집계",
-   "headline": "해외 상하수도 기사 63건 · 개인하수처리시설 9건",
-   "focus": [
-    "최근 개인하수처리시설 기사: 일본 하수도 재편…인구 감소 지역은 정화조로 (شبكة تواصل الإخبارية, 2026-12-04) / 일본 하수도 재편…인구 감소 지역은 정화조로 : 국제 (재경일보, 2026-12-04) / 정화조 슬러지 처리의 병목 현상 제거. (Vietnam.vn, 2026-12-01)"
-   ],
-   "body": [
-    "많이 나온 주제: 상수도(20), 정화조(9), 하수처리장(9), 점검(2), 유출(1).",
-    "최신 기사: 2050년까지 도시 상수도 부문에 대한 전문 계획 수립 과제 승인. (2026-12-05) / 일본 하수도 재편…인구 감소 지역은 정화조로 (2026-12-04) / 일본 하수도 재편…인구 감소 지역은 정화조로 : 국제 (2026-12-04)."
-   ],
-   "keyPoints": [
-    "전체 63건",
-    "개인하수처리시설 9건",
-    "기고·칼럼 0건"
-   ]
-  },
-  {
    "id": "서울",
    "region": "서울",
-   "count": 87,
-   "updatedText": "2026.12.06 자동 집계",
-   "headline": "서울 상하수도 기사 87건 · 개인하수처리시설 3건",
+   "count": 81,
+   "updatedText": "2026.12.07 자동 집계",
+   "headline": "서울 상하수도 기사 81건 · 개인하수처리시설 2건",
    "focus": [
-    "최근 개인하수처리시설 기사: 日, 인구 감소 지역 하수도 없애고 정화조로 바꾼다 (연합뉴스, 2026-12-04) / 日, 인구 감소 지역 하수도 폐지·가정 정화조 전환 추진 (데일리굿뉴스, 2026-12-04) / 관악구 개인하수처리시설의 청소 및 분뇨처리 관련 조례안 ‘찬·반 격돌’ (관악신문, 2026-11-06)"
+    "최근 개인하수처리시설 기사: 日, 인구 감소 지역 하수도 없애고 정화조로 바꾼다 (연합뉴스, 2026-12-04) / 日, 인구 감소 지역 하수도 폐지·가정 정화조 전환 추진 (데일리굿뉴스, 2026-12-04)"
    ],
    "body": [
-    "많이 나온 주제: 상수도(49), 하수관로(8), 하수처리장(6), 점검(5), 제도(5).",
+    "많이 나온 주제: 상수도(44), 하수관로(8), 하수처리장(5), 점검(5), 싱크홀(4).",
     "최신 기사: 서울시 수돗물 ‘아리수’ 음악으로 홍보…청년 뮤지션 5팀 참여 앨범 ‘물들어봐’ 공개 (2026-12-05) / 日, 인구 감소 지역 하수도 없애고 정화조로 바꾼다 (2026-12-04) / 日, 인구 감소 지역 하수도 폐지·가정 정화조 전환 추진 (2026-12-04)."
    ],
    "keyPoints": [
-    "전체 87건",
-    "개인하수처리시설 3건",
-    "기고·칼럼 0건"
-   ]
-  },
-  {
-   "id": "부산",
-   "region": "부산",
-   "count": 87,
-   "updatedText": "2026.12.06 자동 집계",
-   "headline": "부산 상하수도 기사 87건 · 개인하수처리시설 8건",
-   "focus": [
-    "최근 개인하수처리시설 기사: 부산 분뇨처리시설, 1000억 원 투입에도 과부하 논란 (중도일보, 2026-11-15) / 윤태한 부산시의원 부의장,“1천억 원 투입한 분뇨처리 현대화사업 부실 운영”질타 (부패방지뉴스, 2026-11-14) / 윤태한 부산시의회 부의장, “1천억 원 투입한 분뇨처리 현대화사업 부실 운영” 질타 (교육연합신문, 2026-11-13)"
-   ],
-   "body": [
-    "많이 나온 주제: 상수도(40), 점검(16), 분뇨(9), 요금(5), 하수관로(4).",
-    "최신 기사: 부산 연안 지하수 유출, 라돈 농도 차이로 추적한다 (2026-12-05) / 부산시, 공공하수도 운영·관리 평가 '전국 1위' (2026-12-03) / 부산시 공공하수도 관리 전국 1위…5계단 도약해 최우수 영예 (2026-12-03)."
-   ],
-   "keyPoints": [
-    "전체 87건",
-    "개인하수처리시설 8건",
+    "전체 81건",
+    "개인하수처리시설 2건",
     "기고·칼럼 0건"
    ]
   },
@@ -57041,7 +57741,7 @@
    "id": "대전",
    "region": "대전",
    "count": 51,
-   "updatedText": "2026.12.06 자동 집계",
+   "updatedText": "2026.12.07 자동 집계",
    "headline": "대전 상하수도 기사 51건 · 개인하수처리시설 0건",
    "focus": [
     "최근 개인하수처리시설 기사: 최근 개인하수처리시설 기사가 없습니다."
@@ -57060,7 +57760,7 @@
    "id": "광주",
    "region": "광주",
    "count": 16,
-   "updatedText": "2026.12.06 자동 집계",
+   "updatedText": "2026.12.07 자동 집계",
    "headline": "광주 상하수도 기사 16건 · 개인하수처리시설 2건",
    "focus": [
     "최근 개인하수처리시설 기사: 광주환경공단, 분뇨 수거·운반 종사자 노고 격려 행사 (진일보 | 전남일보, 2026-11-11) / 광주환경공단, 분뇨 수거*운반 종사자 노고 격려 (일등방송, 2026-11-11)"
@@ -57076,29 +57776,10 @@
    ]
   },
   {
-   "id": "경북",
-   "region": "경북",
-   "count": 203,
-   "updatedText": "2026.12.06 자동 집계",
-   "headline": "경북 상하수도 기사 203건 · 개인하수처리시설 2건",
-   "focus": [
-    "최근 개인하수처리시설 기사: 고형 분뇨 살포기 시장 2035년 전망: 축산 규모화와 영양분 재활용이 성장 견인 - 뉴스 및 통계 (IndexBox, 2026-11-25) / “버리던 하수찌꺼기·분뇨로 전기 만든다”… 영주시, 친환경 에너지 자립 시동 (경북매일, 2026-11-19)"
-   ],
-   "body": [
-    "많이 나온 주제: 상수도(123), 하수관로(20), 분뇨(14), 점검(14), 하수처리장(13).",
-    "최신 기사: 경주시, 내년 상수도 현대화 신규사업 2건 확 (2026-12-04) / 경주시, 산내면 광역상수도 구축 ‘속도’… 물복지 실현 본격화 (2026-12-04) / 한국수자원공사 예천수도지사, 상수도 고객관리 특수직 채용 (2026-12-04)."
-   ],
-   "keyPoints": [
-    "전체 203건",
-    "개인하수처리시설 2건",
-    "기고·칼럼 2건"
-   ]
-  },
-  {
    "id": "인천",
    "region": "인천",
    "count": 217,
-   "updatedText": "2026.12.06 자동 집계",
+   "updatedText": "2026.12.07 자동 집계",
    "headline": "인천 상하수도 기사 217건 · 개인하수처리시설 0건",
    "focus": [
     "최근 개인하수처리시설 기사: 최근 개인하수처리시설 기사가 없습니다."
@@ -57114,29 +57795,10 @@
    ]
   },
   {
-   "id": "전북",
-   "region": "전북",
-   "count": 201,
-   "updatedText": "2026.12.06 자동 집계",
-   "headline": "전북 상하수도 기사 201건 · 개인하수처리시설 1건",
-   "focus": [
-    "최근 개인하수처리시설 기사: “쓰레기·분뇨·하수시설도 있는데 왜 또 덕천인가”…주민들, 정읍시에 ‘공론화’ 요구 (전북도민일보, 2026-11-06)"
-   ],
-   "body": [
-    "많이 나온 주제: 상수도(130), 점검(22), 악취(20), 분뇨(17), 하수처리장(14).",
-    "최신 기사: 임실군,‘오수 귀농인 임시거주시설’ 스마트팜 첫 딸기 수확 (2026-12-04) / \"보이지 않는 땅속 안전까지 정밀 관리\"…임실군, '오수면 지하시설물 전산화사업' 1차년도 준공 (2026-12-03) / 임실 오수면 지하시설물 전사화사업 1차년도 준공 (2026-12-03)."
-   ],
-   "keyPoints": [
-    "전체 201건",
-    "개인하수처리시설 1건",
-    "기고·칼럼 1건"
-   ]
-  },
-  {
    "id": "세종",
    "region": "세종",
    "count": 24,
-   "updatedText": "2026.12.06 자동 집계",
+   "updatedText": "2026.12.07 자동 집계",
    "headline": "세종 상하수도 기사 24건 · 개인하수처리시설 0건",
    "focus": [
     "최근 개인하수처리시설 기사: 최근 개인하수처리시설 기사가 없습니다."
@@ -57154,28 +57816,28 @@
   {
    "id": "전국",
    "region": "전국",
-   "count": 3614,
-   "updatedText": "2026.12.06 자동 집계",
-   "headline": "전국 상하수도 기사 3614건 · 개인하수처리시설 114건",
+   "count": 3661,
+   "updatedText": "2026.12.07 자동 집계",
+   "headline": "전국 상하수도 기사 3661건 · 개인하수처리시설 116건",
    "focus": [
-    "최근 개인하수처리시설 기사: 사천시, 내년부터 분뇨수집·운반 수수료 15.5% 인상 (뉴스사천, 2026-12-06) / 사천시, 2027년부터 분뇨 수집·운반 수수료 현실화 (국제뉴스, 2026-12-06) / 경남 사천시, 내년 1월 1일부터 분뇨수집·운반 수수료 15.5% 인상···기본요금 2만 1520원 (더경남뉴스, 2026-12-05)"
+    "최근 개인하수처리시설 기사: [연속기획 3부-⑭축산과] 197억 연어 양식은 무산, 427억 분뇨시설엔 ‘적자’ 경고 (K-Life TV, 2026-12-07) / (영상)폭우 속 정화조에 빠진 말…소방대원들 극적 구조 (KNEWSLA, 2026-12-07) / 사천시, 내년부터 분뇨수집·운반 수수료 15.5% 인상 (뉴스사천, 2026-12-06)"
    ],
    "body": [
-    "많이 나온 주제: 상수도(1715), 점검(262), 하수관로(248), 하수처리장(241), 분뇨(184).",
-    "최신 기사: 대구시, ‘2026 공공하수도 운영·관리 실태점검’ 우수 기관 선정 (2026-12-06) / 대구광역시, 공공하수도 실태점검서 우수기관 선정...포상금 1200만 원 받아 (2026-12-06) / 전남광주통합시, 기후부 ‘공공하수도 운영·관리 실태점검’ 우수기관 선정 (2026-12-06)."
+    "많이 나온 주제: 상수도(1714), 점검(267), 하수관로(253), 하수처리장(242), 분뇨(184).",
+    "최신 기사: 충주시 용두1 중계펌프장 노후시설 교체…하수처리 효율 높여 (2026-12-07) / EU, 화장품·의약품 업체 하수 처리비 면제 기준 마련 착수 (2026-12-07) / 구리시, 기후부 공공 하수도 운영·관리 평가서 소규모 하수도 ‘우수상’ (2026-12-07)."
    ],
    "keyPoints": [
-    "전체 3614건",
-    "개인하수처리시설 114건",
-    "기고·칼럼 14건"
+    "전체 3661건",
+    "개인하수처리시설 116건",
+    "기고·칼럼 15건"
    ]
   }
  ],
  "meta": {
-  "lastRun": "2026-12-06",
-  "lastRunText": "2026.12.06 12:29 갱신 · 신규 71건",
+  "lastRun": "2026-12-07",
+  "lastRunText": "2026.12.07 12:47 갱신 · 신규 93건",
   "overall": [
-   "상하수도 기사 3614건(같은 내용 묶음 기준 1887건, 개인하수처리시설 114건, 기고 14건)을 서울(87)·부산(87)·대구(121)·인천(217)·광주(16)·대전(51)·울산(83)·세종(24)·경기(495)·강원(154)·충북(259)·충남(171)·전북(201)·전남(219)·경북(203)·경남(155)·제주(134)·전국(874)·해외(63)에서 모았습니다. 제주는 최근 6개월, 그 밖의 지역은 최근 30일 기사를 남깁니다.",
+   "상하수도 기사 3661건(같은 내용 묶음 기준 1906건, 개인하수처리시설 116건, 기고 15건)을 서울(81)·부산(90)·대구(137)·인천(217)·광주(16)·대전(51)·울산(88)·세종(24)·경기(508)·강원(159)·충북(267)·충남(172)·전북(192)·전남(217)·경북(204)·경남(155)·제주(134)·전국(885)·해외(64)에서 모았습니다. 제주는 최근 6개월, 그 밖의 지역은 최근 30일 기사를 남깁니다.",
    "구글 뉴스 검색 결과를 매일 자동으로 모은 목록입니다. 여러 매체가 같은 보도자료를 실은 기사는 한 묶음으로 보여 주며, 해외 상하수도 소식은 [해외]로 따로 모읍니다. 제목의 지역명과 검색어로 분류했으므로 일부 분류가 다를 수 있고, 정확한 내용은 원문 링크로 확인하세요."
   ]
  }
